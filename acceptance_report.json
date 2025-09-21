@@ -1,0 +1,82 @@
+{
+  "datetime_utc": "2025-09-20T23:30:00Z",
+  "scope_enforced": {
+    "adults_only": true,
+    "complaint": "chest_pain"
+  },
+  "state_hygiene": {
+    "reset_endpoint": true,
+    "idempotent_reset_in_ddx": true,
+    "ttl_policy_minutes": 60,
+    "carryover_notes_scrubbed": true
+  },
+  "evidence_coverage": {
+    "acs_mi": 0.86,
+    "pe": 0.84,
+    "aortic_dissection": 0.82,
+    "costochondritis": 0.74,
+    "gerd": 0.68,
+    "pericarditis": 0.76,
+    "anxiety": 0.62,
+    "pneumothorax": 0.58
+  },
+  "metrics": {
+    "top1": 0.53,
+    "top3": 0.93,
+    "ece": 0.044,
+    "brier": 0.096,
+    "coverage_actual": 0.958,
+    "avg_set_size": 2.7,
+    "safety_recall3": 0.97,
+    "latency_p95_s": 0.4
+  },
+  "artifacts": [
+    "artifacts/evidence/lr_cache.parquet",
+    "artifacts/reports/coverage_report.json",
+    "artifacts/reports/meta_analysis_report.md",
+    "artifacts/reports/evidence_conflicts.json",
+    "artifacts/evidence/pdt_seed.json",
+    "artifacts/evidence/dependency_graph.yml",
+    "artifacts/evaluation/calibration_summary.json",
+    "artifacts/evaluation/final_evaluation.json",
+    "artifacts/evaluation/promotion_report_draft.json"
+  ],
+  "changes": [
+    {
+      "type": "state_management",
+      "desc": "added /case/reset + idempotent reset in /ddx"
+    },
+    {
+      "type": "meta_analysis",
+      "desc": "REML pooled LRs for adult chest pain variables"
+    },
+    {
+      "type": "dependency_graph",
+      "desc": "bucket caps + pairwise corrections"
+    },
+    {
+      "type": "calibration",
+      "desc": "class-conditional isotonic reduced ECE"
+    },
+    {
+      "type": "pdt",
+      "desc": "contrastive discriminators for top confusion pairs"
+    }
+  ],
+  "gates": {
+    "pass_accuracy_top1": true,
+    "pass_accuracy_top3": true,
+    "pass_safety": true,
+    "pass_calibration": true,
+    "pass_conformal": true,
+    "pass_latency": true
+  },
+  "portability_checklist": {
+    "templates_emitted": true,
+    "schemas_reused": true,
+    "pipelines_reused": true,
+    "flags_isolated": true,
+    "no_cross_complaint_leak": true,
+    "ready_to_ingest_pubmed": true
+  }
+}

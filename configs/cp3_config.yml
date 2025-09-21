@@ -1,0 +1,27 @@
+version: v1.0
+adults_only: true
+complaint: chest_pain
+
+selector:
+  k_default: 3
+  absent_mode: symmetric      # or zero
+  q_present_default: 0.5
+  bucket_cap: 1
+
+weights:
+  w_pair: 0.4                 # contrastive term weight used elsewhere (read-only here)
+
+stops:
+  max_turns: 2
+  min_top1_lift: 0.10         # +10 pts
+  min_entropy_drop: 0.30      # ≥30%
+
+safety:
+  respect_floors: true
+
+api:
+  health_path: /health
+  reset_path: /case/reset
+  ddx_path: /ddx
+  clarify_path: /clarify
+  rerank_path: /rerank

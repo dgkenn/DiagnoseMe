@@ -1,0 +1,3 @@
+{"timestamp": "2025-09-20T19:40:35.367910", "iteration": 0, "event_type": "session_start", "data": {"config": "Configuration loaded successfully"}}
+{"timestamp": "2025-09-20T19:40:35.381083", "iteration": 0, "event_type": "infra_gate_passed", "data": {"endpoint": "http://127.0.0.1:8010", "health_result": {"status": "ok"}}}
+{"timestamp": "2025-09-20T19:40:35.899949", "iteration": 0, "event_type": "session_aborted", "data": {"reason": "Training session failed: Object of type EvaluationMetrics is not JSON serializable", "details": {"error": "Object of type EvaluationMetrics is not JSON serializable"}}}

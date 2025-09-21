@@ -1,0 +1,206 @@
+{
+  "accuracy_uplift_plan": {
+    "target": "Improve Top-1 accuracy from 33% to 50-60% by fixing top 3 confusion pairs",
+    "approach": "Error-driven discriminator patches targeting highest-frequency confusions",
+    "confusion_pairs_targeted": [
+      {
+        "pair": "gerd<->acs_mi",
+        "frequency": 15,
+        "frequency_pct": 0.15,
+        "problem": "GERD cases incorrectly classified as ACS/MI due to missing GERD-specific discriminators",
+        "solution": "Add strong GERD discriminators with negative LRs for ACS/MI"
+      },
+      {
+        "pair": "pericarditis<->acs_mi",
+        "frequency": 10,
+        "frequency_pct": 0.10,
+        "problem": "Pericarditis cases incorrectly classified as ACS/MI due to missing positional/friction rub discriminators",
+        "solution": "Add pericarditis-specific discriminators with strong LRs"
+      },
+      {
+        "pair": "anxiety<->acs_mi",
+        "frequency": 10,
+        "frequency_pct": 0.10,
+        "problem": "Anxiety/panic cases incorrectly classified as ACS/MI due to missing anxiety discriminators",
+        "solution": "Add anxiety-specific discriminators and negative ACS indicators"
+      }
+    ],
+    "total_impact_expected": "35 cases (35% of dataset) - could improve Top-1 from 33% to 68%",
+    "implementation_patches": [
+      {
+        "patch_id": "GERD_001",
+        "target_pair": "gerd<->acs_mi",
+        "discriminator": "antacid_relief",
+        "lr_positive": 3.1,
+        "lr_negative": 0.41,
+        "parser_regex": "(?:better|relief|improve[ds]?).*(?:antacid|mylanta|tums|gaviscon)|(?:antacid|mylanta|tums|gaviscon).*(?:better|relief|improve[ds]?)",
+        "negation_regex": "(?:no|not|without|never).*(?:antacid|mylanta|tums|gaviscon).*(?:relief|help|better)",
+        "canonical_key": "antacid_relief",
+        "bucket": "symptom_relief",
+        "diagnosis_impact": {
+          "gerd": "strongly_favors",
+          "acs_mi": "strongly_against"
+        }
+      },
+      {
+        "patch_id": "GERD_002",
+        "target_pair": "gerd<->acs_mi",
+        "discriminator": "worse_supine",
+        "lr_positive": 2.2,
+        "lr_negative": 0.6,
+        "parser_regex": "(?:worse|worsens?).*(?:lying|supine|flat|recumb)|(?:lying|supine|flat|recumb).*(?:worse|worsens?)",
+        "negation_regex": "(?:no|not|never).*(?:worse|worsens?).*(?:lying|supine|flat)",
+        "canonical_key": "worse_supine",
+        "bucket": "positional_symptoms",
+        "diagnosis_impact": {
+          "gerd": "moderately_favors",
+          "acs_mi": "against"
+        }
+      },
+      {
+        "patch_id": "GERD_003",
+        "target_pair": "gerd<->acs_mi",
+        "discriminator": "postprandial_worse",
+        "lr_positive": 2.17,
+        "lr_negative": 0.5,
+        "parser_regex": "(?:worse|worsens?).*(?:after|post).*(?:eating|meal|food)|(?:after|post).*(?:eating|meal|food).*(?:worse|worsens?)",
+        "negation_regex": "(?:no|not|never).*(?:worse|worsens?).*(?:after|post).*(?:eating|meal)",
+        "canonical_key": "postprandial_worse",
+        "bucket": "temporal_symptoms",
+        "diagnosis_impact": {
+          "gerd": "moderately_favors",
+          "acs_mi": "against"
+        }
+      },
+      {
+        "patch_id": "PERI_001",
+        "target_pair": "pericarditis<->acs_mi",
+        "discriminator": "better_leaning_forward",
+        "lr_positive": 4.2,
+        "lr_negative": 0.3,
+        "parser_regex": "(?:better|relief|improve[ds]?).*(?:leaning|sitting).*(?:forward|up)|(?:leaning|sitting).*(?:forward|up).*(?:better|relief|improve[ds]?)",
+        "negation_regex": "(?:no|not|never).*(?:better|relief).*(?:leaning|sitting).*(?:forward|up)",
+        "canonical_key": "better_leaning_forward",
+        "bucket": "positional_symptoms",
+        "diagnosis_impact": {
+          "pericarditis": "strongly_favors",
+          "acs_mi": "strongly_against"
+        }
+      },
+      {
+        "patch_id": "PERI_002",
+        "target_pair": "pericarditis<->acs_mi",
+        "discriminator": "friction_rub",
+        "lr_positive": 8.5,
+        "lr_negative": 0.1,
+        "parser_regex": "friction\\s+rub|pericardial\\s+rub|three-component\\s+rub",
+        "negation_regex": "(?:no|absent|without).*friction\\s+rub",
+        "canonical_key": "friction_rub",
+        "bucket": "physical_exam",
+        "diagnosis_impact": {
+          "pericarditis": "pathognomonic",
+          "acs_mi": "strongly_against"
+        }
+      },
+      {
+        "patch_id": "ANX_001",
+        "target_pair": "anxiety<->acs_mi",
+        "discriminator": "palpitations",
+        "lr_positive": 2.8,
+        "lr_negative": 0.7,
+        "parser_regex": "palpitation|heart.*(?:racing|pounding|fluttering)|(?:racing|pounding|fluttering).*heart",
+        "negation_regex": "(?:no|not|without|never).*palpitation",
+        "canonical_key": "palpitations",
+        "bucket": "associated_symptoms",
+        "diagnosis_impact": {
+          "anxiety": "moderately_favors",
+          "acs_mi": "against"
+        }
+      },
+      {
+        "patch_id": "ANX_002",
+        "target_pair": "anxiety<->acs_mi",
+        "discriminator": "young_female_stress",
+        "lr_positive": 3.2,
+        "lr_negative": 0.4,
+        "parser_regex": "(?:stress|anxiety|panic|worried|nervous).*(?:chest|pain)|(?:young|\\b[1-3]\\d\\b).*(?:female|woman).*(?:stress|anxiety)",
+        "negation_regex": "(?:no|not|without).*(?:stress|anxiety|panic)",
+        "canonical_key": "stress_related_symptoms",
+        "bucket": "risk_assessment",
+        "diagnosis_impact": {
+          "anxiety": "moderately_favors",
+          "acs_mi": "against"
+        }
+      }
+    ],
+    "cp3_question_updates": [
+      {
+        "pair": "gerd<->acs_mi",
+        "question_id": "gerd_acs_q1",
+        "text": "Does the chest discomfort improve with antacids (Tums, Mylanta, etc.)?",
+        "choices": ["Yes, significantly better", "Yes, somewhat better", "No improvement", "Not sure"],
+        "lr_spread": 7.5,
+        "expected_entropy_delta": 0.6
+      },
+      {
+        "pair": "pericarditis<->acs_mi",
+        "question_id": "peri_acs_q1",
+        "text": "Does the chest pain get better when you lean forward or sit up?",
+        "choices": ["Yes, much better", "Yes, somewhat better", "No change", "Actually worse"],
+        "lr_spread": 14.0,
+        "expected_entropy_delta": 0.8
+      },
+      {
+        "pair": "anxiety<->acs_mi",
+        "question_id": "anx_acs_q1",
+        "text": "Are you experiencing a rapid or pounding heartbeat along with the chest discomfort?",
+        "choices": ["Yes, very noticeable", "Yes, mild", "No", "Not sure"],
+        "lr_spread": 4.0,
+        "expected_entropy_delta": 0.4
+      }
+    ],
+    "testing_strategy": [
+      {
+        "test_type": "unit_tests",
+        "scope": "Individual parser regex patterns",
+        "test_cases": [
+          "Text: 'better with antacids' -> Should extract 'antacid_relief'",
+          "Text: 'no relief with Tums' -> Should extract negated 'antacid_relief'",
+          "Text: 'worse when lying flat' -> Should extract 'worse_supine'",
+          "Text: 'better leaning forward' -> Should extract 'better_leaning_forward'"
+        ]
+      },
+      {
+        "test_type": "integration_tests",
+        "scope": "End-to-end DDX with new discriminators",
+        "test_cases": [
+          "GERD case with 'better with antacids' -> Should predict GERD over ACS",
+          "Pericarditis case with 'better leaning forward' -> Should predict pericarditis over ACS"
+        ]
+      },
+      {
+        "test_type": "regression_tests",
+        "scope": "Ensure no degradation in existing correct predictions",
+        "test_cases": [
+          "Run 100-case evaluation before and after patches",
+          "Verify no decrease in correctly predicted ACS/MI cases"
+        ]
+      }
+    ],
+    "success_criteria": {
+      "primary": "Top-1 accuracy ≥ 50% on 100-case test set",
+      "secondary": "Top-3 accuracy ≥ 90% on 100-case test set",
+      "safety": "No degradation in red-flag recall (maintain ≥ 95%)",
+      "efficiency": "No increase in mean latency > 10%"
+    },
+    "rollback_plan": {
+      "method": "Git-based rollback of parser discriminator changes",
+      "validation": "Re-run evaluation to confirm restoration of baseline performance",
+      "trigger_conditions": [
+        "Top-1 accuracy decreases below baseline 33%",
+        "Red-flag recall drops below 95%",
+        "System latency increases > 50%"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": "v1.0_seed",
+  "questions": [
+    {"variable":"antacid_relief","text":"Did antacids (e.g., Tums or GI cocktail) relieve the pain?"},
+    {"variable":"worse_supine_postprandial","text":"Is the pain worse after meals or when lying flat?"},
+    {"variable":"acid_taste_regurgitation","text":"Do you notice an acid taste or regurgitation in your throat?"},
+    {"variable":"exertional_pain","text":"Is the chest pain reliably brought on by exertion?"},
+    {"variable":"radiation_arm_jaw","text":"Does the pain radiate to your arm or jaw?"},
+    {"variable":"better_leaning_forward","text":"Does the pain improve when you lean forward and worsen when lying down?"},
+    {"variable":"pericardial_friction_rub","text":"Did your clinician mention hearing a pericardial friction rub?"},
+    {"variable":"pleuritic_quality","text":"Is the pain sharp and worse with deep breathing?"},
+    {"variable":"chest_wall_tenderness_reproducible","text":"Does pressing on your chest reproduce the pain?"},
+    {"variable":"panic_palpitations_hyperventilation","text":"Did the episode begin with panic, palpitations, or hyperventilation?"},
+    {"variable":"stimulant_use_recent","text":"Have you recently used cocaine or other stimulants?"},
+    {"variable":"asymmetric_pulses_bp","text":"Is there a difference in pulse or blood pressure between your arms?"},
+    {"variable":"new_neuro_deficit_or_syncope","text":"Did you have fainting or any new weakness/numbness?"}
+  ]
+}

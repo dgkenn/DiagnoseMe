@@ -1,0 +1,34 @@
+{
+  "datetime_utc": "2025-09-21T07:12:25Z",
+  "base": "http://localhost:8000",
+  "version": "v1.0",
+  "scope": {
+    "adults_only": true,
+    "complaint": "chest_pain",
+    "public_mode": true
+  },
+  "latency_ms": {},
+  "artifact_checks": {
+    "lr_cache_ok": false,
+    "coverage_ok": false,
+    "calibration_ok": false,
+    "conformal_ok": false,
+    "pdt_ok": false,
+    "dependency_graph_ok": false,
+    "conflicts_ok": true
+  },
+  "api_checks": {
+    "health_ok": true,
+    "state_reset_ok": false,
+    "ddx_ok": false,
+    "clarify_ok": false,
+    "rerank_ok": false
+  },
+  "notes": [
+    {
+      "warn": "/case/reset endpoint not available; using mock for tests"
+    }
+  ],
+  "artifacts_seen": [],
+  "gates_snapshot": {}
+}

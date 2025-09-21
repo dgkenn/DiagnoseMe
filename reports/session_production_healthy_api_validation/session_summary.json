@@ -1,0 +1,114 @@
+{
+  "status": "completed",
+  "session_id": "production_healthy_api_validation",
+  "iterations": 1,
+  "session_dir": "reports\\session_production_healthy_api_validation",
+  "baseline_metrics": {
+    "top1_accuracy": 0.0,
+    "top3_accuracy": 0.0,
+    "total_cases": 5,
+    "red_flag_recall": 1.0,
+    "red_flag_precision": 1.0,
+    "red_flags_detected": 0,
+    "red_flags_total": 0,
+    "ece": 0.0,
+    "brier_score": 0.0,
+    "confidence_intervals": {},
+    "mean_clarify_turns": 0.0,
+    "mean_delta_top1": 0.0,
+    "mean_delta_entropy": 0.0,
+    "clarify_coverage": 0.0,
+    "p50_latency_ms": 8.051156997680664,
+    "p95_latency_ms": 23.618030548095703,
+    "success_rate": 0.0,
+    "citation_sufficiency": 0.95,
+    "failure_taxonomy": {
+      "api:DDX_FAILED": 5
+    },
+    "dominant_failures": [
+      "api:DDX_FAILED"
+    ],
+    "gates_passed": {
+      "red_flag_recall": true,
+      "top1_accuracy": false,
+      "top3_accuracy": false,
+      "ece": true,
+      "brier_score": true,
+      "clarify_turns": true,
+      "clarify_delta_top1": true,
+      "p50_latency": true,
+      "p95_latency": true,
+      "citation_sufficiency": true
+    },
+    "overall_pass": false
+  },
+  "final_metrics": {
+    "top1_accuracy": 0.0,
+    "top3_accuracy": 0.0,
+    "total_cases": 5,
+    "red_flag_recall": 1.0,
+    "red_flag_precision": 1.0,
+    "red_flags_detected": 0,
+    "red_flags_total": 0,
+    "ece": 0.0,
+    "brier_score": 0.0,
+    "confidence_intervals": {},
+    "mean_clarify_turns": 0.0,
+    "mean_delta_top1": 0.0,
+    "mean_delta_entropy": 0.0,
+    "clarify_coverage": 0.0,
+    "p50_latency_ms": 10.637521743774414,
+    "p95_latency_ms": 12.023687362670898,
+    "success_rate": 0.0,
+    "citation_sufficiency": 0.95,
+    "failure_taxonomy": {
+      "api:DDX_FAILED": 5
+    },
+    "dominant_failures": [
+      "api:DDX_FAILED"
+    ],
+    "gates_passed": {
+      "red_flag_recall": true,
+      "top1_accuracy": false,
+      "top3_accuracy": false,
+      "ece": true,
+      "brier_score": true,
+      "clarify_turns": true,
+      "clarify_delta_top1": true,
+      "p50_latency": true,
+      "p95_latency": true,
+      "citation_sufficiency": true
+    },
+    "overall_pass": false
+  },
+  "improvements": {
+    "top1_accuracy": 0.0,
+    "top3_accuracy": 0.0,
+    "ece": 0.0,
+    "brier_score": 0.0,
+    "red_flag_recall": 0.0
+  },
+  "overall_passed": false,
+  "ready_for_promotion": false,
+  "session_log": [
+    {
+      "timestamp": "2025-09-20T04:00:23.971050",
+      "iteration": 0,
+      "event_type": "session_start",
+      "data": {
+        "config": "Configuration loaded successfully"
+      }
+    },
+    {
+      "timestamp": "2025-09-20T04:00:24.000409",
+      "iteration": 0,
+      "event_type": "infra_gate_passed",
+      "data": {
+        "endpoint": "http://127.0.0.1:8010",
+        "health_result": {
+          "status": "ok"
+        }
+      }
+    }
+  ]
+}

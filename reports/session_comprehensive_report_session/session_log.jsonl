@@ -1,0 +1,2 @@
+{"timestamp": "2025-09-20T03:20:56.302028", "iteration": 0, "event_type": "session_start", "data": {"config": "Configuration loaded successfully"}}
+{"timestamp": "2025-09-20T03:21:23.835549", "iteration": 0, "event_type": "session_aborted", "data": {"reason": "Training session failed: Object of type GateResult is not JSON serializable", "details": {"error": "Object of type GateResult is not JSON serializable"}}}

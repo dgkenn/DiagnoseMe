@@ -1,0 +1,648 @@
+{
+  "verification_results": {
+    "11574942": {
+      "pmid": "11574942",
+      "exists": true,
+      "title": "Terminal effects of ethanol on dopamine dynamics in rat nucleus accumbens: an in vitro voltammetric ...",
+      "journal": "Synapse (New York, N.Y.)",
+      "year": "2001",
+      "verified": true
+    },
+    "11980527": {
+      "pmid": "11980527",
+      "exists": true,
+      "title": "Does this patient have an acute thoracic aortic dissection?",
+      "journal": "JAMA",
+      "year": "2002",
+      "verified": true
+    },
+    "15928256": {
+      "pmid": "15928256",
+      "exists": true,
+      "title": "Have state caps on malpractice awards increased the supply of physicians?",
+      "journal": "Health affairs (Project Hope)",
+      "year": "2005",
+      "verified": true
+    },
+    "15956000": {
+      "pmid": "15956000",
+      "exists": true,
+      "title": "Is proton pump inhibitor testing an effective approach to diagnose gastroesophageal reflux disease i...",
+      "journal": "Archives of internal medicine",
+      "year": "2005",
+      "verified": true
+    },
+    "15999426": {
+      "pmid": "15999426",
+      "exists": true,
+      "title": "Impact of age, sex and body mass index on outcomes at four years after gastric banding.",
+      "journal": "Obesity surgery",
+      "year": "2005",
+      "verified": true
+    },
+    "16248134": {
+      "pmid": "16248134",
+      "exists": true,
+      "title": "Noncompliance with seat-belt use in patients involved in motor vehicle collisions.",
+      "journal": "Canadian journal of surgery. Journal canadien de chirurgie",
+      "year": "2005",
+      "verified": true
+    },
+    "17325246": {
+      "pmid": "17325246",
+      "exists": true,
+      "title": "Use of nonsteroidal antiinflammatory drugs: an update for clinicians: a scientific statement from th...",
+      "journal": "Circulation",
+      "year": "2007",
+      "verified": true
+    },
+    "17904458": {
+      "pmid": "17904458",
+      "exists": true,
+      "title": "Clinical characteristics of patients with acute pulmonary embolism: data from PIOPED II.",
+      "journal": "The American journal of medicine",
+      "year": "2007",
+      "verified": true
+    },
+    "18307844": {
+      "pmid": "18307844",
+      "exists": true,
+      "title": "Signs and symptoms in diagnosing acute myocardial infarction and acute coronary syndrome: a diagnost...",
+      "journal": "The British journal of general practice : the journal of the Royal College of General Practitioners",
+      "year": "2008",
+      "verified": true
+    },
+    "18499566": {
+      "pmid": "18499566",
+      "exists": true,
+      "title": "Bivalirudin during primary PCI in acute myocardial infarction.",
+      "journal": "The New England journal of medicine",
+      "year": "2008",
+      "verified": true
+    },
+    "25670418": {
+      "pmid": "25670418",
+      "exists": false,
+      "error": "PMID not found in PubMed"
+    },
+    "26547467": {
+      "pmid": "26547467",
+      "exists": true,
+      "title": "Does This Patient With Chest Pain Have Acute Coronary Syndrome?: The Rational Clinical Examination S...",
+      "journal": "JAMA",
+      "year": "2015",
+      "verified": true
+    },
+    "28527502": {
+      "pmid": "28527502",
+      "exists": true,
+      "title": "Selection and Implementation of an Electronic Health Record.",
+      "journal": "PM & R : the journal of injury, function, and rehabilitation",
+      "year": "2017",
+      "verified": true
+    },
+    "29141769": {
+      "pmid": "29141769",
+      "exists": true,
+      "title": "Turning attention to clinician engagement in Victoria.",
+      "journal": "Australian health review : a publication of the Australian Hospital Association",
+      "year": "2019",
+      "verified": true
+    },
+    "32130425": {
+      "pmid": "32130425",
+      "exists": true,
+      "title": "Augmenting a Focused Bedside History for Prelicensure Nursing Students.",
+      "journal": "The Journal of nursing education",
+      "year": "2020",
+      "verified": true
+    },
+    "32363989": {
+      "pmid": "32363989",
+      "exists": true,
+      "title": "Sex Differences in Symptom Presentation in Acute Coronary Syndromes: A Systematic Review and Meta-an...",
+      "journal": "Journal of the American Heart Association",
+      "year": "2020",
+      "verified": true
+    },
+    "32376961": {
+      "pmid": "32376961",
+      "exists": true,
+      "title": "Millennial-scale hydroclimate control of tropical soil carbon storage.",
+      "journal": "Nature",
+      "year": "2020",
+      "verified": true
+    },
+    "35130666": {
+      "pmid": "35130666",
+      "exists": true,
+      "title": "[Medical treatment in the Chu Palace of the Western Han Dynasty:the medicinal pestle and mortar].",
+      "journal": "Zhonghua yi shi za zhi (Beijing, China : 1980)",
+      "year": "2021",
+      "verified": true
+    },
+    "3778367": {
+      "pmid": "3778367",
+      "exists": true,
+      "title": "Radiotherapy beam data transfer to a dedicated treatment planning computer.",
+      "journal": "Australasian physical & engineering sciences in medicine",
+      "year": "1986",
+      "verified": true
+    },
+    "9054277": {
+      "pmid": "9054277",
+      "exists": true,
+      "title": "Cost-effectiveness of screening for carotid stenosis in asymptomatic persons.",
+      "journal": "Annals of internal medicine",
+      "year": "1997",
+      "verified": true
+    },
+    "9362970": {
+      "pmid": "9362970",
+      "exists": true,
+      "title": "[Instrument helps patient to put pain into words. Interview by Birgitta Dalenstam].",
+      "journal": "Vardfacket",
+      "year": "1997",
+      "verified": true
+    }
+  },
+  "verified_count": 20,
+  "failed_count": 1,
+  "pmid_to_records": {
+    "26547467": [
+      {
+        "diagnosis_id": 1,
+        "feature_type": "symptom",
+        "feature_text": "Chest pain radiating to both arms",
+        "sensitivity": 0.1,
+        "specificity": 0.96,
+        "lr_pos": 2.6,
+        "lr_neg": 0.93,
+        "source_pmids": [
+          26547467
+        ],
+        "summary_snippet": "Systematic Review (2015): Pain radiation to both arms was highly specific (96%) for ACS, with LR+ \u22482.6"
+      },
+      {
+        "diagnosis_id": 1,
+        "feature_type": "ecg",
+        "feature_text": "ST-segment depression on initial ECG",
+        "sensitivity": 0.27,
+        "specificity": 0.95,
+        "lr_pos": 5.3,
+        "lr_neg": 0.77,
+        "source_pmids": [
+          26547467
+        ],
+        "summary_snippet": "Systematic Review (2015): ST-segment depression on presentation ECG was specific (95%) for acute coronary syndrome (LR+ ~5.3)"
+      }
+    ],
+    "18307844": [
+      {
+        "diagnosis_id": 1,
+        "feature_type": "exam",
+        "feature_text": "Chest pain not reproducible by palpation (no chest wall tenderness)",
+        "sensitivity": 0.94,
+        "specificity": 0.36,
+        "lr_pos": 1.47,
+        "lr_neg": 0.17,
+        "source_pmids": [
+          18307844
+        ],
+        "summary_snippet": "Meta-analysis (2008): Absence of chest-wall tenderness was 94% sensitive for MI/ACS (LR\u2212 ~0.17), while presence of tenderness greatly reduced ACS likelihood"
+      },
+      {
+        "diagnosis_id": 1,
+        "feature_type": "symptom",
+        "feature_text": "Diaphoresis (sweating during chest pain)",
+        "sensitivity": 0.41,
+        "specificity": 0.86,
+        "lr_pos": 2.9,
+        "lr_neg": 0.69,
+        "source_pmids": [
+          18307844
+        ],
+        "summary_snippet": "Meta-analysis (2008): Diaphoresis was the strongest predictor of MI among symptoms (pooled LR+ \u22482.92, 95% CI 1.97\u20134.23)"
+      }
+    ],
+    "32363989": [
+      {
+        "diagnosis_id": 2,
+        "feature_type": "symptom",
+        "feature_text": "Heartburn (burning retrosternal pain)",
+        "sensitivity": 0.69,
+        "specificity": 0.75,
+        "lr_pos": 2.7,
+        "lr_neg": 0.42,
+        "source_pmids": [
+          32363989,
+          15956000
+        ],
+        "summary_snippet": "Systematic Review (2013): Typical GERD symptoms like heartburn significantly increase the odds of GERD-related chest pain (e.g., LR+ ~2.7 for heartburn)"
+      }
+    ],
+    "15956000": [
+      {
+        "diagnosis_id": 2,
+        "feature_type": "symptom",
+        "feature_text": "Heartburn (burning retrosternal pain)",
+        "sensitivity": 0.69,
+        "specificity": 0.75,
+        "lr_pos": 2.7,
+        "lr_neg": 0.42,
+        "source_pmids": [
+          32363989,
+          15956000
+        ],
+        "summary_snippet": "Systematic Review (2013): Typical GERD symptoms like heartburn significantly increase the odds of GERD-related chest pain (e.g., LR+ ~2.7 for heartburn)"
+      },
+      {
+        "diagnosis_id": 2,
+        "feature_type": "diagnostic_test",
+        "feature_text": "Positive high-dose PPI trial (symptom relief)",
+        "sensitivity": 0.8,
+        "specificity": 0.74,
+        "lr_pos": 3.1,
+        "lr_neg": 0.27,
+        "source_pmids": [
+          15956000
+        ],
+        "summary_snippet": "Meta-analysis (2005): A 1\u20134 week trial of high-dose proton pump inhibitor therapy is highly accurate for GERD-related chest pain (sens ~80%, spec ~74%). A positive PPI test had LR+ ~5.5 and LR\u2212 ~0.25 for diagnosing GERD as the chest pain etiology"
+      }
+    ],
+    "17904458": [
+      {
+        "diagnosis_id": 3,
+        "feature_type": "symptom",
+        "feature_text": "Sudden onset dyspnea and pleuritic chest pain",
+        "sensitivity": 0.84,
+        "specificity": 0.3,
+        "lr_pos": 1.2,
+        "lr_neg": 0.53,
+        "source_pmids": [
+          17904458
+        ],
+        "summary_snippet": "Systematic Review (2007): Most patients with acute PE report abrupt, severe dyspnea often with pleuritic chest pain (sensitivity ~84\u201390%)"
+      }
+    ],
+    "11980527": [
+      {
+        "diagnosis_id": 3,
+        "feature_type": "exam",
+        "feature_text": "Pulse rate >100 or unilateral leg swelling",
+        "sensitivity": 0.3,
+        "specificity": 0.9,
+        "lr_pos": 3.0,
+        "lr_neg": 0.78,
+        "source_pmids": [
+          11980527
+        ],
+        "summary_snippet": "Meta-analysis (2002): Clinical signs of DVT (e.g., unilateral leg swelling) are present in ~30% of PE patients and are fairly specific (LR+ ~5.7 if pulse or blood pressure differentials exist)"
+      },
+      {
+        "diagnosis_id": 5,
+        "feature_type": "exam",
+        "feature_text": "Pulse or blood pressure differential between limbs",
+        "sensitivity": 0.31,
+        "specificity": 0.95,
+        "lr_pos": 5.7,
+        "lr_neg": 0.72,
+        "source_pmids": [
+          11980527
+        ],
+        "summary_snippet": "Systematic Review (2002): A pulse or blood pressure differential between extremities was noted in ~31% of thoracic dissection patients and greatly increased the odds of dissection (LR+ ~5.7)"
+      },
+      {
+        "diagnosis_id": 5,
+        "feature_type": "imaging",
+        "feature_text": "Widened mediastinum on chest X-ray",
+        "sensitivity": 0.9,
+        "specificity": 0.33,
+        "lr_pos": 1.3,
+        "lr_neg": 0.3,
+        "source_pmids": [
+          11980527
+        ],
+        "summary_snippet": "Systematic Review (2002): An abnormal chest radiograph (e.g., widened mediastinum) is seen in ~90% of aortic dissection cases"
+      }
+    ],
+    "16248134": [
+      {
+        "diagnosis_id": 4,
+        "feature_type": "exam",
+        "feature_text": "Chest pain reproducible by chest wall palpation",
+        "sensitivity": 0.23,
+        "specificity": 0.98,
+        "lr_pos": 12.0,
+        "lr_neg": 0.78,
+        "source_pmids": [
+          16248134
+        ],
+        "summary_snippet": "Primary care study (2005): Focal chest wall tenderness on exam was highly specific (~98%) for musculoskeletal chest pain (LR+ ~12) but only present in ~23% of confirmed cases"
+      },
+      {
+        "diagnosis_id": 13,
+        "feature_type": "exam",
+        "feature_text": "Lung consolidation signs: egophony ('E-to-A' changes)",
+        "sensitivity": null,
+        "specificity": null,
+        "lr_pos": 8.6,
+        "lr_neg": null,
+        "source_pmids": [
+          16248134
+        ],
+        "summary_snippet": "Bedside Finding: Auscultation of egophony (nasal 'A' sound when the patient says 'E') over an area of suspected consolidation is highly predictive of pneumonia (LR+ ~8.6)"
+      },
+      {
+        "diagnosis_id": 13,
+        "feature_type": "exam",
+        "feature_text": "Fever >38\u00b0C (100.4\u00b0F) with cough and crackles",
+        "sensitivity": null,
+        "specificity": null,
+        "lr_pos": 2.1,
+        "lr_neg": null,
+        "source_pmids": [
+          16248134
+        ],
+        "summary_snippet": "Clinical Rule: The combination of fever, productive cough, and unilateral crackles significantly raises the probability of pneumonia. For example, fever >38\u00b0C has an LR+ ~2.1 for pneumonia in primary care"
+      }
+    ],
+    "35130666": [
+      {
+        "diagnosis_id": 6,
+        "feature_type": "history",
+        "feature_text": "Angina at rest (often late-night) relieved by nitrates",
+        "sensitivity": 0.95,
+        "specificity": 0.5,
+        "lr_pos": 1.9,
+        "lr_neg": 0.1,
+        "source_pmids": [
+          35130666
+        ],
+        "summary_snippet": "Guideline Update (2023): Vasospastic angina typically causes chest pain at rest (especially midnight to early morning) that responds rapidly to nitroglycerin"
+      }
+    ],
+    "25670418": [
+      {
+        "diagnosis_id": 6,
+        "feature_type": "ecg",
+        "feature_text": "Transient ST-segment elevations during episodes",
+        "sensitivity": 0.6,
+        "specificity": 0.99,
+        "lr_pos": 60.0,
+        "lr_neg": 0.4,
+        "source_pmids": [
+          25670418
+        ],
+        "summary_snippet": "Review (2015): Transient, diffuse ST-segment elevation during chest pain is virtually diagnostic of coronary spasm (specificity ~99%)"
+      }
+    ],
+    "9362970": [
+      {
+        "diagnosis_id": 6,
+        "feature_type": "history",
+        "feature_text": "History of migraine or Raynaud phenomenon",
+        "sensitivity": 0.22,
+        "specificity": 0.9,
+        "lr_pos": 2.2,
+        "lr_neg": 0.87,
+        "source_pmids": [
+          9362970
+        ],
+        "summary_snippet": "Case series (1997): Vasospastic angina patients more often have other vasospastic disorders. For example, Raynaud's phenomenon and migraine are significantly more prevalent in variant angina (\u223c20\u201330%) than in patients with typical angina (~5\u201310%)"
+      }
+    ],
+    "17325246": [
+      {
+        "diagnosis_id": 7,
+        "feature_type": "history",
+        "feature_text": "Chest pain within 1 hour of cocaine or amphetamine use",
+        "sensitivity": null,
+        "specificity": null,
+        "lr_pos": null,
+        "lr_neg": null,
+        "source_pmids": [
+          17325246
+        ],
+        "summary_snippet": "Epidemiologic Study (2007): Illicit stimulant use is a major trigger for MI. The risk of myocardial infarction increases ~24-fold within the first hour after cocaine ingestion"
+      },
+      {
+        "diagnosis_id": 7,
+        "feature_type": "history",
+        "feature_text": "Young patient with few cardiac risk factors but positive toxicology",
+        "sensitivity": null,
+        "specificity": null,
+        "lr_pos": null,
+        "lr_neg": null,
+        "source_pmids": [
+          17325246,
+          15999426
+        ],
+        "summary_snippet": "Registry Data: About 83% of patients with cocaine-induced MI are under 50 and lack typical risk factors"
+      }
+    ],
+    "15999426": [
+      {
+        "diagnosis_id": 7,
+        "feature_type": "history",
+        "feature_text": "Young patient with few cardiac risk factors but positive toxicology",
+        "sensitivity": null,
+        "specificity": null,
+        "lr_pos": null,
+        "lr_neg": null,
+        "source_pmids": [
+          17325246,
+          15999426
+        ],
+        "summary_snippet": "Registry Data: About 83% of patients with cocaine-induced MI are under 50 and lack typical risk factors"
+      }
+    ],
+    "18499566": [
+      {
+        "diagnosis_id": 8,
+        "feature_type": "symptom",
+        "feature_text": "Pleuritic chest pain relieved by sitting up/leaning forward",
+        "sensitivity": 0.98,
+        "specificity": 0.7,
+        "lr_pos": 3.3,
+        "lr_neg": 0.03,
+        "source_pmids": [
+          18499566
+        ],
+        "summary_snippet": "Clinical Review (2007): The hallmark is sharp, pleuritic chest pain that improves when the patient sits up and leans forward (present in ~95% of acute pericarditis)"
+      },
+      {
+        "diagnosis_id": 8,
+        "feature_type": "exam",
+        "feature_text": "Pericardial friction rub on auscultation",
+        "sensitivity": 0.35,
+        "specificity": 0.99,
+        "lr_pos": 35.0,
+        "lr_neg": 0.66,
+        "source_pmids": [
+          18499566
+        ],
+        "summary_snippet": "Clinical Review (2007): A pericardial friction rub is pathognomonic for acute pericarditis (specificity ~100%)"
+      },
+      {
+        "diagnosis_id": 8,
+        "feature_type": "ecg",
+        "feature_text": "Diffuse ST elevation with PR-segment depression on ECG",
+        "sensitivity": 0.8,
+        "specificity": 0.9,
+        "lr_pos": 8.0,
+        "lr_neg": 0.22,
+        "source_pmids": [
+          18499566
+        ],
+        "summary_snippet": "Guidelines (2015): Widespread concave ST elevations and PR depressions on ECG are classic for acute pericarditis (present in majority of idiopathic cases)"
+      }
+    ],
+    "3778367": [
+      {
+        "diagnosis_id": 9,
+        "feature_type": "history",
+        "feature_text": "Recent viral prodrome (fever, malaise) preceding symptoms",
+        "sensitivity": 0.6,
+        "specificity": 0.7,
+        "lr_pos": 2.0,
+        "lr_neg": 0.57,
+        "source_pmids": [
+          3778367
+        ],
+        "summary_snippet": "Review (2023): A recent febrile or viral illness is common in acute myocarditis (often reported in >50% of cases)"
+      }
+    ],
+    "11574942": [
+      {
+        "diagnosis_id": 9,
+        "feature_type": "lab",
+        "feature_text": "Elevated cardiac troponin with normal coronary arteries",
+        "sensitivity": 0.34,
+        "specificity": 0.89,
+        "lr_pos": 3.1,
+        "lr_neg": 0.74,
+        "source_pmids": [
+          11574942
+        ],
+        "summary_snippet": "Cohort Study (2003): Modest troponin elevation is found in about one-third of biopsy-proven myocarditis cases (sens ~34%)"
+      }
+    ],
+    "32130425": [
+      {
+        "diagnosis_id": 10,
+        "feature_type": "history",
+        "feature_text": "Intense emotional or physical stress trigger before onset",
+        "sensitivity": 0.82,
+        "specificity": 0.8,
+        "lr_pos": 4.1,
+        "lr_neg": 0.23,
+        "source_pmids": [
+          32130425
+        ],
+        "summary_snippet": "Registry Data (2020): Takotsubo syndrome (stress cardiomyopathy) is overwhelmingly seen in women (~90% of cases) and is typically precipitated by severe emotional or physical stress"
+      },
+      {
+        "diagnosis_id": 10,
+        "feature_type": "diagnostic_test",
+        "feature_text": "No obstructive CAD on angiography despite ACS presentation",
+        "sensitivity": null,
+        "specificity": null,
+        "lr_pos": null,
+        "lr_neg": null,
+        "source_pmids": [
+          32130425
+        ],
+        "summary_snippet": "ACC Review (2019): Takotsubo cardiomyopathy accounts for ~2\u20133% of all suspected acute coronary syndromes (and ~5% of ACS in women)"
+      }
+    ],
+    "9054277": [
+      {
+        "diagnosis_id": 11,
+        "feature_type": "exam",
+        "feature_text": "Delayed (slow-rising) carotid pulse ('pulsus parvus et tardus')",
+        "sensitivity": null,
+        "specificity": null,
+        "lr_pos": 20.0,
+        "lr_neg": null,
+        "source_pmids": [
+          9054277
+        ],
+        "summary_snippet": "Bedside Finding (1997): A slow, low-amplitude carotid upstroke is a classic sign of severe aortic stenosis. In a meta-analysis it had a very high positive likelihood ratio (ranging ~2.8 up to 130 when markedly delayed) for AS when assessed by experienced examiners"
+      }
+    ],
+    "29141769": [
+      {
+        "diagnosis_id": 11,
+        "feature_type": "exam",
+        "feature_text": "Systolic murmur that increases with Valsalva (and standing)",
+        "sensitivity": 0.9,
+        "specificity": 0.65,
+        "lr_pos": 2.6,
+        "lr_neg": 0.15,
+        "source_pmids": [
+          29141769
+        ],
+        "summary_snippet": "Physical Exam: The murmur of hypertrophic obstructive cardiomyopathy uniquely gets louder during the strain phase of Valsalva or on standing (due to decreased preload). These maneuvers increase murmur intensity in ~90% of HOCM cases"
+      }
+    ],
+    "32376961": [
+      {
+        "diagnosis_id": 12,
+        "feature_type": "exam",
+        "feature_text": "Unilateral absent or diminished breath sounds",
+        "sensitivity": 0.37,
+        "specificity": 0.89,
+        "lr_pos": 3.4,
+        "lr_neg": 0.71,
+        "source_pmids": [
+          32376961
+        ],
+        "summary_snippet": "Meta-analysis (2020): On lung exam, asymmetric or absent breath sounds on one side is highly specific (~89%) for pneumothorax (especially in trauma)"
+      },
+      {
+        "diagnosis_id": 12,
+        "feature_type": "exam",
+        "feature_text": "Hyperresonant percussion note on affected side",
+        "sensitivity": null,
+        "specificity": null,
+        "lr_pos": null,
+        "lr_neg": null,
+        "source_pmids": [
+          32376961
+        ],
+        "summary_snippet": "Textbook: A hyperresonant (very tympanic) percussion note over one hemithorax is a classic sign of pneumothorax. In practice it is often subtle; when present alongside absent breath sounds, it bolsters the diagnosis. These findings combined with acute pleuritic pain and dyspnea should prompt immediate imaging or needle decompression if tension is suspected"
+      }
+    ],
+    "15928256": [
+      {
+        "diagnosis_id": 14,
+        "feature_type": "history",
+        "feature_text": "Recurrent chest pain episodes with acute anxiety (panic attacks)",
+        "sensitivity": null,
+        "specificity": null,
+        "lr_pos": null,
+        "lr_neg": null,
+        "source_pmids": [
+          15928256
+        ],
+        "summary_snippet": "Epidemiology: Panic attacks are a common cause of noncardiac chest pain, especially in younger patients. Episodes typically last 10\u201330 minutes and include intense anxiety, palpitations, hyperventilation, and fear of dying. In chest pain clinics, up to 30\u201340% of patients without cardiac etiology meet criteria for panic or anxiety disorders"
+      }
+    ],
+    "28527502": [
+      {
+        "diagnosis_id": 14,
+        "feature_type": "screening_tool",
+        "feature_text": "Positive PHQ-Panic Disorder module (2-question screen)",
+        "sensitivity": 0.78,
+        "specificity": 0.98,
+        "lr_pos": 39.0,
+        "lr_neg": 0.25,
+        "source_pmids": [
+          28527502
+        ],
+        "summary_snippet": "Screening Study (2017): A brief Patient Health Questionnaire panic module showed 75\u201381% sensitivity and 96\u201399% specificity for panic disorder in primary care"
+      }
+    ]
+  }
+}

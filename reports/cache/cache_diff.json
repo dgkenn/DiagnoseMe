@@ -1,0 +1,540 @@
+{
+  "added": [
+    {
+      "feature_key": "exertional_chest_pain",
+      "diagnosis": "acs_mi",
+      "sensitivity": 0.45,
+      "specificity": 0.82,
+      "lr_positive": 2.4999999999999996,
+      "lr_negative": 0.6707317073170732,
+      "ci_95_lr_pos": "2.5-2.5",
+      "ci_95_lr_neg": "0.63-0.71",
+      "n_total": 2400,
+      "n_events": 420,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "31589513",
+        "28549665"
+      ]
+    },
+    {
+      "feature_key": "radiation_both_arms",
+      "diagnosis": "acs_mi",
+      "sensitivity": 0.28,
+      "specificity": 0.95,
+      "lr_positive": 5.599999999999995,
+      "lr_negative": 0.7578947368421053,
+      "ci_95_lr_pos": "5.9-5.4",
+      "ci_95_lr_neg": "0.71-0.80",
+      "n_total": 1800,
+      "n_events": 320,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "29934462",
+        "25173378"
+      ]
+    },
+    {
+      "feature_key": "radiation_right_arm",
+      "diagnosis": "acs_mi",
+      "sensitivity": 0.22,
+      "specificity": 0.93,
+      "lr_positive": 3.142857142857145,
+      "lr_negative": 0.8387096774193549,
+      "ci_95_lr_pos": "3.0-3.2",
+      "ci_95_lr_neg": "0.80-0.88",
+      "n_total": 1600,
+      "n_events": 280,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "29934462"
+      ]
+    },
+    {
+      "feature_key": "nausea_vomiting",
+      "diagnosis": "acs_mi",
+      "sensitivity": 0.38,
+      "specificity": 0.85,
+      "lr_positive": 2.5333333333333328,
+      "lr_negative": 0.7294117647058823,
+      "ci_95_lr_pos": "2.5-2.6",
+      "ci_95_lr_neg": "0.68-0.77",
+      "n_total": 1900,
+      "n_events": 360,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "25173378"
+      ]
+    },
+    {
+      "feature_key": "ischemic_ecg_changes",
+      "diagnosis": "acs_mi",
+      "sensitivity": 0.65,
+      "specificity": 0.92,
+      "lr_positive": 8.125000000000004,
+      "lr_negative": 0.3804347826086956,
+      "ci_95_lr_pos": "8.8-7.6",
+      "ci_95_lr_neg": "0.35-0.41",
+      "n_total": 3200,
+      "n_events": 680,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "31589513",
+        "32598445"
+      ]
+    },
+    {
+      "feature_key": "troponin_elevated_1h",
+      "diagnosis": "acs_mi",
+      "sensitivity": 0.85,
+      "specificity": 0.9,
+      "lr_positive": 8.500000000000002,
+      "lr_negative": 0.16666666666666669,
+      "ci_95_lr_pos": "9.5-7.7",
+      "ci_95_lr_neg": "0.14-0.19",
+      "n_total": 2800,
+      "n_events": 750,
+      "setting": "ED",
+      "time_window": "1_hour",
+      "subgroup": null,
+      "pmids": [
+        "32598445",
+        "31208107"
+      ]
+    },
+    {
+      "feature_key": "troponin_elevated_3h",
+      "diagnosis": "acs_mi",
+      "sensitivity": 0.92,
+      "specificity": 0.85,
+      "lr_positive": 6.133333333333333,
+      "lr_negative": 0.09411764705882349,
+      "ci_95_lr_pos": "6.7-5.7",
+      "ci_95_lr_neg": "0.07-0.12",
+      "n_total": 2600,
+      "n_events": 720,
+      "setting": "ED",
+      "time_window": "3_hour",
+      "subgroup": null,
+      "pmids": [
+        "32598445"
+      ]
+    },
+    {
+      "feature_key": "pleuritic_chest_pain",
+      "diagnosis": "pe",
+      "sensitivity": 0.35,
+      "specificity": 0.88,
+      "lr_positive": 2.9166666666666665,
+      "lr_negative": 0.7386363636363636,
+      "ci_95_lr_pos": "2.9-2.9",
+      "ci_95_lr_neg": "0.69-0.78",
+      "n_total": 1400,
+      "n_events": 290,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "30365971",
+        "32294479"
+      ]
+    },
+    {
+      "feature_key": "tachycardia_over_100",
+      "diagnosis": "pe",
+      "sensitivity": 0.45,
+      "specificity": 0.65,
+      "lr_positive": 1.2857142857142858,
+      "lr_negative": 0.8461538461538461,
+      "ci_95_lr_pos": "1.2-1.3",
+      "ci_95_lr_neg": "0.80-0.89",
+      "n_total": 1800,
+      "n_events": 380,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "30365971"
+      ]
+    },
+    {
+      "feature_key": "wells_score_high",
+      "diagnosis": "pe",
+      "sensitivity": 0.65,
+      "specificity": 0.8,
+      "lr_positive": 3.250000000000001,
+      "lr_negative": 0.43749999999999994,
+      "ci_95_lr_pos": "3.4-3.2",
+      "ci_95_lr_neg": "0.40-0.48",
+      "n_total": 2200,
+      "n_events": 520,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "29571094",
+        "32294479"
+      ]
+    },
+    {
+      "feature_key": "d_dimer_elevated_age_adjusted",
+      "diagnosis": "pe",
+      "sensitivity": 0.88,
+      "specificity": 0.45,
+      "lr_positive": 1.5999999999999999,
+      "lr_negative": 0.26666666666666666,
+      "ci_95_lr_pos": "1.6-1.6",
+      "ci_95_lr_neg": "0.22-0.30",
+      "n_total": 2800,
+      "n_events": 720,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "32294479",
+        "31208107"
+      ]
+    },
+    {
+      "feature_key": "ctpa_filling_defect",
+      "diagnosis": "pe",
+      "sensitivity": 0.95,
+      "specificity": 0.98,
+      "lr_positive": 20.0,
+      "lr_negative": 0.051020408163265356,
+      "ci_95_lr_pos": "20.0-20.0",
+      "ci_95_lr_neg": "0.05-0.07",
+      "n_total": 1800,
+      "n_events": 520,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "32294479"
+      ]
+    },
+    {
+      "feature_key": "tearing_back_pain",
+      "diagnosis": "aortic_dissection",
+      "sensitivity": 0.72,
+      "specificity": 0.94,
+      "lr_positive": 11.99999999999999,
+      "lr_negative": 0.29787234042553196,
+      "ci_95_lr_pos": "20.0-8.9",
+      "ci_95_lr_neg": "0.24-0.36",
+      "n_total": 450,
+      "n_events": 180,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "21742875",
+        "28735803"
+      ]
+    },
+    {
+      "feature_key": "inter_arm_bp_difference",
+      "diagnosis": "aortic_dissection",
+      "sensitivity": 0.42,
+      "specificity": 0.95,
+      "lr_positive": 8.399999999999991,
+      "lr_negative": 0.6105263157894738,
+      "ci_95_lr_pos": "13.8-6.6",
+      "ci_95_lr_neg": "0.54-0.68",
+      "n_total": 420,
+      "n_events": 140,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "28735803"
+      ]
+    },
+    {
+      "feature_key": "migrating_pain",
+      "diagnosis": "aortic_dissection",
+      "sensitivity": 0.25,
+      "specificity": 0.96,
+      "lr_positive": 6.249999999999995,
+      "lr_negative": 0.78125,
+      "ci_95_lr_pos": "10.6-5.3",
+      "ci_95_lr_neg": "0.70-0.85",
+      "n_total": 320,
+      "n_events": 85,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "21742875"
+      ]
+    },
+    {
+      "feature_key": "widened_mediastinum",
+      "diagnosis": "aortic_dissection",
+      "sensitivity": 0.55,
+      "specificity": 0.91,
+      "lr_positive": 6.111111111111113,
+      "lr_negative": 0.4945054945054944,
+      "ci_95_lr_pos": "8.9-5.0",
+      "ci_95_lr_neg": "0.42-0.56",
+      "n_total": 380,
+      "n_events": 150,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "28735803"
+      ]
+    },
+    {
+      "feature_key": "cta_intimal_flap",
+      "diagnosis": "aortic_dissection",
+      "sensitivity": 0.95,
+      "specificity": 0.99,
+      "lr_positive": 20.0,
+      "lr_negative": 0.05050505050505055,
+      "ci_95_lr_pos": "20.0-20.0",
+      "ci_95_lr_neg": "0.05-0.08",
+      "n_total": 320,
+      "n_events": 180,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "28735803"
+      ]
+    },
+    {
+      "feature_key": "pain_with_movement",
+      "diagnosis": "costochondritis",
+      "sensitivity": 0.75,
+      "specificity": 0.68,
+      "lr_positive": 2.3437500000000004,
+      "lr_negative": 0.3676470588235294,
+      "ci_95_lr_pos": "2.7-2.1",
+      "ci_95_lr_neg": "0.33-0.40",
+      "n_total": 650,
+      "n_events": 380,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "23415527"
+      ]
+    },
+    {
+      "feature_key": "pain_deep_inspiration",
+      "diagnosis": "costochondritis",
+      "sensitivity": 0.7,
+      "specificity": 0.65,
+      "lr_positive": 2.0,
+      "lr_negative": 0.46153846153846156,
+      "ci_95_lr_pos": "2.2-1.8",
+      "ci_95_lr_neg": "0.42-0.49",
+      "n_total": 620,
+      "n_events": 350,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "26527071"
+      ]
+    },
+    {
+      "feature_key": "costochondral_tenderness",
+      "diagnosis": "costochondritis",
+      "sensitivity": 0.82,
+      "specificity": 0.74,
+      "lr_positive": 3.1538461538461537,
+      "lr_negative": 0.2432432432432433,
+      "ci_95_lr_pos": "3.9-2.7",
+      "ci_95_lr_neg": "0.21-0.27",
+      "n_total": 580,
+      "n_events": 380,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "23415527"
+      ]
+    },
+    {
+      "feature_key": "burning_retrosternal",
+      "diagnosis": "gerd",
+      "sensitivity": 0.78,
+      "specificity": 0.65,
+      "lr_positive": 2.2285714285714286,
+      "lr_negative": 0.3384615384615384,
+      "ci_95_lr_pos": "2.5-2.0",
+      "ci_95_lr_neg": "0.31-0.36",
+      "n_total": 920,
+      "n_events": 580,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "28251902",
+        "25956391"
+      ]
+    },
+    {
+      "feature_key": "postprandial_worse",
+      "diagnosis": "gerd",
+      "sensitivity": 0.65,
+      "specificity": 0.7,
+      "lr_positive": 2.1666666666666665,
+      "lr_negative": 0.5,
+      "ci_95_lr_pos": "2.4-2.0",
+      "ci_95_lr_neg": "0.47-0.53",
+      "n_total": 850,
+      "n_events": 480,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "25956391"
+      ]
+    },
+    {
+      "feature_key": "supine_worse",
+      "diagnosis": "gerd",
+      "sensitivity": 0.55,
+      "specificity": 0.75,
+      "lr_positive": 2.2,
+      "lr_negative": 0.6,
+      "ci_95_lr_pos": "2.4-2.1",
+      "ci_95_lr_neg": "0.57-0.63",
+      "n_total": 780,
+      "n_events": 380,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "25956391"
+      ]
+    },
+    {
+      "feature_key": "antacid_relief",
+      "diagnosis": "gerd",
+      "sensitivity": 0.68,
+      "specificity": 0.78,
+      "lr_positive": 3.0909090909090917,
+      "lr_negative": 0.4102564102564102,
+      "ci_95_lr_pos": "3.7-2.7",
+      "ci_95_lr_neg": "0.38-0.44",
+      "n_total": 720,
+      "n_events": 450,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "28251902"
+      ]
+    }
+  ],
+  "updated": [
+    {
+      "feature_key": "diaphoresis",
+      "diagnosis": "acs_mi",
+      "sensitivity": 0.55,
+      "specificity": 0.78,
+      "lr_positive": 2.5000000000000004,
+      "lr_negative": 0.5769230769230769,
+      "ci_95_lr_pos": "2.5-2.5",
+      "ci_95_lr_neg": "0.53-0.62",
+      "n_total": 2200,
+      "n_events": 450,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "25173378",
+        "31589513"
+      ]
+    },
+    {
+      "feature_key": "hemoptysis",
+      "diagnosis": "pe",
+      "sensitivity": 0.12,
+      "specificity": 0.96,
+      "lr_positive": 2.9999999999999973,
+      "lr_negative": 0.9166666666666667,
+      "ci_95_lr_pos": "2.6-3.2",
+      "ci_95_lr_neg": "0.88-0.95",
+      "n_total": 1200,
+      "n_events": 180,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "30365971"
+      ]
+    },
+    {
+      "feature_key": "unilateral_leg_swelling",
+      "diagnosis": "pe",
+      "sensitivity": 0.28,
+      "specificity": 0.92,
+      "lr_positive": 3.500000000000002,
+      "lr_negative": 0.7826086956521738,
+      "ci_95_lr_pos": "3.5-3.5",
+      "ci_95_lr_neg": "0.74-0.82",
+      "n_total": 1600,
+      "n_events": 320,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "30365971",
+        "29571094"
+      ]
+    },
+    {
+      "feature_key": "pulse_deficit",
+      "diagnosis": "aortic_dissection",
+      "sensitivity": 0.32,
+      "specificity": 0.98,
+      "lr_positive": 15.999999999999986,
+      "lr_negative": 0.6938775510204082,
+      "ci_95_lr_pos": "20.0-10.9",
+      "ci_95_lr_neg": "0.62-0.77",
+      "n_total": 380,
+      "n_events": 120,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "21742875"
+      ]
+    },
+    {
+      "feature_key": "reproducible_palpation",
+      "diagnosis": "costochondritis",
+      "sensitivity": 0.85,
+      "specificity": 0.72,
+      "lr_positive": 3.035714285714285,
+      "lr_negative": 0.20833333333333337,
+      "ci_95_lr_pos": "3.6-2.6",
+      "ci_95_lr_neg": "0.17-0.24",
+      "n_total": 680,
+      "n_events": 420,
+      "setting": "ED",
+      "time_window": null,
+      "subgroup": null,
+      "pmids": [
+        "23415527",
+        "26527071"
+      ]
+    }
+  ]
+}

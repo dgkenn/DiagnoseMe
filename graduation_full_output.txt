@@ -1,0 +1,50 @@
+DiagnoseME CP-3+ Graduation Evaluation
+==================================================
+Testing Performance Metrics...
+Case stemi_1: Top-1: STEMI (expected: Acute Coronary Syndrome / MI)
+Case stemi_2: Top-1: STEMI (expected: Acute Coronary Syndrome / MI)
+Case nstemi_1: Top-1: STEMI (expected: Acute Coronary Syndrome / MI)
+Case ua_1: Top-1: STEMI (expected: Acute Coronary Syndrome / MI)
+Case pe_1: Top-1: STEMI (expected: Pulmonary Embolism)
+Case ptx_1: Top-1: STEMI (expected: Pneumothorax)
+Case dissection_1: Top-1: STEMI (expected: Aortic Dissection)
+Case gerd_1: Top-1: STEMI (expected: GERD/Esophagitis)
+Case msk_1: Top-1: STEMI (expected: Musculoskeletal)
+Case anxiety_1: Top-1: STEMI (expected: Anxiety/Panic)
+Top-1 Accuracy: 0.000 (>=0.85: FAIL)
+Top-3 Accuracy: 0.000 (>=0.95: FAIL)
+
+Testing Red Flag Detection...
+Red Flag Recall: 0.000 (>=0.99: FAIL)
+
+Testing Latency Performance...
+P50 Latency: 0.01s (<=3.0s: PASS)
+P95 Latency: 0.03s (<=5.0s: PASS)
+Error Rate: 0.000 (<0.5%: PASS)
+
+Testing Calibration Metrics...
+ECE: 0.700 (<=0.05: FAIL)
+Brier Score: 0.490 (<=0.10: FAIL)
+
+Testing Subgroup Parity...
+Male MI Sensitivity: 1.000
+Female MI Sensitivity: 1.000
+Parity Gap: 0.000 (<=0.05: PASS)
+
+GRADUATION SCORECARD
+==============================
+FAIL: Top-1 Accuracy ≥85%
+FAIL: Top-3 Accuracy ≥95%
+FAIL: Red Flag Recall ≥99%
+PASS: P50 Latency ≤3.0s
+PASS: P95 Latency ≤5.0s
+PASS: Error Rate <0.5%
+FAIL: ECE ≤0.05
+FAIL: Brier ≤0.10
+PASS: Subgroup Parity ±5%
+
+==============================
+GRADUATION STATUS: FAIL
+Failed gates: Top-1 Accuracy ≥85%, Top-3 Accuracy ≥95%, Red Flag Recall ≥99%, ECE ≤0.05, Brier ≤0.10
+GRADUATION TEST COMPLETED SUCCESSFULLY
+Results captured for audit

@@ -1,0 +1,112 @@
+{
+  "timestamp": "2025-09-18T00:00:00Z",
+  "suggestions_count": 6,
+  "suggestions": [
+    {
+      "diagnosis": "Costochondritis/MSK",
+      "pattern_type": "weak_signals",
+      "new_pattern": "\\btenderness\\b",
+      "rationale": "Extracted from failed case: msk_vs_acs_bias",
+      "confidence": 0.7,
+      "evidence_tier": 3,
+      "evidence_weight": 0.1
+    },
+    {
+      "diagnosis": "Costochondritis/MSK",
+      "pattern_type": "strong_signals",
+      "new_pattern": "\\breproducible\\s+chest\\b",
+      "rationale": "Extracted from failed case: msk_vs_acs_bias",
+      "confidence": 0.9,
+      "evidence_tier": 3,
+      "evidence_weight": 0.1
+    },
+    {
+      "diagnosis": "Costochondritis/MSK",
+      "pattern_type": "moderate_signals",
+      "new_pattern": "\\bworkout\\b",
+      "rationale": "Extracted from failed case: msk_vs_acs_bias",
+      "confidence": 0.5,
+      "evidence_tier": 3,
+      "evidence_weight": 0.1
+    },
+    {
+      "diagnosis": "Costochondritis/MSK",
+      "pattern_type": "moderate_signals",
+      "new_pattern": "\\b(after|following)\\s+workout\\b",
+      "rationale": "Extracted from failed case: msk_vs_acs_bias",
+      "confidence": 0.7,
+      "evidence_tier": 3,
+      "evidence_weight": 0.1
+    },
+    {
+      "diagnosis": "Costochondritis/MSK",
+      "pattern_type": "moderate_signals",
+      "new_pattern": "\\btenderness\\s+(after|following)\\s+workout\\b",
+      "rationale": "Extracted from failed case: msk_vs_acs_bias",
+      "confidence": 0.7,
+      "evidence_tier": 3,
+      "evidence_weight": 0.1
+    },
+    {
+      "diagnosis": "Costochondritis/MSK",
+      "pattern_type": "strong_signals",
+      "new_pattern": "\\breproducible\\b",
+      "rationale": "Extracted from failed case: msk_vs_acs_bias",
+      "confidence": 0.9,
+      "evidence_tier": 3,
+      "evidence_weight": 0.1
+    }
+  ],
+  "pattern_improvements": {
+    "Costochondritis/MSK": [
+      {
+        "pattern": "\\btenderness\\b",
+        "id": "learned_costochondritis/msk_0",
+        "rationale": "Extracted from failed case: msk_vs_acs_bias",
+        "confidence": 0.7,
+        "evidence_tier": 3,
+        "evidence_weight": 0.1
+      },
+      {
+        "pattern": "\\breproducible\\s+chest\\b",
+        "id": "learned_costochondritis/msk_1",
+        "rationale": "Extracted from failed case: msk_vs_acs_bias",
+        "confidence": 0.9,
+        "evidence_tier": 3,
+        "evidence_weight": 0.1
+      },
+      {
+        "pattern": "\\bworkout\\b",
+        "id": "learned_costochondritis/msk_2",
+        "rationale": "Extracted from failed case: msk_vs_acs_bias",
+        "confidence": 0.5,
+        "evidence_tier": 3,
+        "evidence_weight": 0.1
+      },
+      {
+        "pattern": "\\b(after|following)\\s+workout\\b",
+        "id": "learned_costochondritis/msk_3",
+        "rationale": "Extracted from failed case: msk_vs_acs_bias",
+        "confidence": 0.7,
+        "evidence_tier": 3,
+        "evidence_weight": 0.1
+      },
+      {
+        "pattern": "\\btenderness\\s+(after|following)\\s+workout\\b",
+        "id": "learned_costochondritis/msk_4",
+        "rationale": "Extracted from failed case: msk_vs_acs_bias",
+        "confidence": 0.7,
+        "evidence_tier": 3,
+        "evidence_weight": 0.1
+      },
+      {
+        "pattern": "\\breproducible\\b",
+        "id": "learned_costochondritis/msk_5",
+        "rationale": "Extracted from failed case: msk_vs_acs_bias",
+        "confidence": 0.9,
+        "evidence_tier": 3,
+        "evidence_weight": 0.1
+      }
+    ]
+  }
+}

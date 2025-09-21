@@ -1,0 +1,1 @@
+# Safety module for red-flag detection and calibration

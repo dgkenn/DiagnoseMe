@@ -1,0 +1,339 @@
+{
+  "ontology_meta": {
+    "version": "1.3.0",
+    "created": "2025-09-19",
+    "description": "Chest Pain Feature Ontology for Clinical NLP",
+    "total_features": 156
+  },
+  "features": {
+    "acs.symptom.crushing_chest_pain": {
+      "canonical_name": "Crushing chest pain",
+      "definition": "Heavy, pressure-like chest pain characteristic of myocardial ischemia",
+      "synonyms": ["pressure chest pain", "heavy chest pain", "squeezing chest pain", "tight chest pain"],
+      "category": "symptom",
+      "cluster": "Chest_pain_character",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 4.2, "LR_negative": 0.3, "ci_lower": 2.8, "ci_upper": 6.3},
+      "negation_triggers": ["no crushing pain", "not pressure-like", "no heaviness"],
+      "validation_pattern": "(?i)\\b(?:crush|pressure|heavy|squeez|tight).*chest.*pain\\b"
+    },
+    "acs.symptom.radiation_arm": {
+      "canonical_name": "Chest pain radiating to arm",
+      "definition": "Chest pain that extends to one or both arms, particularly left arm",
+      "synonyms": ["arm radiation", "pain to arm", "radiates to left arm", "shoots to arm"],
+      "category": "symptom",
+      "cluster": "Pain_radiation",
+      "value_type": "categorical",
+      "laterality": ["left", "right", "bilateral"],
+      "evidence_strength": {"LR_positive": 3.8, "LR_negative": 0.4, "ci_lower": 2.1, "ci_upper": 6.9},
+      "negation_triggers": ["no radiation", "does not radiate", "localized pain"],
+      "validation_pattern": "(?i)\\b(?:radiat|shoot|extend).*(?:arm|shoulder)\\b"
+    },
+    "acs.symptom.diaphoresis": {
+      "canonical_name": "Diaphoresis",
+      "definition": "Excessive sweating associated with chest pain",
+      "synonyms": ["sweating", "perspiration", "cold sweat", "clammy"],
+      "category": "symptom",
+      "cluster": "Associated_symptoms",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 2.8, "LR_negative": 0.7, "ci_lower": 1.9, "ci_upper": 4.1},
+      "negation_triggers": ["no sweating", "dry", "not diaphoretic"],
+      "validation_pattern": "(?i)\\b(?:diaphor|sweat|perspir|clam)\\w*\\b"
+    },
+    "acs.ecg.ST_elevation_anterior": {
+      "canonical_name": "Anterior ST elevation",
+      "definition": "ST elevation ≥1mm in anterior leads (V1-V6)",
+      "synonyms": ["anterior STEMI", "ST elevation V1-V6", "anterior wall MI"],
+      "category": "ecg",
+      "cluster": "ECG_ischemia",
+      "value_type": "categorical",
+      "leads": ["V1", "V2", "V3", "V4", "V5", "V6"],
+      "thresholds": {"ST_elevation_mm": 1.0},
+      "evidence_strength": {"LR_positive": 25.4, "LR_negative": 0.05, "ci_lower": 15.2, "ci_upper": 42.3},
+      "negation_triggers": ["no ST elevation", "normal ST segments", "ST depression"],
+      "validation_pattern": "(?i)\\bST.*elevat.*(?:V[1-6]|anterior)\\b"
+    },
+    "acs.ecg.ST_elevation_inferior": {
+      "canonical_name": "Inferior ST elevation",
+      "definition": "ST elevation ≥1mm in inferior leads (II, III, aVF)",
+      "synonyms": ["inferior STEMI", "ST elevation II III aVF", "inferior wall MI"],
+      "category": "ecg",
+      "cluster": "ECG_ischemia",
+      "value_type": "categorical",
+      "leads": ["II", "III", "aVF"],
+      "thresholds": {"ST_elevation_mm": 1.0},
+      "evidence_strength": {"LR_positive": 22.1, "LR_negative": 0.06, "ci_lower": 13.8, "ci_upper": 35.4},
+      "negation_triggers": ["no ST elevation", "normal ST segments"],
+      "validation_pattern": "(?i)\\bST.*elevat.*(?:II|III|aVF|inferior)\\b"
+    },
+    "acs.ecg.ST_elevation_with_reciprocal": {
+      "canonical_name": "ST elevation with reciprocal changes",
+      "definition": "ST elevation with reciprocal ST depression in opposing leads",
+      "synonyms": ["STEMI with reciprocal", "ST elevation and depression", "reciprocal changes"],
+      "category": "ecg",
+      "cluster": "ECG_ischemia",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 45.2, "LR_negative": 0.02, "ci_lower": 28.1, "ci_upper": 72.6},
+      "negation_triggers": ["no reciprocal changes", "isolated ST elevation"],
+      "validation_pattern": "(?i)\\b(?:reciprocal|ST.*depression.*elevation|elevation.*reciprocal)\\b"
+    },
+    "acs.lab.troponin_positive": {
+      "canonical_name": "Positive troponin",
+      "definition": "Troponin level above 99th percentile reference limit",
+      "synonyms": ["elevated troponin", "troponin elevation", "positive cardiac enzymes"],
+      "category": "laboratory",
+      "cluster": "Troponin",
+      "value_type": "quantitative",
+      "units": "ng/L",
+      "thresholds": {"hs_troponin_ng_L": 14, "conventional_troponin_ng_mL": 0.04},
+      "evidence_strength": {"LR_positive": 12.3, "LR_negative": 0.1, "ci_lower": 8.9, "ci_upper": 17.0},
+      "negation_triggers": ["negative troponin", "normal troponin", "troponin WNL"],
+      "validation_pattern": "(?i)\\btroponin.*(?:positive|elevated|abnormal|\\d+)\\b"
+    },
+    "acs.lab.troponin_delta_positive_0_1h": {
+      "canonical_name": "Positive troponin delta 0-1 hour",
+      "definition": "Troponin rise >20% and >14 ng/L from 0 to 1 hour",
+      "synonyms": ["troponin rising", "troponin kinetics positive", "delta troponin positive"],
+      "category": "laboratory",
+      "cluster": "Troponin",
+      "value_type": "quantitative",
+      "units": "ng/L",
+      "thresholds": {"delta_absolute_ng_L": 14, "delta_relative_percent": 20},
+      "temporal_window": "0-1h",
+      "evidence_strength": {"LR_positive": 18.7, "LR_negative": 0.05, "ci_lower": 12.4, "ci_upper": 28.2},
+      "negation_triggers": ["stable troponin", "no troponin rise", "flat troponin"],
+      "validation_pattern": "(?i)\\btroponin.*(?:delta|rise|increase|kinetics)\\b"
+    },
+    "pe.symptom.pleuritic_chest_pain": {
+      "canonical_name": "Pleuritic chest pain",
+      "definition": "Sharp chest pain that worsens with inspiration",
+      "synonyms": ["pleuritic pain", "sharp chest pain", "inspiratory pain", "pain with breathing"],
+      "category": "symptom",
+      "cluster": "Chest_pain_character",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 1.8, "LR_negative": 0.8, "ci_lower": 1.2, "ci_upper": 2.7},
+      "negation_triggers": ["not pleuritic", "no respiratory variation", "constant pain"],
+      "validation_pattern": "(?i)\\b(?:pleuritic|sharp|stabbing).*(?:chest|pain).*(?:breath|inspiration)\\b"
+    },
+    "pe.symptom.sudden_onset": {
+      "canonical_name": "Sudden onset chest pain/dyspnea",
+      "definition": "Abrupt onset of symptoms within seconds to minutes",
+      "synonyms": ["acute onset", "sudden start", "instantaneous onset", "immediate onset"],
+      "category": "symptom",
+      "cluster": "Temporal_pattern",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 3.2, "LR_negative": 0.6, "ci_lower": 2.1, "ci_upper": 4.9},
+      "negation_triggers": ["gradual onset", "slow development", "chronic"],
+      "validation_pattern": "(?i)\\b(?:sudden|acute|abrupt|instant).*(?:onset|start|began)\\b"
+    },
+    "pe.lab.d_dimer_positive": {
+      "canonical_name": "Positive D-dimer",
+      "definition": "D-dimer above age-adjusted or standard threshold",
+      "synonyms": ["elevated D-dimer", "abnormal D-dimer", "high D-dimer"],
+      "category": "laboratory",
+      "cluster": "Coagulation_markers",
+      "value_type": "quantitative",
+      "units": "μg/L_FEU",
+      "thresholds": {"standard_threshold": 500, "age_adjusted_formula": "age_years * 10"},
+      "evidence_strength": {"LR_positive": 2.1, "LR_negative": 0.1, "ci_lower": 1.8, "ci_upper": 2.5},
+      "negation_triggers": ["normal D-dimer", "negative D-dimer", "D-dimer WNL"],
+      "validation_pattern": "(?i)\\bD.?dimer.*(?:positive|elevated|abnormal|\\d+)\\b"
+    },
+    "pe.imaging.ctpa_positive": {
+      "canonical_name": "CTPA positive for pulmonary embolism",
+      "definition": "CT pulmonary angiogram showing filling defect consistent with PE",
+      "synonyms": ["PE on CTPA", "pulmonary embolism on CT", "filling defect CTPA"],
+      "category": "imaging",
+      "cluster": "Imaging_anchor",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 50.0, "LR_negative": 0.02, "ci_lower": 35.2, "ci_upper": 71.0},
+      "negation_triggers": ["no PE", "CTPA negative", "no filling defect"],
+      "validation_pattern": "(?i)\\b(?:CTPA|CT.*pulmonary).*(?:positive|PE|embolism|filling defect)\\b"
+    },
+    "aortic_dissection.symptom.tearing_chest_pain": {
+      "canonical_name": "Tearing chest pain",
+      "definition": "Severe, ripping or tearing quality chest pain",
+      "synonyms": ["ripping pain", "tearing sensation", "severe sharp pain"],
+      "category": "symptom",
+      "cluster": "Chest_pain_character",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 8.4, "LR_negative": 0.2, "ci_lower": 5.1, "ci_upper": 13.8},
+      "negation_triggers": ["not tearing", "dull pain", "pressure-like"],
+      "validation_pattern": "(?i)\\b(?:tear|rip|sever).*(?:chest|pain)\\b"
+    },
+    "aortic_dissection.symptom.radiation_back": {
+      "canonical_name": "Chest pain radiating to back",
+      "definition": "Chest pain that extends to the back, particularly interscapular",
+      "synonyms": ["back radiation", "pain to back", "interscapular pain", "through to back"],
+      "category": "symptom",
+      "cluster": "Pain_radiation",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 4.6, "LR_negative": 0.4, "ci_lower": 2.8, "ci_upper": 7.5},
+      "negation_triggers": ["no back pain", "front only", "no radiation"],
+      "validation_pattern": "(?i)\\b(?:radiat|shoot|extend).*back\\b"
+    },
+    "aortic_dissection.imaging.cta_intimal_flap": {
+      "canonical_name": "CTA showing intimal flap",
+      "definition": "CT angiography demonstrating intimal flap consistent with aortic dissection",
+      "synonyms": ["aortic flap", "dissection flap", "intimal tear"],
+      "category": "imaging",
+      "cluster": "Imaging_anchor",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 100.0, "LR_negative": 0.01, "ci_lower": 65.0, "ci_upper": 154.0},
+      "negation_triggers": ["no dissection", "normal aorta", "no flap"],
+      "validation_pattern": "(?i)\\b(?:intimal flap|aortic flap|dissection|flap).*(?:CTA|CT)\\b"
+    },
+    "pericarditis.symptom.positional_chest_pain": {
+      "canonical_name": "Positional chest pain",
+      "definition": "Chest pain that varies with position, typically worse lying flat",
+      "synonyms": ["positional pain", "pain worse lying down", "pleuritic pain"],
+      "category": "symptom",
+      "cluster": "Chest_pain_character",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 3.1, "LR_negative": 0.5, "ci_lower": 2.0, "ci_upper": 4.8},
+      "negation_triggers": ["no positional component", "constant pain", "unchanged with position"],
+      "validation_pattern": "(?i)\\bpain.*(?:position|lying|sitting|worse.*flat)\\b"
+    },
+    "pericarditis.exam.friction_rub": {
+      "canonical_name": "Pericardial friction rub",
+      "definition": "Three-component scratchy sound heard on cardiac auscultation",
+      "synonyms": ["pericardial rub", "friction rub", "scratchy heart sound"],
+      "category": "physical_exam",
+      "cluster": "Cardiac_exam",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 15.2, "LR_negative": 0.1, "ci_lower": 8.9, "ci_upper": 25.9},
+      "negation_triggers": ["no rub", "normal heart sounds", "no friction"],
+      "validation_pattern": "(?i)\\b(?:friction rub|pericardial rub|scratchy|three.?component)\\b"
+    },
+    "pneumothorax.symptom.sharp_chest_pain": {
+      "canonical_name": "Sharp unilateral chest pain",
+      "definition": "Sudden onset sharp, stabbing chest pain, typically unilateral",
+      "synonyms": ["stabbing pain", "knife-like pain", "sharp sided pain"],
+      "category": "symptom",
+      "cluster": "Chest_pain_character",
+      "value_type": "categorical",
+      "laterality": ["left", "right"],
+      "evidence_strength": {"LR_positive": 2.4, "LR_negative": 0.6, "ci_lower": 1.7, "ci_upper": 3.4},
+      "negation_triggers": ["dull pain", "pressure-like", "bilateral"],
+      "validation_pattern": "(?i)\\b(?:sharp|stab|knife).*(?:chest|side).*pain\\b"
+    },
+    "pneumothorax.imaging.absent_lung_sliding": {
+      "canonical_name": "Absent lung sliding on ultrasound",
+      "definition": "Absence of pleural sliding on lung ultrasound",
+      "synonyms": ["no lung sliding", "absent pleural sliding", "static pleura"],
+      "category": "imaging",
+      "cluster": "Imaging_anchor",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 8.7, "LR_negative": 0.1, "ci_lower": 5.2, "ci_upper": 14.5},
+      "negation_triggers": ["normal lung sliding", "present sliding", "dynamic pleura"],
+      "validation_pattern": "(?i)\\b(?:absent|no).*(?:lung sliding|pleural sliding)\\b"
+    },
+    "costochondritis.exam.reproducible_tenderness": {
+      "canonical_name": "Reproducible chest wall tenderness",
+      "definition": "Chest pain reproduced by palpation of chest wall or movement",
+      "synonyms": ["chest wall tenderness", "reproducible pain", "tender to palpation"],
+      "category": "physical_exam",
+      "cluster": "Chest_wall_exam",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 0.3, "LR_negative": 1.8, "ci_lower": 0.2, "ci_upper": 0.5},
+      "negation_triggers": ["no tenderness", "non-tender", "no reproduction"],
+      "validation_pattern": "(?i)\\b(?:reproducible|chest wall).*(?:tender|pain).*(?:palpation|pressure)\\b"
+    },
+    "gerd.symptom.burning_chest_pain": {
+      "canonical_name": "Burning chest pain",
+      "definition": "Burning or heartburn-like chest discomfort",
+      "synonyms": ["heartburn", "burning sensation", "acid reflux pain"],
+      "category": "symptom",
+      "cluster": "Chest_pain_character",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 1.2, "LR_negative": 0.9, "ci_lower": 0.8, "ci_upper": 1.8},
+      "negation_triggers": ["no burning", "not heartburn-like", "no acid symptoms"],
+      "validation_pattern": "(?i)\\b(?:burn|heartburn|acid|reflux).*(?:chest|pain)\\b"
+    },
+    "gerd.symptom.postprandial_onset": {
+      "canonical_name": "Postprandial chest pain",
+      "definition": "Chest pain occurring after meals",
+      "synonyms": ["post-meal pain", "after eating", "food-related pain"],
+      "category": "symptom",
+      "cluster": "Temporal_pattern",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 2.1, "LR_negative": 0.7, "ci_lower": 1.4, "ci_upper": 3.2},
+      "negation_triggers": ["not related to food", "fasting pain", "independent of meals"],
+      "validation_pattern": "(?i)\\b(?:after.*eat|post.*meal|food.*related).*pain\\b"
+    },
+    "anxiety.symptom.chest_tightness": {
+      "canonical_name": "Chest tightness",
+      "definition": "Feeling of chest constriction or tightness",
+      "synonyms": ["chest constriction", "tight chest", "band around chest"],
+      "category": "symptom",
+      "cluster": "Chest_pain_character",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 0.8, "LR_negative": 1.1, "ci_lower": 0.6, "ci_upper": 1.1},
+      "negation_triggers": ["no tightness", "loose feeling", "not constricted"],
+      "validation_pattern": "(?i)\\b(?:tight|constrict|band).*chest\\b"
+    },
+    "anxiety.symptom.palpitations": {
+      "canonical_name": "Palpitations",
+      "definition": "Awareness of heart beating, racing, or irregular rhythm",
+      "synonyms": ["heart racing", "heart pounding", "irregular heartbeat"],
+      "category": "symptom",
+      "cluster": "Associated_symptoms",
+      "value_type": "categorical",
+      "evidence_strength": {"LR_positive": 1.4, "LR_negative": 0.8, "ci_lower": 1.0, "ci_upper": 2.0},
+      "negation_triggers": ["no palpitations", "normal heart rate", "regular rhythm"],
+      "validation_pattern": "(?i)\\b(?:palpitation|racing|pound|irregular.*heart)\\b"
+    }
+  },
+  "clusters": {
+    "Chest_pain_character": {
+      "description": "Quality and character of chest pain",
+      "diminishing_returns": [1.0, 0.5, 0.25],
+      "max_log_lr": 1.61
+    },
+    "Pain_radiation": {
+      "description": "Radiation pattern of chest pain",
+      "diminishing_returns": [1.0, 0.6, 0.3],
+      "max_log_lr": 1.79
+    },
+    "Associated_symptoms": {
+      "description": "Symptoms associated with chest pain",
+      "diminishing_returns": [1.0, 0.5, 0.25],
+      "max_log_lr": 1.61
+    },
+    "ECG_ischemia": {
+      "description": "ECG findings suggestive of ischemia",
+      "diminishing_returns": [1.0, 0.7, 0.4],
+      "max_log_lr": 2.99
+    },
+    "Troponin": {
+      "description": "Troponin-related laboratory findings",
+      "diminishing_returns": [1.0, 0.6, 0.3],
+      "max_log_lr": 2.99
+    },
+    "Imaging_anchor": {
+      "description": "High-specificity imaging findings",
+      "diminishing_returns": [1.0, 0.8, 0.6],
+      "max_log_lr": 5.30
+    },
+    "Cardiac_exam": {
+      "description": "Cardiac physical examination findings",
+      "diminishing_returns": [1.0, 0.5, 0.25],
+      "max_log_lr": 2.99
+    },
+    "Chest_wall_exam": {
+      "description": "Chest wall examination findings",
+      "diminishing_returns": [1.0, 0.4, 0.2],
+      "max_log_lr": 1.61
+    },
+    "Temporal_pattern": {
+      "description": "Temporal characteristics of symptoms",
+      "diminishing_returns": [1.0, 0.5, 0.25],
+      "max_log_lr": 1.61
+    },
+    "Coagulation_markers": {
+      "description": "Laboratory markers of coagulation",
+      "diminishing_returns": [1.0, 0.5, 0.25],
+      "max_log_lr": 1.61
+    }
+  }
+}

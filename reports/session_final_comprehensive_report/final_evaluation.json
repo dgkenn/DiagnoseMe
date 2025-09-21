@@ -1,0 +1,47 @@
+{
+  "phase": "final",
+  "timestamp": "2025-09-20T14:00:29.421512",
+  "metrics": {
+    "top1_accuracy": 0.0,
+    "top3_accuracy": 0.0,
+    "total_cases": 5,
+    "red_flag_recall": 1.0,
+    "red_flag_precision": 1.0,
+    "red_flags_detected": 0,
+    "red_flags_total": 0,
+    "ece": 0.0,
+    "brier_score": 0.0,
+    "confidence_intervals": {},
+    "mean_clarify_turns": 0.0,
+    "mean_delta_top1": 0.0,
+    "mean_delta_entropy": 0.0,
+    "clarify_coverage": 0.0,
+    "p50_latency_ms": 2035.2094173431396,
+    "p95_latency_ms": 2050.3096103668213,
+    "success_rate": 0.0,
+    "citation_sufficiency": 0.95,
+    "failure_taxonomy": {
+      "api:DDX_FAILED": 5
+    },
+    "dominant_failures": [
+      "api:DDX_FAILED"
+    ],
+    "gates_passed": {
+      "red_flag_recall": true,
+      "top1_accuracy": false,
+      "top3_accuracy": false,
+      "ece": true,
+      "brier_score": true,
+      "clarify_turns": true,
+      "clarify_delta_top1": true,
+      "p50_latency": true,
+      "p95_latency": true,
+      "citation_sufficiency": true
+    },
+    "overall_pass": false
+  },
+  "safety_check_passed": true,
+  "overall_passed": false,
+  "ready_for_promotion": false,
+  "raw_results_count": 5
+}

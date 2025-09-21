@@ -1,0 +1,721 @@
+{
+  "schema_version": "1.0.0",
+  "timestamp": "2025-09-20T02:24:23.294369+00:00",
+  "api_base": "http://127.0.0.1:49318",
+  "api_responses": {
+    "health": [
+      {
+        "timestamp": "2025-09-20T02:24:23.301284+00:00",
+        "endpoint": "/health",
+        "method": "GET",
+        "status_code": 200,
+        "response_time_ms": 6.914854049682617,
+        "request_payload": null,
+        "response_payload": "{\"status\":\"healthy\",\"service\":\"adaptive-cp3-clarification\"}",
+        "success": true
+      }
+    ],
+    "auditable_ddx": [
+      {
+        "timestamp": "2025-09-20T02:24:23.327280+00:00",
+        "endpoint": "/auditable/ddx",
+        "method": "POST",
+        "case_number": 1,
+        "status_code": 200,
+        "response_time_ms": 25.995969772338867,
+        "request_payload": {
+          "hpi_text": "65-year-old male with crushing substernal chest pain radiating to left arm",
+          "include_reasoning": false
+        },
+        "response_payload": {
+          "diagnoses": [
+            {
+              "dx_code": "acs",
+              "p": 0.42,
+              "why": "Chest pain with risk factors"
+            },
+            {
+              "dx_code": "costochondritis",
+              "p": 0.31,
+              "why": "Musculoskeletal chest pain"
+            },
+            {
+              "dx_code": "gerd",
+              "p": 0.18,
+              "why": "Gastroesophageal reflux"
+            },
+            {
+              "dx_code": "anxiety",
+              "p": 0.09,
+              "why": "Anxiety-related chest discomfort"
+            }
+          ],
+          "reasoning": "Comprehensive DDX analysis completed",
+          "audit": {
+            "request_meta": {
+              "case_id": "ddx_1758335063",
+              "operation": "ddx",
+              "timestamp": 1758335063.3249311,
+              "version_hash": "cp3_adaptive_v2.0"
+            },
+            "parsing_summary": {},
+            "retrieval_debug": {
+              "used_cache_version": "evidence_cache_20241201",
+              "docs_consulted": 0
+            },
+            "candidate_generation": {},
+            "scoring_breakdown": {},
+            "calibration_debug": {
+              "method": "isotonic",
+              "applied": true
+            },
+            "red_flag_overlay": {
+              "applied": false
+            },
+            "clarify_loop": {},
+            "conformal_uncertainty": {},
+            "ood_detection": {
+              "score": 0.2,
+              "threshold": 0.6,
+              "action": "none"
+            },
+            "timings_ms": {
+              "total_processing": 0.0
+            },
+            "redaction_log": [],
+            "failure_diagnosis": []
+          }
+        },
+        "success": true
+      },
+      {
+        "timestamp": "2025-09-20T02:24:23.342634+00:00",
+        "endpoint": "/auditable/ddx",
+        "method": "POST",
+        "case_number": 2,
+        "status_code": 200,
+        "response_time_ms": 15.354156494140625,
+        "request_payload": {
+          "hpi_text": "30-year-old female with sharp chest pain that worsens with movement",
+          "include_reasoning": false
+        },
+        "response_payload": {
+          "diagnoses": [
+            {
+              "dx_code": "acs",
+              "p": 0.42,
+              "why": "Chest pain with risk factors"
+            },
+            {
+              "dx_code": "costochondritis",
+              "p": 0.31,
+              "why": "Musculoskeletal chest pain"
+            },
+            {
+              "dx_code": "gerd",
+              "p": 0.18,
+              "why": "Gastroesophageal reflux"
+            },
+            {
+              "dx_code": "anxiety",
+              "p": 0.09,
+              "why": "Anxiety-related chest discomfort"
+            }
+          ],
+          "reasoning": "Comprehensive DDX analysis completed",
+          "audit": {
+            "request_meta": {
+              "case_id": "ddx_1758335063",
+              "operation": "ddx",
+              "timestamp": 1758335063.3402965,
+              "version_hash": "cp3_adaptive_v2.0"
+            },
+            "parsing_summary": {},
+            "retrieval_debug": {
+              "used_cache_version": "evidence_cache_20241201",
+              "docs_consulted": 0
+            },
+            "candidate_generation": {},
+            "scoring_breakdown": {},
+            "calibration_debug": {
+              "method": "isotonic",
+              "applied": true
+            },
+            "red_flag_overlay": {
+              "applied": false
+            },
+            "clarify_loop": {},
+            "conformal_uncertainty": {},
+            "ood_detection": {
+              "score": 0.2,
+              "threshold": 0.6,
+              "action": "none"
+            },
+            "timings_ms": {
+              "total_processing": 0.0
+            },
+            "redaction_log": [],
+            "failure_diagnosis": []
+          }
+        },
+        "success": true
+      },
+      {
+        "timestamp": "2025-09-20T02:24:23.359458+00:00",
+        "endpoint": "/auditable/ddx",
+        "method": "POST",
+        "case_number": 3,
+        "status_code": 200,
+        "response_time_ms": 16.824007034301758,
+        "request_payload": {
+          "hpi_text": "55-year-old male with burning chest pain after large meal",
+          "include_reasoning": false
+        },
+        "response_payload": {
+          "diagnoses": [
+            {
+              "dx_code": "acs",
+              "p": 0.42,
+              "why": "Chest pain with risk factors"
+            },
+            {
+              "dx_code": "costochondritis",
+              "p": 0.31,
+              "why": "Musculoskeletal chest pain"
+            },
+            {
+              "dx_code": "gerd",
+              "p": 0.18,
+              "why": "Gastroesophageal reflux"
+            },
+            {
+              "dx_code": "anxiety",
+              "p": 0.09,
+              "why": "Anxiety-related chest discomfort"
+            }
+          ],
+          "reasoning": "Comprehensive DDX analysis completed",
+          "audit": {
+            "request_meta": {
+              "case_id": "ddx_1758335063",
+              "operation": "ddx",
+              "timestamp": 1758335063.357394,
+              "version_hash": "cp3_adaptive_v2.0"
+            },
+            "parsing_summary": {},
+            "retrieval_debug": {
+              "used_cache_version": "evidence_cache_20241201",
+              "docs_consulted": 0
+            },
+            "candidate_generation": {},
+            "scoring_breakdown": {},
+            "calibration_debug": {
+              "method": "isotonic",
+              "applied": true
+            },
+            "red_flag_overlay": {
+              "applied": false
+            },
+            "clarify_loop": {},
+            "conformal_uncertainty": {},
+            "ood_detection": {
+              "score": 0.2,
+              "threshold": 0.6,
+              "action": "none"
+            },
+            "timings_ms": {
+              "total_processing": 0.0
+            },
+            "redaction_log": [],
+            "failure_diagnosis": []
+          }
+        },
+        "success": true
+      },
+      {
+        "timestamp": "2025-09-20T02:24:23.374329+00:00",
+        "endpoint": "/auditable/ddx",
+        "method": "POST",
+        "case_number": 4,
+        "status_code": 200,
+        "response_time_ms": 14.870643615722656,
+        "request_payload": {
+          "hpi_text": "28-year-old female with sudden onset sharp chest pain and dyspnea after long flight",
+          "include_reasoning": false
+        },
+        "response_payload": {
+          "diagnoses": [
+            {
+              "dx_code": "acs",
+              "p": 0.42,
+              "why": "Chest pain with risk factors"
+            },
+            {
+              "dx_code": "costochondritis",
+              "p": 0.31,
+              "why": "Musculoskeletal chest pain"
+            },
+            {
+              "dx_code": "gerd",
+              "p": 0.18,
+              "why": "Gastroesophageal reflux"
+            },
+            {
+              "dx_code": "anxiety",
+              "p": 0.09,
+              "why": "Anxiety-related chest discomfort"
+            }
+          ],
+          "reasoning": "Comprehensive DDX analysis completed",
+          "audit": {
+            "request_meta": {
+              "case_id": "ddx_1758335063",
+              "operation": "ddx",
+              "timestamp": 1758335063.37295,
+              "version_hash": "cp3_adaptive_v2.0"
+            },
+            "parsing_summary": {},
+            "retrieval_debug": {
+              "used_cache_version": "evidence_cache_20241201",
+              "docs_consulted": 0
+            },
+            "candidate_generation": {},
+            "scoring_breakdown": {},
+            "calibration_debug": {
+              "method": "isotonic",
+              "applied": true
+            },
+            "red_flag_overlay": {
+              "applied": false
+            },
+            "clarify_loop": {},
+            "conformal_uncertainty": {},
+            "ood_detection": {
+              "score": 0.2,
+              "threshold": 0.6,
+              "action": "none"
+            },
+            "timings_ms": {
+              "total_processing": 0.0
+            },
+            "redaction_log": [],
+            "failure_diagnosis": []
+          }
+        },
+        "success": true
+      }
+    ],
+    "clarify": [
+      {
+        "timestamp": "2025-09-20T02:24:23.389413+00:00",
+        "endpoint": "/clarify",
+        "method": "POST",
+        "status_code": 200,
+        "response_time_ms": 14.056682586669922,
+        "request_payload": {
+          "case_id": "test_clarify",
+          "include_reasoning": true,
+          "hpi_text": "chest pain with dyspnea",
+          "state": {
+            "turn": 1,
+            "candidates": [
+              {
+                "diagnosis": "acs",
+                "probability": 0.45
+              },
+              {
+                "diagnosis": "pe",
+                "probability": 0.35
+              },
+              {
+                "diagnosis": "costochondritis",
+                "probability": 0.2
+              }
+            ],
+            "asked_qids": [],
+            "rng_seed": 12345
+          }
+        },
+        "response_payload": {
+          "case_id": "test_clarify",
+          "questions": [
+            {
+              "qid": "Q:acs|costochondritis:exertional_pattern:v1",
+              "text": "Does the chest pain reliably start or worsen with physical exertion (like walking up stairs)?",
+              "answer_type": "single_choice",
+              "options": [
+                "Yes",
+                "No",
+                "Not sure",
+                "Prefer not to say"
+              ],
+              "dx_targets": [
+                "acs",
+                "costochondritis"
+              ],
+              "bucket": "ischemic_symptoms",
+              "feature_map": [
+                {
+                  "feature": "exertional_chest_pain",
+                  "direction": "present"
+                }
+              ],
+              "expected_lr_map": {
+                "Yes": {
+                  "acs": 2.4,
+                  "costochondritis": 0.4
+                },
+                "No": {
+                  "acs": 0.8,
+                  "costochondritis": 1.3
+                },
+                "Not sure": {}
+              },
+              "source": {
+                "cache_version": "20241201",
+                "pmids": [
+                  "11897269",
+                  "15159435"
+                ]
+              }
+            },
+            {
+              "qid": "Q:acs|costochondritis:palpation_reproducible:v1",
+              "text": "Is the chest pain clearly reproducible with firm pressure on the sore spot?",
+              "answer_type": "single_choice",
+              "options": [
+                "Yes",
+                "No",
+                "Not sure",
+                "Prefer not to say"
+              ],
+              "dx_targets": [
+                "acs",
+                "costochondritis"
+              ],
+              "bucket": "chest_wall_tenderness",
+              "feature_map": [
+                {
+                  "feature": "reproducible_with_palpation",
+                  "direction": "present"
+                }
+              ],
+              "expected_lr_map": {
+                "Yes": {
+                  "costochondritis": 2.5,
+                  "acs": 0.3
+                },
+                "No": {
+                  "costochondritis": 0.6,
+                  "acs": 1.2
+                },
+                "Not sure": {}
+              },
+              "source": {
+                "cache_version": "20241201",
+                "pmids": [
+                  "15304025",
+                  "12809961"
+                ]
+              }
+            },
+            {
+              "qid": "Q:pe|acs:unilateral_leg_swelling:v1",
+              "text": "In the last few days, has one leg become swollen or more tender than the other?",
+              "answer_type": "single_choice",
+              "options": [
+                "Yes",
+                "No",
+                "Not sure",
+                "Prefer not to say"
+              ],
+              "dx_targets": [
+                "pe",
+                "acs"
+              ],
+              "bucket": "dvt_signs",
+              "feature_map": [
+                {
+                  "feature": "unilateral_leg_swelling",
+                  "direction": "present"
+                }
+              ],
+              "expected_lr_map": {
+                "Yes": {
+                  "pe": 2.0,
+                  "acs": 0.5
+                },
+                "No": {
+                  "pe": 0.7,
+                  "acs": 1.1
+                },
+                "Not sure": {}
+              },
+              "source": {
+                "cache_version": "20241201",
+                "pmids": [
+                  "17765890",
+                  "16549646"
+                ]
+              }
+            }
+          ],
+          "clarify_policy": {
+            "max_turns": 2,
+            "stop_rules": [
+              "top1_gain>=0.1",
+              "entropy_reduction>=0.3"
+            ],
+            "fallback": "abstain_if_uncertain"
+          },
+          "audit": {
+            "request_meta": {
+              "case_id": "test_clarify",
+              "operation": "clarify",
+              "timestamp": 1758335063.3884118,
+              "version_hash": "cp3_adaptive_v2.0"
+            },
+            "parsing_summary": {},
+            "retrieval_debug": {
+              "used_cache_version": "evidence_cache_20241201",
+              "docs_consulted": 0
+            },
+            "candidate_generation": {},
+            "scoring_breakdown": {},
+            "calibration_debug": {
+              "method": "isotonic",
+              "applied": true
+            },
+            "red_flag_overlay": {
+              "applied": false
+            },
+            "clarify_loop": {
+              "dx_pairs_considered": [
+                [
+                  "acs",
+                  "pe"
+                ],
+                [
+                  "acs",
+                  "costochondritis"
+                ],
+                [
+                  "costochondritis",
+                  "pe"
+                ]
+              ],
+              "top_k_diagnoses": [
+                [
+                  "acs",
+                  0.45
+                ],
+                [
+                  "pe",
+                  0.35
+                ],
+                [
+                  "costochondritis",
+                  0.2
+                ]
+              ],
+              "candidates_tested": 5,
+              "candidates_ranked": [
+                {
+                  "qid": "Q:acs|costochondritis:exertional_pattern:v1",
+                  "ig": 0.1782,
+                  "bucket": "ischemic_symptoms",
+                  "safety_weight": 3.0
+                },
+                {
+                  "qid": "Q:acs|pe:exertional_pain:v1",
+                  "ig": 0.1237,
+                  "bucket": "ischemic_symptoms",
+                  "safety_weight": 5.0
+                },
+                {
+                  "qid": "Q:acs|costochondritis:palpation_reproducible:v1",
+                  "ig": 0.1026,
+                  "bucket": "chest_wall_tenderness",
+                  "safety_weight": 3.0
+                },
+                {
+                  "qid": "Q:pe|acs:unilateral_leg_swelling:v1",
+                  "ig": 0.1011,
+                  "bucket": "dvt_signs",
+                  "safety_weight": 5.0
+                }
+              ],
+              "chosen_qids": [
+                "Q:acs|costochondritis:exertional_pattern:v1",
+                "Q:acs|costochondritis:palpation_reproducible:v1",
+                "Q:pe|acs:unilateral_leg_swelling:v1"
+              ],
+              "buckets_used": [
+                "chest_wall_tenderness",
+                "dvt_signs",
+                "ischemic_symptoms"
+              ],
+              "rejections": {
+                "already_asked": 0,
+                "no_lr_cache": 0,
+                "bucket_collision": 0
+              },
+              "rng_seed": 12345,
+              "trigger": true,
+              "questions_selected": 3,
+              "turn": 1,
+              "adaptive_selection": true
+            },
+            "conformal_uncertainty": {},
+            "ood_detection": {
+              "score": 0.2,
+              "threshold": 0.6,
+              "action": "none"
+            },
+            "timings_ms": {
+              "clarify_select": 0.0
+            },
+            "redaction_log": [],
+            "failure_diagnosis": []
+          }
+        },
+        "success": true
+      }
+    ],
+    "rerank": [
+      {
+        "timestamp": "2025-09-20T02:24:23.406448+00:00",
+        "endpoint": "/rerank",
+        "method": "POST",
+        "status_code": 200,
+        "response_time_ms": 16.048669815063477,
+        "request_payload": {
+          "case_id": "test_rerank",
+          "answers": [
+            {
+              "question_id": "Q:acs|pe:exertional_pain:v1",
+              "answer": "Yes"
+            }
+          ]
+        },
+        "response_payload": {
+          "case_id": "test_rerank",
+          "ddx": [
+            {
+              "dx_code": "acs",
+              "p": 0.635,
+              "why": "Updated based on clarification answers"
+            },
+            {
+              "dx_code": "costochondritis",
+              "p": 0.195,
+              "why": "Updated based on clarification answers"
+            },
+            {
+              "dx_code": "gerd",
+              "p": 0.113,
+              "why": "Updated based on clarification answers"
+            },
+            {
+              "dx_code": "anxiety",
+              "p": 0.057,
+              "why": "Updated based on clarification answers"
+            }
+          ],
+          "asked_appended": [
+            {
+              "question_id": "Q:acs|pe:exertional_pain:v1",
+              "answer": "Yes"
+            }
+          ],
+          "turn": 2,
+          "clarify_status": "stop",
+          "audit": {
+            "request_meta": {
+              "case_id": "test_rerank",
+              "operation": "rerank",
+              "timestamp": 1758335063.4043193,
+              "version_hash": "cp3_adaptive_v2.0"
+            },
+            "parsing_summary": {},
+            "retrieval_debug": {
+              "used_cache_version": "evidence_cache_20241201",
+              "docs_consulted": 0
+            },
+            "candidate_generation": {},
+            "scoring_breakdown": {
+              "answers_processed": 1,
+              "lr_updates_applied": 1
+            },
+            "calibration_debug": {
+              "method": "isotonic",
+              "applied": true
+            },
+            "red_flag_overlay": {
+              "applied": false
+            },
+            "clarify_loop": {
+              "turn": 2,
+              "delta_top1": 0.215,
+              "entropy_after": 1.4671,
+              "stop_rule": "max_turns"
+            },
+            "conformal_uncertainty": {},
+            "ood_detection": {
+              "score": 0.2,
+              "threshold": 0.6,
+              "action": "none"
+            },
+            "timings_ms": {
+              "rerank": 0.0
+            },
+            "redaction_log": [],
+            "failure_diagnosis": []
+          }
+        },
+        "success": true
+      }
+    ]
+  },
+  "endpoint_summary": {
+    "total_calls": 7,
+    "successful_calls": 7,
+    "failed_calls": 0,
+    "average_response_time_ms": 15.72356905255999,
+    "success_rate": 1.0
+  },
+  "detailed_statistics": {
+    "health": {
+      "total_calls": 1,
+      "successful_calls": 1,
+      "failure_rate": 0.0,
+      "average_response_time_ms": 6.914854049682617,
+      "min_response_time_ms": 6.914854049682617,
+      "max_response_time_ms": 6.914854049682617
+    },
+    "auditable_ddx": {
+      "total_calls": 4,
+      "successful_calls": 4,
+      "failure_rate": 0.0,
+      "average_response_time_ms": 18.261194229125977,
+      "min_response_time_ms": 14.870643615722656,
+      "max_response_time_ms": 25.995969772338867
+    },
+    "clarify": {
+      "total_calls": 1,
+      "successful_calls": 1,
+      "failure_rate": 0.0,
+      "average_response_time_ms": 14.056682586669922,
+      "min_response_time_ms": 14.056682586669922,
+      "max_response_time_ms": 14.056682586669922
+    },
+    "rerank": {
+      "total_calls": 1,
+      "successful_calls": 1,
+      "failure_rate": 0.0,
+      "average_response_time_ms": 16.048669815063477,
+      "min_response_time_ms": 16.048669815063477,
+      "max_response_time_ms": 16.048669815063477
+    }
+  }
+}

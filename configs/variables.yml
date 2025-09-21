@@ -1,0 +1,190 @@
+meta:
+  complaint: chest_pain
+  adults_only: true
+  version: v1.0_seed
+
+buckets:
+  sx_ischemia: {cap: 2}
+  pleuritic: {cap: 2}
+  pericardial_positional: {cap: 2}
+  acid_relief: {cap: 2}
+  chestwall_tenderness: {cap: 1}
+  autonomic: {cap: 2}
+  vascular: {cap: 1}
+  ecg_cluster: {cap: 2}
+  lab_cluster: {cap: 2}
+  imaging_cluster: {cap: 2}
+  risk_score: {cap: 1}
+  vitals_temporal: {cap: 2}
+
+variables:
+  - variable_canonical: exertional_pain
+    type: history
+    directionality: present
+    bucket: sx_ischemia
+    synonyms: ["brought on by exertion", "worse with activity", "climbing stairs pain"]
+    negations: ["not exertional", "no pain with activity"]
+
+  - variable_canonical: rest_pain_prolonged_20min
+    type: history
+    directionality: present
+    bucket: sx_ischemia
+    synonyms: ["rest pain >20 min", "prolonged chest pain at rest"]
+
+  - variable_canonical: diaphoresis
+    type: history
+    directionality: present
+    bucket: sx_ischemia
+    synonyms: ["sweating", "clammy"]
+
+  - variable_canonical: radiation_arm_jaw
+    type: history
+    directionality: present
+    bucket: sx_ischemia
+    synonyms: ["radiates to left arm", "radiates to jaw", "shoulder radiation"]
+
+  - variable_canonical: pleuritic_quality
+    type: history
+    directionality: present
+    bucket: pleuritic
+    synonyms: ["worse with deep breath", "pleuritic", "sharp pain on inspiration"]
+
+  - variable_canonical: better_leaning_forward
+    type: history
+    directionality: present
+    bucket: pericardial_positional
+    synonyms: ["improves leaning forward", "worse supine and better sitting up"]
+
+  - variable_canonical: pericardial_friction_rub
+    type: exam
+    directionality: present
+    bucket: pericardial_positional
+    synonyms: ["friction rub", "pericardial rub on exam"]
+
+  - variable_canonical: antacid_relief
+    type: history
+    directionality: present
+    bucket: acid_relief
+    synonyms: ["relieved by antacids", "improves with Tums", "GI cocktail relief"]
+    negations: ["no relief with antacids"]
+
+  - variable_canonical: worse_supine_postprandial
+    type: history
+    directionality: present
+    bucket: acid_relief
+    synonyms: ["worse lying down", "after meals", "post-prandial burning"]
+
+  - variable_canonical: acid_taste_regurgitation
+    type: history
+    directionality: present
+    bucket: acid_relief
+    synonyms: ["acid taste", "regurgitation", "water brash"]
+
+  - variable_canonical: chest_wall_tenderness_reproducible
+    type: exam
+    directionality: present
+    bucket: chestwall_tenderness
+    synonyms: ["reproducible with palpation", "point tenderness"]
+
+  - variable_canonical: panic_palpitations_hyperventilation
+    type: history
+    directionality: present
+    bucket: autonomic
+    synonyms: ["panic attack", "palpitations with anxiety", "hyperventilating", "tingling perioral"]
+
+  - variable_canonical: stimulant_use_recent
+    type: history
+    directionality: present
+    bucket: vascular
+    synonyms: ["cocaine use", "methamphetamine use", "stimulant use"]
+
+  - variable_canonical: new_neuro_deficit_or_syncope
+    type: history
+    directionality: present
+    bucket: vascular
+    synonyms: ["syncope", "focal neuro deficit", "near-syncope"]
+
+  - variable_canonical: asymmetric_pulses_bp
+    type: exam
+    directionality: present
+    bucket: vascular
+    synonyms: ["pulse deficit", "different blood pressures between arms"]
+
+  - variable_canonical: fever_productive_cough
+    type: history
+    directionality: present
+    bucket: pleuritic
+    synonyms: ["fever and cough", "productive sputum"]
+
+  - variable_canonical: tachycardia
+    type: vital
+    directionality: higher_is_risk
+    bucket: vitals_temporal
+    thresholds: {hr_ge: 100}
+
+  - variable_canonical: hypoxemia
+    type: vital
+    directionality: lower_is_risk
+    bucket: vitals_temporal
+    thresholds: {spo2_le: 92}
+
+  - variable_canonical: d_dimer_positive
+    type: lab
+    directionality: abnormal_is_risk
+    bucket: lab_cluster
+    synonyms: ["elevated d-dimer"]
+
+  - variable_canonical: troponin_delta_positive
+    type: lab
+    directionality: abnormal_is_risk
+    bucket: lab_cluster
+    time_window: ">=3h"
+    synonyms: ["rise/fall troponin", "delta troponin positive"]
+
+  - variable_canonical: ecg_stemi_with_reciprocal
+    type: ecg
+    directionality: abnormal_is_risk
+    bucket: ecg_cluster
+    synonyms: ["ST elevation with reciprocal changes", "STEMI criteria met"]
+
+  - variable_canonical: ecg_diffuse_st_elev_pr_depression
+    type: ecg
+    directionality: abnormal_is_risk
+    bucket: ecg_cluster
+    synonyms: ["diffuse ST elevation", "PR depression"]
+
+  - variable_canonical: cxr_ultrasound_pneumothorax
+    type: imaging
+    directionality: abnormal_is_risk
+    bucket: imaging_cluster
+    synonyms: ["lung point", "absent lung sliding", "CXR pneumothorax"]
+
+  - variable_canonical: ctpa_positive_pe
+    type: imaging
+    directionality: abnormal_is_risk
+    bucket: imaging_cluster
+    synonyms: ["CTPA positive for PE", "filling defect pulmonary artery"]
+
+  - variable_canonical: cta_intimal_flap
+    type: imaging
+    directionality: abnormal_is_risk
+    bucket: imaging_cluster
+    synonyms: ["aortic dissection flap", "CTA shows intimal flap"]
+
+  - variable_canonical: heart_score_strata
+    type: risk_score
+    directionality: higher_is_risk
+    bucket: risk_score
+    synonyms: ["HEART score", "HEART risk"]
+
+  - variable_canonical: wells_pe_strata
+    type: risk_score
+    directionality: higher_is_risk
+    bucket: risk_score
+    synonyms: ["Wells score", "PE Wells"]
+
+  - variable_canonical: perc_negative
+    type: risk_score
+    directionality: absent
+    bucket: risk_score
+    synonyms: ["PERC negative", "PERC satisfied"]

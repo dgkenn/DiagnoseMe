@@ -1,0 +1,45 @@
+{
+  "calibrated": {
+    "ece": 0.0,
+    "brier": 0.0,
+    "n_samples": 8,
+    "reliability_data": {
+      "fraction_of_positives": [
+        1.0
+      ],
+      "mean_predicted_value": [
+        1.0
+      ]
+    },
+    "mode": "isotonic"
+  },
+  "uncalibrated": {
+    "ece": 0.6026852676541007,
+    "brier": 0.39309556317027017,
+    "n_samples": 8,
+    "reliability_data": {
+      "fraction_of_positives": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_predicted_value": [
+        0.19286003930595694,
+        0.2304132620924037,
+        0.30034555192757584,
+        0.46668588682872664,
+        0.527909102054038,
+        0.7019816524120515
+      ]
+    },
+    "mode": "uncalibrated"
+  },
+  "improvement": {
+    "ece_reduction": 0.6026852676541007,
+    "brier_reduction": 0.39309556317027017
+  },
+  "timestamp": "2025-09-20T21:00:00Z"
+}

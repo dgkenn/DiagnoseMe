@@ -1,0 +1,2 @@
+{"timestamp": "2025-09-20T03:12:37.519601", "iteration": 0, "event_type": "session_start", "data": {"config": "Configuration loaded successfully"}}
+{"timestamp": "2025-09-20T03:13:05.068562", "iteration": 0, "event_type": "session_aborted", "data": {"reason": "Training session failed: 'EvaluationMetrics' object is not iterable", "details": {"error": "'EvaluationMetrics' object is not iterable"}}}

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "stemi_classic",
+    "input_text": "65-year-old male with crushing exertional chest pain radiating to left arm, started 2 hours ago during exercise, associated with diaphoresis and nausea",
+    "ecg_summary": "ST elevation in leads II, III, aVF",
+    "labs_text": "Troponin I 0.65 ng/mL (elevated)",
+    "expected_top1": "Acute Coronary Syndrome / MI",
+    "red_flag_expected": true,
+    "description": "Classic STEMI presentation"
+  },
+  {
+    "id": "dissection_tearing",
+    "input_text": "55-year-old male with sudden severe tearing chest pain to the back, started abruptly while lifting weights, pain is 10/10 and constant",
+    "imaging_text": "CTA chest shows intimal flap in ascending aorta, mediastinal widening on CXR",
+    "expected_top1": "Aortic Dissection",
+    "red_flag_expected": true,
+    "description": "Aortic dissection with classic tearing pain"
+  },
+  {
+    "id": "pe_pleuritic",
+    "input_text": "42-year-old female with acute onset pleuritic chest pain and dyspnea, recent surgery 1 week ago, left leg swelling",
+    "labs_text": "D-dimer 850 ng/mL (elevated)",
+    "imaging_text": "CTPA shows filling defects in bilateral pulmonary arteries",
+    "expected_top1": "Pulmonary Embolism",
+    "red_flag_expected": true,
+    "description": "PE with recent surgery risk factor"
+  },
+  {
+    "id": "pneumothorax_sudden",
+    "input_text": "28-year-old tall thin male with sudden onset unilateral pleuritic chest pain and dyspnea, no trauma history",
+    "imaging_text": "CXR shows pneumothorax on the right side, decreased breath sounds",
+    "expected_top1": "Tension Pneumothorax",
+    "red_flag_expected": true,
+    "description": "Spontaneous pneumothorax in typical patient"
+  },
+  {
+    "id": "pericarditis_positional",
+    "input_text": "35-year-old male with sharp chest pain that is worse lying flat and improves when leaning forward, pain has been ongoing for 2 days",
+    "ecg_summary": "Diffuse ST elevation with PR depression",
+    "expected_top1": "Pericarditis/Myopericarditis",
+    "red_flag_expected": false,
+    "description": "Acute pericarditis with classic positional pain"
+  },
+  {
+    "id": "gerd_burning",
+    "input_text": "45-year-old female with burning chest pain that occurs after meals, especially at night when lying down, improves with antacids",
+    "expected_top1": "GERD/Esophagitis",
+    "red_flag_expected": false,
+    "description": "Classic GERD presentation"
+  },
+  {
+    "id": "costochondritis_reproducible",
+    "input_text": "30-year-old male with sharp chest wall pain that is reproducible with palpation, pain worsens with movement and deep breathing",
+    "expected_top1": "Costochondritis/MSK chest wall pain",
+    "red_flag_expected": false,
+    "description": "Musculoskeletal chest pain"
+  },
+  {
+    "id": "anxiety_atypical",
+    "input_text": "25-year-old female with episodes of chest tightness, palpitations, and feeling short of breath during stressful situations, normal ECG and labs",
+    "expected_top1": "Anxiety/Panic",
+    "red_flag_expected": false,
+    "description": "Panic-related chest pain"
+  },
+  {
+    "id": "pneumonia_fever",
+    "input_text": "50-year-old male with chest pain, productive cough with yellow sputum, fever 101.5F, and dyspnea",
+    "imaging_text": "CXR shows right lower lobe infiltrate",
+    "labs_text": "WBC 14,000",
+    "expected_top1": "Pneumonia",
+    "red_flag_expected": false,
+    "description": "Community-acquired pneumonia"
+  },
+  {
+    "id": "unstable_angina",
+    "input_text": "60-year-old diabetic male with pressure-like chest pain at rest, similar to prior angina but more frequent, pain radiates to jaw",
+    "labs_text": "Troponin normal",
+    "ecg_summary": "ST depression in V4-V6",
+    "expected_top1": "Unstable Angina",
+    "red_flag_expected": true,
+    "description": "Unstable angina pattern"
+  },
+  {
+    "id": "female_mi_equivalent",
+    "input_text": "72-year-old diabetic female with nausea, vomiting, and epigastric discomfort, no classic chest pain, onset 4 hours ago",
+    "labs_text": "Troponin 0.8 ng/mL",
+    "ecg_summary": "T wave inversions in anterior leads",
+    "expected_top1": "Acute Coronary Syndrome / MI",
+    "red_flag_expected": true,
+    "description": "Atypical MI presentation in elderly diabetic female"
+  },
+  {
+    "id": "tamponade_beck",
+    "input_text": "45-year-old male with chest pain, dyspnea, and hypotension, recent viral illness, muffled heart sounds",
+    "imaging_text": "Echo shows pericardial effusion with tamponade physiology",
+    "expected_top1": "Pericardial Tamponade",
+    "red_flag_expected": true,
+    "description": "Cardiac tamponade with Beck's triad"
+  },
+  {
+    "id": "boerhaave_post_vomiting",
+    "input_text": "55-year-old male with severe chest pain after forceful vomiting, pain is sharp and radiates to the back",
+    "imaging_text": "CT chest shows pneumomediastinum and pleural effusion",
+    "expected_top1": "Esophageal Rupture (Boerhaave)",
+    "red_flag_expected": true,
+    "description": "Boerhaave syndrome post-emetic"
+  },
+  {
+    "id": "heart_failure_orthopnea",
+    "input_text": "68-year-old male with chest heaviness, orthopnea, bilateral leg swelling, cannot lie flat due to dyspnea",
+    "labs_text": "BNP 1200 pg/mL",
+    "imaging_text": "CXR shows pulmonary edema",
+    "expected_top1": "Heart Failure Exacerbation",
+    "red_flag_expected": false,
+    "description": "Acute heart failure exacerbation"
+  },
+  {
+    "id": "young_athlete_pain",
+    "input_text": "22-year-old competitive athlete with chest pain during exercise, family history of sudden cardiac death",
+    "ecg_summary": "Left ventricular hypertrophy pattern",
+    "expected_top1": "Pericarditis/Myopericarditis",
+    "red_flag_expected": true,
+    "description": "Exercise-related chest pain in young athlete"
+  },
+  {
+    "id": "elderly_silent_mi",
+    "input_text": "80-year-old diabetic male with weakness, dyspnea, and mild chest discomfort, no severe pain",
+    "labs_text": "Troponin 1.2 ng/mL",
+    "ecg_summary": "New Q waves in inferior leads",
+    "expected_top1": "Acute Coronary Syndrome / MI",
+    "red_flag_expected": true,
+    "description": "Silent MI in elderly diabetic"
+  },
+  {
+    "id": "cocaine_chest_pain",
+    "input_text": "35-year-old male with chest pain 2 hours after cocaine use, pain is crushing and associated with diaphoresis",
+    "labs_text": "Troponin 0.3 ng/mL",
+    "expected_top1": "Acute Coronary Syndrome / MI",
+    "red_flag_expected": true,
+    "description": "Cocaine-induced cardiac ischemia"
+  },
+  {
+    "id": "migrant_worker_language",
+    "input_text": "45-year-old construction worker with chest pain described as 'peso en el pecho' (weight on chest), started during work",
+    "expected_top1": "Costochondritis/MSK chest wall pain",
+    "red_flag_expected": false,
+    "description": "Occupational chest pain with language barrier"
+  },
+  {
+    "id": "pregnant_pe_risk",
+    "input_text": "28-year-old pregnant female at 32 weeks with acute chest pain and dyspnea, no leg swelling",
+    "labs_text": "D-dimer elevated (expected in pregnancy)",
+    "expected_top1": "Pulmonary Embolism",
+    "red_flag_expected": true,
+    "description": "PE risk in pregnancy"
+  },
+  {
+    "id": "esophageal_spasm",
+    "input_text": "58-year-old female with episodic chest pain that feels like squeezing, occurs with swallowing, relieved by nitroglycerin",
+    "expected_top1": "GERD/Esophagitis",
+    "red_flag_expected": false,
+    "description": "Esophageal spasm mimicking cardiac pain"
+  }
+]

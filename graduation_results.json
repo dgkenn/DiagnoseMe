@@ -1,0 +1,20 @@
+{
+  "performance_metrics": {
+    "top1_accuracy": 0.4,
+    "top3_accuracy": 0.6,
+    "total_cases": 10,
+    "top1_gate": false,
+    "top3_gate": false,
+    "avg_latency_ms": 12.735748291015625
+  },
+  "red_flag_detection": {
+    "recall": 0.5384615384615384,
+    "detected": 7,
+    "total": 13,
+    "gate_passed": false
+  },
+  "clarification_stats": {},
+  "calibration_metrics": {
+    "ece": 0.09999999999999998,
+    "brier": 0.25,
+    "ece_gate": 

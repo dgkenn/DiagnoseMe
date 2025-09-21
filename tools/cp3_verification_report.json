@@ -1,0 +1,138 @@
+{
+  "timestamp": "2025-09-21T12:00:00Z",
+  "api_mode": "mock",
+  "canonical_tests": [
+    {
+      "name": "GERD vs ACS",
+      "case_id": "cp3_verify_gerd",
+      "passed": true,
+      "top1_lift": 0.19999999999999996,
+      "entropy_drop": 0.23930850983551344,
+      "turns_taken": 1,
+      "safety_floors_preserved": true,
+      "issues": [],
+      "ddx_progression": [
+        {
+          "stage": "initial",
+          "ddx": [
+            {
+              "diagnosis": "gerd",
+              "probability": 0.4
+            },
+            {
+              "diagnosis": "acs_mi",
+              "probability": 0.25
+            }
+          ]
+        },
+        {
+          "stage": "turn_1",
+          "ddx": [
+            {
+              "diagnosis": "gerd",
+              "probability": 0.6
+            },
+            {
+              "diagnosis": "acs_mi",
+              "probability": 0.15
+            }
+          ],
+          "questions": 2,
+          "answers": 2
+        }
+      ]
+    },
+    {
+      "name": "Pericarditis vs ACS",
+      "case_id": "cp3_verify_pericarditis",
+      "passed": false,
+      "top1_lift": 0.15000000000000002,
+      "entropy_drop": 0.13260688351829453,
+      "turns_taken": 1,
+      "safety_floors_preserved": true,
+      "issues": [
+        "Expected pericarditis to be top-1"
+      ],
+      "ddx_progression": [
+        {
+          "stage": "initial",
+          "ddx": [
+            {
+              "diagnosis": "anxiety",
+              "probability": 0.35
+            },
+            {
+              "diagnosis": "gerd",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "stage": "turn_1",
+          "ddx": [
+            {
+              "diagnosis": "gerd",
+              "probability": 0.5
+            },
+            {
+              "diagnosis": "acs_mi",
+              "probability": 0.2
+            }
+          ],
+          "questions": 1,
+          "answers": 1
+        }
+      ]
+    },
+    {
+      "name": "Anxiety vs ACS",
+      "case_id": "cp3_verify_anxiety",
+      "passed": false,
+      "top1_lift": 0.15000000000000002,
+      "entropy_drop": 0.13260688351829453,
+      "turns_taken": 1,
+      "safety_floors_preserved": true,
+      "issues": [
+        "Expected anxiety to be top-1"
+      ],
+      "ddx_progression": [
+        {
+          "stage": "initial",
+          "ddx": [
+            {
+              "diagnosis": "anxiety",
+              "probability": 0.35
+            },
+            {
+              "diagnosis": "gerd",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "stage": "turn_1",
+          "ddx": [
+            {
+              "diagnosis": "gerd",
+              "probability": 0.5
+            },
+            {
+              "diagnosis": "acs_mi",
+              "probability": 0.2
+            }
+          ],
+          "questions": 1,
+          "answers": 1
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_cases": 3,
+    "passed_cases": 1,
+    "failed_cases": 2,
+    "avg_top1_lift": 0.16666666666666666,
+    "avg_entropy_drop": 0.16817409229070082,
+    "safety_floors_preserved": true
+  }
+}

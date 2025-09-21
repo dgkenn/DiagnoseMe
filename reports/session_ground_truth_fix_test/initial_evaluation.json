@@ -1,0 +1,43 @@
+{
+  "phase": "initial",
+  "timestamp": "2025-09-20T19:40:35.898658",
+  "metrics": {
+    "top1_accuracy": 0.6,
+    "top3_accuracy": 1.0,
+    "total_cases": 5,
+    "red_flag_recall": 0.6666666666666666,
+    "red_flag_precision": 1.0,
+    "red_flags_detected": 2,
+    "red_flags_total": 3,
+    "ece": 0.6,
+    "brier_score": 0.6,
+    "confidence_intervals": {},
+    "mean_clarify_turns": 0.0,
+    "mean_delta_top1": 0.0,
+    "mean_delta_entropy": 0.0,
+    "clarify_coverage": 0.0,
+    "p50_latency_ms": 24.405241012573242,
+    "p95_latency_ms": 33.02783966064453,
+    "success_rate": 1.0,
+    "citation_sufficiency": 0.95,
+    "failure_taxonomy": {},
+    "dominant_failures": [],
+    "gates_passed": {
+      "red_flag_recall": false,
+      "top1_accuracy": false,
+      "top3_accuracy": true,
+      "ece": false,
+      "brier_score": false,
+      "clarify_turns": true,
+      "clarify_delta_top1": true,
+      "p50_latency": true,
+      "p95_latency": true,
+      "citation_sufficiency": true
+    },
+    "overall_pass": false
+  },
+  "safety_check_passed": false,
+  "overall_passed": false,
+  "ready_for_promotion": false,
+  "raw_results_count": 5
+}

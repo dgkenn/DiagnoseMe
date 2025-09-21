@@ -1,0 +1,1768 @@
+[
+  {
+    "diagnosis": "Aortic Dissection",
+    "text": "55-year-old male with acute ripping chest pain radiating to back. Bicuspid aortic valve. hypertensive crisis CTA positive for dissection",
+    "variables_used": {
+      "age": 55,
+      "sex": "male",
+      "onset": "acute",
+      "character": "ripping",
+      "radiation": "radiating to back",
+      "risk": "Bicuspid aortic valve.",
+      "vitals": "hypertensive crisis",
+      "imaging": "CTA positive for dissection"
+    },
+    "template_idx": 2,
+    "case_id": "TC073",
+    "expected_diagnosis": "Aortic Dissection"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "43yo F presents with overnight of squeezing chest discomfort to back. With diaphoresis and nausea. Hyperlipidemia on statin. Labs show troponin 0.12 (elevated). ECG: ST depression V1-V4",
+    "variables_used": {
+      "age": 43,
+      "sex": "F",
+      "duration": "overnight",
+      "character": "squeezing",
+      "radiation_detail": "to back",
+      "associated_detail": "With diaphoresis and nausea.",
+      "risk_detail": "Hyperlipidemia on statin.",
+      "lab_detail": "troponin 0.12 (elevated)",
+      "ecg_detail": "ST depression V1-V4"
+    },
+    "template_idx": 7,
+    "case_id": "TC008",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "38-year-old male with subacute pleuritic chest pain worse when lying flat. No fever. Normal cardiac exam. ECG shows pericarditis pattern normal troponin",
+    "variables_used": {
+      "age": 38,
+      "sex": "male",
+      "onset": "subacute",
+      "character": "pleuritic",
+      "positional": "worse when lying flat",
+      "associated": "No fever.",
+      "exam": "Normal cardiac exam.",
+      "ecg": "ECG shows pericarditis pattern",
+      "labs": "normal troponin"
+    },
+    "template_idx": 0,
+    "case_id": "TC031",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  },
+  {
+    "diagnosis": "Aortic Dissection",
+    "text": "72-year-old female with acute sharp chest pain migrating pain. Bicuspid aortic valve. unstable vitals CTA positive for dissection",
+    "variables_used": {
+      "age": 72,
+      "sex": "female",
+      "onset": "acute",
+      "character": "sharp",
+      "radiation": "migrating pain",
+      "risk": "Bicuspid aortic valve.",
+      "vitals": "unstable vitals",
+      "imaging": "CTA positive for dissection"
+    },
+    "template_idx": 7,
+    "case_id": "TC078",
+    "expected_diagnosis": "Aortic Dissection"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "55-year-old male with intermittent substernal burning chest discomfort. Triggered by spicy food. Improves with antacids. No other symptoms. GI cocktail helped.",
+    "variables_used": {
+      "age": 55,
+      "sex": "male",
+      "timing": "intermittent",
+      "character": "substernal burning",
+      "triggers": "Triggered by spicy food.",
+      "relief": "Improves with antacids.",
+      "associated": "No other symptoms.",
+      "response": "GI cocktail helped."
+    },
+    "template_idx": 7,
+    "case_id": "TC053",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "Costochondritis/MSK chest wall pain",
+    "text": "45-year-old female with recurrent of localized chest pain. Pain with chest wall pressure. Aggravated by position. Chest wall tenderness. no cardiac abnormalities",
+    "variables_used": {
+      "age": 45,
+      "sex": "female",
+      "duration": "recurrent",
+      "character": "localized",
+      "repro": "Pain with chest wall pressure.",
+      "triggers": "Aggravated by position.",
+      "exam": "Chest wall tenderness.",
+      "workup": "no cardiac abnormalities"
+    },
+    "template_idx": 2,
+    "case_id": "TC093",
+    "expected_diagnosis": "Costochondritis/MSK chest wall pain"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "22-year-old female with acute stabbing chest pain positional component. No fever. Friction rub present. ECG shows pericarditis pattern mildly elevated troponin",
+    "variables_used": {
+      "age": 22,
+      "sex": "female",
+      "onset": "acute",
+      "character": "stabbing",
+      "positional": "positional component",
+      "associated": "No fever.",
+      "exam": "Friction rub present.",
+      "ecg": "ECG shows pericarditis pattern",
+      "labs": "mildly elevated troponin"
+    },
+    "template_idx": 6,
+    "case_id": "TC037",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "42-year-old male with nighttime burning chest discomfort. Occurs after eating. Responds to antacid therapy. Accompanied by acid taste. Trial of PPI was effective.",
+    "variables_used": {
+      "age": 42,
+      "sex": "male",
+      "timing": "nighttime",
+      "character": "burning",
+      "triggers": "Occurs after eating.",
+      "relief": "Responds to antacid therapy.",
+      "associated": "Accompanied by acid taste.",
+      "response": "Trial of PPI was effective."
+    },
+    "template_idx": 4,
+    "case_id": "TC050",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "Costochondritis/MSK chest wall pain",
+    "text": "35-year-old male with several days of aching chest pain. Costochondral tenderness. Worse with deep inspiration. Point tenderness over ribs. negative workup",
+    "variables_used": {
+      "age": 35,
+      "sex": "male",
+      "duration": "several days",
+      "character": "aching",
+      "repro": "Costochondral tenderness.",
+      "triggers": "Worse with deep inspiration.",
+      "exam": "Point tenderness over ribs.",
+      "workup": "negative workup"
+    },
+    "template_idx": 8,
+    "case_id": "TC099",
+    "expected_diagnosis": "Costochondritis/MSK chest wall pain"
+  },
+  {
+    "diagnosis": "Costochondritis/MSK chest wall pain",
+    "text": "45-year-old female with recurrent of stabbing chest pain. Tender to touch. Worse with deep inspiration. Reproducible pain. negative workup",
+    "variables_used": {
+      "age": 45,
+      "sex": "female",
+      "duration": "recurrent",
+      "character": "stabbing",
+      "repro": "Tender to touch.",
+      "triggers": "Worse with deep inspiration.",
+      "exam": "Reproducible pain.",
+      "workup": "negative workup"
+    },
+    "template_idx": 6,
+    "case_id": "TC097",
+    "expected_diagnosis": "Costochondritis/MSK chest wall pain"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "28-year-old male with acute pleuritic chest pain worse with position change. Mild constitutional symptoms. Normal cardiac exam. widespread ST elevation inflammatory markers elevated",
+    "variables_used": {
+      "age": 28,
+      "sex": "male",
+      "onset": "acute",
+      "character": "pleuritic",
+      "positional": "worse with position change",
+      "associated": "Mild constitutional symptoms.",
+      "exam": "Normal cardiac exam.",
+      "ecg": "widespread ST elevation",
+      "labs": "inflammatory markers elevated"
+    },
+    "template_idx": 4,
+    "case_id": "TC035",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  },
+  {
+    "diagnosis": "Pneumonia",
+    "text": "59-year-old male with 4 days of chest discomfort and cough with sputum. Fever to 101.5F. Crackles on exam. bilateral infiltrates leukocytosis",
+    "variables_used": {
+      "age": 59,
+      "sex": "male",
+      "duration": "4 days",
+      "chest_sx": "chest discomfort",
+      "resp_sx": "cough with sputum",
+      "fever": "Fever to 101.5F.",
+      "exam": "Crackles on exam.",
+      "imaging": "bilateral infiltrates",
+      "labs": "leukocytosis"
+    },
+    "template_idx": 5,
+    "case_id": "TC086",
+    "expected_diagnosis": "Pneumonia"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "58-year-old male with sudden crushing chest pain radiating to jaw, associated with no associated symptoms. History of smoking history. HR 88, BP 130/80 troponin level elevated ST elevation in leads II, III, aVF",
+    "variables_used": {
+      "age": 58,
+      "sex": "male",
+      "onset": "sudden",
+      "character": "crushing",
+      "radiation": "radiating to jaw",
+      "symptoms": "no associated symptoms",
+      "risk_factors": "smoking history",
+      "vitals": "HR 88, BP 130/80",
+      "labs": "troponin level elevated",
+      "ecg": "ST elevation in leads II, III, aVF"
+    },
+    "template_idx": 4,
+    "case_id": "TC005",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "45-year-old male with intermittent burning chest discomfort. Worse after meals. Improves with antacids. Accompanied by acid taste. GI cocktail helped.",
+    "variables_used": {
+      "age": 45,
+      "sex": "male",
+      "timing": "intermittent",
+      "character": "burning",
+      "triggers": "Worse after meals.",
+      "relief": "Improves with antacids.",
+      "associated": "Accompanied by acid taste.",
+      "response": "GI cocktail helped."
+    },
+    "template_idx": 11,
+    "case_id": "TC057",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "55-year-old female with postprandial burning chest discomfort. Associated with large meals. Improves with antacids. With regurgitation. Responds to acid suppression.",
+    "variables_used": {
+      "age": 55,
+      "sex": "female",
+      "timing": "postprandial",
+      "character": "burning",
+      "triggers": "Associated with large meals.",
+      "relief": "Improves with antacids.",
+      "associated": "With regurgitation.",
+      "response": "Responds to acid suppression."
+    },
+    "template_idx": 2,
+    "case_id": "TC048",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "41-year-old male with gradual stabbing chest pain positional component. With fever. Distant heart sounds. ECG shows pericarditis pattern elevated CRP",
+    "variables_used": {
+      "age": 41,
+      "sex": "male",
+      "onset": "gradual",
+      "character": "stabbing",
+      "positional": "positional component",
+      "associated": "With fever.",
+      "exam": "Distant heart sounds.",
+      "ecg": "ECG shows pericarditis pattern",
+      "labs": "elevated CRP"
+    },
+    "template_idx": 5,
+    "case_id": "TC036",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "45-year-old male with postprandial substernal burning chest discomfort. Worse after meals. Better with proton pump inhibitors. With bloating. Trial of PPI was effective.",
+    "variables_used": {
+      "age": 45,
+      "sex": "male",
+      "timing": "postprandial",
+      "character": "substernal burning",
+      "triggers": "Worse after meals.",
+      "relief": "Better with proton pump inhibitors.",
+      "associated": "With bloating.",
+      "response": "Trial of PPI was effective."
+    },
+    "template_idx": 1,
+    "case_id": "TC047",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "Costochondritis/MSK chest wall pain",
+    "text": "25-year-old male with several days of stabbing chest pain. Costochondral tenderness. Aggravated by position. Musculoskeletal exam positive. ECG normal",
+    "variables_used": {
+      "age": 25,
+      "sex": "male",
+      "duration": "several days",
+      "character": "stabbing",
+      "repro": "Costochondral tenderness.",
+      "triggers": "Aggravated by position.",
+      "exam": "Musculoskeletal exam positive.",
+      "workup": "ECG normal"
+    },
+    "template_idx": 1,
+    "case_id": "TC092",
+    "expected_diagnosis": "Costochondritis/MSK chest wall pain"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "33yo M sudden onset sharp chest pain with difficulty breathing. Active malignancy. Vitals: HR 110, RR 24 D-dimer: elevated (3.2) Echo shows RV strain.",
+    "variables_used": {
+      "age": 33,
+      "sex": "M",
+      "pain_type": "sharp",
+      "resp_symptoms": "difficulty breathing",
+      "risk_detail": "Active malignancy.",
+      "vital_detail": "HR 110, RR 24",
+      "ddimer": "elevated (3.2)",
+      "imaging_detail": "Echo shows RV strain."
+    },
+    "template_idx": 3,
+    "case_id": "TC019",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "58-year-old male with gradual tight chest pain radiating to neck, associated with shortness of breath. History of hyperlipidemia. stable vitals troponin 0.08 ST elevation in leads II, III, aVF",
+    "variables_used": {
+      "age": 58,
+      "sex": "male",
+      "onset": "gradual",
+      "character": "tight",
+      "radiation": "radiating to neck",
+      "symptoms": "shortness of breath",
+      "risk_factors": "hyperlipidemia",
+      "vitals": "stable vitals",
+      "labs": "troponin 0.08",
+      "ecg": "ST elevation in leads II, III, aVF"
+    },
+    "template_idx": 10,
+    "case_id": "TC011",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "Costochondritis/MSK chest wall pain",
+    "text": "38-year-old male with chronic of sharp chest pain. Reproducible with palpation. Worse with movement. Chest wall tenderness. ECG normal",
+    "variables_used": {
+      "age": 38,
+      "sex": "male",
+      "duration": "chronic",
+      "character": "sharp",
+      "repro": "Reproducible with palpation.",
+      "triggers": "Worse with movement.",
+      "exam": "Chest wall tenderness.",
+      "workup": "ECG normal"
+    },
+    "template_idx": 0,
+    "case_id": "TC091",
+    "expected_diagnosis": "Costochondritis/MSK chest wall pain"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "38-year-old female with postprandial burning chest discomfort. Occurs after eating. Better with proton pump inhibitors. With regurgitation. GI cocktail helped.",
+    "variables_used": {
+      "age": 38,
+      "sex": "female",
+      "timing": "postprandial",
+      "character": "burning",
+      "triggers": "Occurs after eating.",
+      "relief": "Better with proton pump inhibitors.",
+      "associated": "With regurgitation.",
+      "response": "GI cocktail helped."
+    },
+    "template_idx": 5,
+    "case_id": "TC051",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "Pneumonia",
+    "text": "52-year-old female with 3 days of chest discomfort and shortness of breath. Low-grade fever. Crackles on exam. bilateral infiltrates WBC 14.5",
+    "variables_used": {
+      "age": 52,
+      "sex": "female",
+      "duration": "3 days",
+      "chest_sx": "chest discomfort",
+      "resp_sx": "shortness of breath",
+      "fever": "Low-grade fever.",
+      "exam": "Crackles on exam.",
+      "imaging": "bilateral infiltrates",
+      "labs": "WBC 14.5"
+    },
+    "template_idx": 3,
+    "case_id": "TC084",
+    "expected_diagnosis": "Pneumonia"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "28-year-old female with acute sharp chest pain and dyspnea on exertion. Recent prolonged bed rest. stable vitals D-dimer elevated CTPA shows filling defect",
+    "variables_used": {
+      "age": 28,
+      "sex": "female",
+      "onset": "acute",
+      "character": "sharp",
+      "breathing": "dyspnea on exertion",
+      "risk_factor": "prolonged bed rest",
+      "vitals": "stable vitals",
+      "labs": "D-dimer elevated",
+      "imaging": "CTPA shows filling defect"
+    },
+    "template_idx": 6,
+    "case_id": "TC022",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "Anxiety/Panic",
+    "text": "42-year-old female with sudden chest tightness associated with feeling of doom. No clear trigger. Brief episode. HR 105, otherwise normal normal cardiac workup",
+    "variables_used": {
+      "age": 42,
+      "sex": "female",
+      "onset": "sudden",
+      "character": "tightness",
+      "symptoms": "feeling of doom",
+      "triggers": "No clear trigger.",
+      "duration": "Brief episode.",
+      "vitals": "HR 105, otherwise normal",
+      "workup": "normal cardiac workup"
+    },
+    "template_idx": 1,
+    "case_id": "TC062",
+    "expected_diagnosis": "Anxiety/Panic"
+  },
+  {
+    "diagnosis": "Anxiety/Panic",
+    "text": "32-year-old female with acute chest pressure associated with dizziness. At work presentation. Brief episode. HR 105, otherwise normal ECG normal",
+    "variables_used": {
+      "age": 32,
+      "sex": "female",
+      "onset": "acute",
+      "character": "pressure",
+      "symptoms": "dizziness",
+      "triggers": "At work presentation.",
+      "duration": "Brief episode.",
+      "vitals": "HR 105, otherwise normal",
+      "workup": "ECG normal"
+    },
+    "template_idx": 8,
+    "case_id": "TC069",
+    "expected_diagnosis": "Anxiety/Panic"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "47yo F sudden onset pleuritic chest pain with difficulty breathing. Prolonged immobilization. Vitals: HR 125, normotensive D-dimer: significantly elevated CT angiogram positive for PE.",
+    "variables_used": {
+      "age": 47,
+      "sex": "F",
+      "pain_type": "pleuritic",
+      "resp_symptoms": "difficulty breathing",
+      "risk_detail": "Prolonged immobilization.",
+      "vital_detail": "HR 125, normotensive",
+      "ddimer": "significantly elevated",
+      "imaging_detail": "CT angiogram positive for PE."
+    },
+    "template_idx": 9,
+    "case_id": "TC025",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "Aortic Dissection",
+    "text": "68-year-old male with sudden severe chest pain radiating to back. Marfan syndrome. unstable vitals widened mediastinum on CXR",
+    "variables_used": {
+      "age": 68,
+      "sex": "male",
+      "onset": "sudden",
+      "character": "severe",
+      "radiation": "radiating to back",
+      "risk": "Marfan syndrome.",
+      "vitals": "unstable vitals",
+      "imaging": "widened mediastinum on CXR"
+    },
+    "template_idx": 8,
+    "case_id": "TC079",
+    "expected_diagnosis": "Aortic Dissection"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "32-year-old female with acute pleuritic chest pain positional component. No fever. Distant heart sounds. widespread ST elevation inflammatory markers elevated",
+    "variables_used": {
+      "age": 32,
+      "sex": "female",
+      "onset": "acute",
+      "character": "pleuritic",
+      "positional": "positional component",
+      "associated": "No fever.",
+      "exam": "Distant heart sounds.",
+      "ecg": "widespread ST elevation",
+      "labs": "inflammatory markers elevated"
+    },
+    "template_idx": 14,
+    "case_id": "TC045",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  },
+  {
+    "diagnosis": "Aortic Dissection",
+    "text": "65-year-old female with acute ripping chest pain radiating to back. Bicuspid aortic valve. hypertensive crisis CT shows aortic dissection",
+    "variables_used": {
+      "age": 65,
+      "sex": "female",
+      "onset": "acute",
+      "character": "ripping",
+      "radiation": "radiating to back",
+      "risk": "Bicuspid aortic valve.",
+      "vitals": "hypertensive crisis",
+      "imaging": "CT shows aortic dissection"
+    },
+    "template_idx": 4,
+    "case_id": "TC075",
+    "expected_diagnosis": "Aortic Dissection"
+  },
+  {
+    "diagnosis": "Aortic Dissection",
+    "text": "72-year-old male with sudden ripping chest pain migrating pain. Known HTN, poorly controlled. BP differential between arms echo shows aortic pathology",
+    "variables_used": {
+      "age": 72,
+      "sex": "male",
+      "onset": "sudden",
+      "character": "ripping",
+      "radiation": "migrating pain",
+      "risk": "Known HTN, poorly controlled.",
+      "vitals": "BP differential between arms",
+      "imaging": "echo shows aortic pathology"
+    },
+    "template_idx": 5,
+    "case_id": "TC076",
+    "expected_diagnosis": "Aortic Dissection"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "67yo M presents with 4 hours of pressure-like chest discomfort without radiation. With mild nausea. Hyperlipidemia on statin. Labs show troponin 0.12 (elevated). ECG: acute ST elevation in inferior leads",
+    "variables_used": {
+      "age": 67,
+      "sex": "M",
+      "duration": "4 hours",
+      "character": "pressure-like",
+      "radiation_detail": "without radiation",
+      "associated_detail": "With mild nausea.",
+      "risk_detail": "Hyperlipidemia on statin.",
+      "lab_detail": "troponin 0.12 (elevated)",
+      "ecg_detail": "acute ST elevation in inferior leads"
+    },
+    "template_idx": 11,
+    "case_id": "TC012",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "Pneumonia",
+    "text": "38-year-old male with 1 week of chest pain and cough with sputum. Fever to 101.5F. Crackles on exam. CXR shows consolidation elevated WBC",
+    "variables_used": {
+      "age": 38,
+      "sex": "male",
+      "duration": "1 week",
+      "chest_sx": "chest pain",
+      "resp_sx": "cough with sputum",
+      "fever": "Fever to 101.5F.",
+      "exam": "Crackles on exam.",
+      "imaging": "CXR shows consolidation",
+      "labs": "elevated WBC"
+    },
+    "template_idx": 8,
+    "case_id": "TC089",
+    "expected_diagnosis": "Pneumonia"
+  },
+  {
+    "diagnosis": "Pneumonia",
+    "text": "38-year-old male with 1 week of pleuritic chest pain and shortness of breath. Fever to 101.5F. Decreased breath sounds. bilateral infiltrates elevated inflammatory markers",
+    "variables_used": {
+      "age": 38,
+      "sex": "male",
+      "duration": "1 week",
+      "chest_sx": "pleuritic chest pain",
+      "resp_sx": "shortness of breath",
+      "fever": "Fever to 101.5F.",
+      "exam": "Decreased breath sounds.",
+      "imaging": "bilateral infiltrates",
+      "labs": "elevated inflammatory markers"
+    },
+    "template_idx": 2,
+    "case_id": "TC083",
+    "expected_diagnosis": "Pneumonia"
+  },
+  {
+    "diagnosis": "Costochondritis/MSK chest wall pain",
+    "text": "28-year-old male with chronic of aching chest pain. Tender to touch. Worse with deep inspiration. Chest wall tenderness. ECG normal",
+    "variables_used": {
+      "age": 28,
+      "sex": "male",
+      "duration": "chronic",
+      "character": "aching",
+      "repro": "Tender to touch.",
+      "triggers": "Worse with deep inspiration.",
+      "exam": "Chest wall tenderness.",
+      "workup": "ECG normal"
+    },
+    "template_idx": 7,
+    "case_id": "TC098",
+    "expected_diagnosis": "Costochondritis/MSK chest wall pain"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "72-year-old female with sudden crushing chest pain no radiation, associated with shortness of breath. History of diabetes and hypertension. stable vitals troponin 0.08 normal ECG",
+    "variables_used": {
+      "age": 72,
+      "sex": "female",
+      "onset": "sudden",
+      "character": "crushing",
+      "radiation": "no radiation",
+      "symptoms": "shortness of breath",
+      "risk_factors": "diabetes and hypertension",
+      "vitals": "stable vitals",
+      "labs": "troponin 0.08",
+      "ecg": "normal ECG"
+    },
+    "template_idx": 2,
+    "case_id": "TC003",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "Aortic Dissection",
+    "text": "62-year-old female with abrupt tearing chest pain radiating to back. Bicuspid aortic valve. hypertensive crisis echo shows aortic pathology",
+    "variables_used": {
+      "age": 62,
+      "sex": "female",
+      "onset": "abrupt",
+      "character": "tearing",
+      "radiation": "radiating to back",
+      "risk": "Bicuspid aortic valve.",
+      "vitals": "hypertensive crisis",
+      "imaging": "echo shows aortic pathology"
+    },
+    "template_idx": 1,
+    "case_id": "TC072",
+    "expected_diagnosis": "Aortic Dissection"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "38-year-old female with acute sharp chest pain and difficulty breathing. Recent long flight from Europe. tachycardic, hypoxic elevated D-dimer CTPA shows filling defect",
+    "variables_used": {
+      "age": 38,
+      "sex": "female",
+      "onset": "acute",
+      "character": "sharp",
+      "breathing": "difficulty breathing",
+      "risk_factor": "long flight from Europe",
+      "vitals": "tachycardic, hypoxic",
+      "labs": "elevated D-dimer",
+      "imaging": "CTPA shows filling defect"
+    },
+    "template_idx": 12,
+    "case_id": "TC028",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "47yo M sudden onset stabbing chest pain with difficulty breathing. Recent orthopedic surgery. Vitals: HR 110, RR 24 D-dimer: positive CT angiogram positive for PE.",
+    "variables_used": {
+      "age": 47,
+      "sex": "M",
+      "pain_type": "stabbing",
+      "resp_symptoms": "difficulty breathing",
+      "risk_detail": "Recent orthopedic surgery.",
+      "vital_detail": "HR 110, RR 24",
+      "ddimer": "positive",
+      "imaging_detail": "CT angiogram positive for PE."
+    },
+    "template_idx": 11,
+    "case_id": "TC027",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "59-year-old male with acute pleuritic chest pain and dyspnea on exertion. Recent long flight from Europe. stable vitals elevated D-dimer CT chest shows PE",
+    "variables_used": {
+      "age": 59,
+      "sex": "male",
+      "onset": "acute",
+      "character": "pleuritic",
+      "breathing": "dyspnea on exertion",
+      "risk_factor": "long flight from Europe",
+      "vitals": "stable vitals",
+      "labs": "elevated D-dimer",
+      "imaging": "CT chest shows PE"
+    },
+    "template_idx": 14,
+    "case_id": "TC030",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "Aortic Dissection",
+    "text": "65-year-old female with acute sharp chest pain to interscapular area. Known HTN, poorly controlled. hypertensive crisis widened mediastinum on CXR",
+    "variables_used": {
+      "age": 65,
+      "sex": "female",
+      "onset": "acute",
+      "character": "sharp",
+      "radiation": "to interscapular area",
+      "risk": "Known HTN, poorly controlled.",
+      "vitals": "hypertensive crisis",
+      "imaging": "widened mediastinum on CXR"
+    },
+    "template_idx": 0,
+    "case_id": "TC071",
+    "expected_diagnosis": "Aortic Dissection"
+  },
+  {
+    "diagnosis": "Costochondritis/MSK chest wall pain",
+    "text": "38-year-old female with intermittent of localized chest pain. Tender to touch. Triggered by coughing. Reproducible pain. no cardiac abnormalities",
+    "variables_used": {
+      "age": 38,
+      "sex": "female",
+      "duration": "intermittent",
+      "character": "localized",
+      "repro": "Tender to touch.",
+      "triggers": "Triggered by coughing.",
+      "exam": "Reproducible pain.",
+      "workup": "no cardiac abnormalities"
+    },
+    "template_idx": 5,
+    "case_id": "TC096",
+    "expected_diagnosis": "Costochondritis/MSK chest wall pain"
+  },
+  {
+    "diagnosis": "Anxiety/Panic",
+    "text": "28-year-old female with sudden chest tightness associated with trembling. In crowded place. Self-limited. HR 105, otherwise normal all tests normal",
+    "variables_used": {
+      "age": 28,
+      "sex": "female",
+      "onset": "sudden",
+      "character": "tightness",
+      "symptoms": "trembling",
+      "triggers": "In crowded place.",
+      "duration": "Self-limited.",
+      "vitals": "HR 105, otherwise normal",
+      "workup": "all tests normal"
+    },
+    "template_idx": 9,
+    "case_id": "TC070",
+    "expected_diagnosis": "Anxiety/Panic"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "35-year-old male with nighttime substernal burning chest discomfort. Triggered by spicy food. Better with proton pump inhibitors. With bloating. Antacids provide relief.",
+    "variables_used": {
+      "age": 35,
+      "sex": "male",
+      "timing": "nighttime",
+      "character": "substernal burning",
+      "triggers": "Triggered by spicy food.",
+      "relief": "Better with proton pump inhibitors.",
+      "associated": "With bloating.",
+      "response": "Antacids provide relief."
+    },
+    "template_idx": 14,
+    "case_id": "TC060",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "Anxiety/Panic",
+    "text": "42-year-old male with sudden chest tightness associated with trembling. At work presentation. Symptoms resolved in 15 minutes. stable vitals all tests normal",
+    "variables_used": {
+      "age": 42,
+      "sex": "male",
+      "onset": "sudden",
+      "character": "tightness",
+      "symptoms": "trembling",
+      "triggers": "At work presentation.",
+      "duration": "Symptoms resolved in 15 minutes.",
+      "vitals": "stable vitals",
+      "workup": "all tests normal"
+    },
+    "template_idx": 6,
+    "case_id": "TC067",
+    "expected_diagnosis": "Anxiety/Panic"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "47yo F sudden onset sharp chest pain with chest tightness. Recent orthopedic surgery. Vitals: HR 125, normotensive D-dimer: 2.8 mg/L Echo shows RV strain.",
+    "variables_used": {
+      "age": 47,
+      "sex": "F",
+      "pain_type": "sharp",
+      "resp_symptoms": "chest tightness",
+      "risk_detail": "Recent orthopedic surgery.",
+      "vital_detail": "HR 125, normotensive",
+      "ddimer": "2.8 mg/L",
+      "imaging_detail": "Echo shows RV strain."
+    },
+    "template_idx": 5,
+    "case_id": "TC021",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "Pneumonia",
+    "text": "68-year-old male with 4 days of chest pain and shortness of breath. Temperature 102.1F. Decreased breath sounds. infiltrate on chest X-ray elevated inflammatory markers",
+    "variables_used": {
+      "age": 68,
+      "sex": "male",
+      "duration": "4 days",
+      "chest_sx": "chest pain",
+      "resp_sx": "shortness of breath",
+      "fever": "Temperature 102.1F.",
+      "exam": "Decreased breath sounds.",
+      "imaging": "infiltrate on chest X-ray",
+      "labs": "elevated inflammatory markers"
+    },
+    "template_idx": 1,
+    "case_id": "TC082",
+    "expected_diagnosis": "Pneumonia"
+  },
+  {
+    "diagnosis": "Costochondritis/MSK chest wall pain",
+    "text": "45-year-old male with intermittent of sharp chest pain. Costochondral tenderness. Aggravated by position. Chest wall tenderness. negative workup",
+    "variables_used": {
+      "age": 45,
+      "sex": "male",
+      "duration": "intermittent",
+      "character": "sharp",
+      "repro": "Costochondral tenderness.",
+      "triggers": "Aggravated by position.",
+      "exam": "Chest wall tenderness.",
+      "workup": "negative workup"
+    },
+    "template_idx": 9,
+    "case_id": "TC100",
+    "expected_diagnosis": "Costochondritis/MSK chest wall pain"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "52yo F presents with 4 hours of crushing chest discomfort to left arm and jaw. With mild nausea. Previous MI 5 years ago. Labs show troponin 0.12 (elevated). ECG: new T-wave inversions",
+    "variables_used": {
+      "age": 52,
+      "sex": "F",
+      "duration": "4 hours",
+      "character": "crushing",
+      "radiation_detail": "to left arm and jaw",
+      "associated_detail": "With mild nausea.",
+      "risk_detail": "Previous MI 5 years ago.",
+      "lab_detail": "troponin 0.12 (elevated)",
+      "ecg_detail": "new T-wave inversions"
+    },
+    "template_idx": 5,
+    "case_id": "TC006",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "59-year-old female with sudden sharp chest pain and dyspnea. Recent long flight from Europe. stable vitals D-dimer positive CXR normal",
+    "variables_used": {
+      "age": 59,
+      "sex": "female",
+      "onset": "sudden",
+      "character": "sharp",
+      "breathing": "dyspnea",
+      "risk_factor": "long flight from Europe",
+      "vitals": "stable vitals",
+      "labs": "D-dimer positive",
+      "imaging": "CXR normal"
+    },
+    "template_idx": 4,
+    "case_id": "TC020",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "75-year-old male with sudden pressure chest pain radiating to neck, associated with diaphoresis. History of known CAD. HR 95, BP 145/90 troponin 0.08 ST depression in V4-V6",
+    "variables_used": {
+      "age": 75,
+      "sex": "male",
+      "onset": "sudden",
+      "character": "pressure",
+      "radiation": "radiating to neck",
+      "symptoms": "diaphoresis",
+      "risk_factors": "known CAD",
+      "vitals": "HR 95, BP 145/90",
+      "labs": "troponin 0.08",
+      "ecg": "ST depression in V4-V6"
+    },
+    "template_idx": 12,
+    "case_id": "TC013",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "22-year-old male with subacute sharp chest pain worse with position change. Recent viral illness. Friction rub present. diffuse concave ST elevation normal troponin",
+    "variables_used": {
+      "age": 22,
+      "sex": "male",
+      "onset": "subacute",
+      "character": "sharp",
+      "positional": "worse with position change",
+      "associated": "Recent viral illness.",
+      "exam": "Friction rub present.",
+      "ecg": "diffuse concave ST elevation",
+      "labs": "normal troponin"
+    },
+    "template_idx": 3,
+    "case_id": "TC034",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "39yo F sudden onset sharp chest pain with dyspnea and tachypnea. Recent orthopedic surgery. Vitals: tachycardic and hypoxic D-dimer: positive CT angiogram positive for PE.",
+    "variables_used": {
+      "age": 39,
+      "sex": "F",
+      "pain_type": "sharp",
+      "resp_symptoms": "dyspnea and tachypnea",
+      "risk_detail": "Recent orthopedic surgery.",
+      "vital_detail": "tachycardic and hypoxic",
+      "ddimer": "positive",
+      "imaging_detail": "CT angiogram positive for PE."
+    },
+    "template_idx": 1,
+    "case_id": "TC017",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "28-year-old male with gradual sharp chest pain worse with position change. Recent viral illness. Friction rub present. diffuse concave ST elevation inflammatory markers elevated",
+    "variables_used": {
+      "age": 28,
+      "sex": "male",
+      "onset": "gradual",
+      "character": "sharp",
+      "positional": "worse with position change",
+      "associated": "Recent viral illness.",
+      "exam": "Friction rub present.",
+      "ecg": "diffuse concave ST elevation",
+      "labs": "inflammatory markers elevated"
+    },
+    "template_idx": 9,
+    "case_id": "TC040",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  },
+  {
+    "diagnosis": "Aortic Dissection",
+    "text": "62-year-old female with sudden sharp chest pain radiating to back. Marfan syndrome. hypertensive crisis widened mediastinum on CXR",
+    "variables_used": {
+      "age": 62,
+      "sex": "female",
+      "onset": "sudden",
+      "character": "sharp",
+      "radiation": "radiating to back",
+      "risk": "Marfan syndrome.",
+      "vitals": "hypertensive crisis",
+      "imaging": "widened mediastinum on CXR"
+    },
+    "template_idx": 9,
+    "case_id": "TC080",
+    "expected_diagnosis": "Aortic Dissection"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "38-year-old male with nighttime heartburn-like chest discomfort. Worse after meals. Improves with antacids. With bloating. Responds to acid suppression.",
+    "variables_used": {
+      "age": 38,
+      "sex": "male",
+      "timing": "nighttime",
+      "character": "heartburn-like",
+      "triggers": "Worse after meals.",
+      "relief": "Improves with antacids.",
+      "associated": "With bloating.",
+      "response": "Responds to acid suppression."
+    },
+    "template_idx": 10,
+    "case_id": "TC056",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "52yo M presents with 1 hour of heavy chest discomfort to back. Accompanied by shortness of breath. History of smoking. Labs show troponin positive. ECG: new T-wave inversions",
+    "variables_used": {
+      "age": 52,
+      "sex": "M",
+      "duration": "1 hour",
+      "character": "heavy",
+      "radiation_detail": "to back",
+      "associated_detail": "Accompanied by shortness of breath.",
+      "risk_detail": "History of smoking.",
+      "lab_detail": "troponin positive",
+      "ecg_detail": "new T-wave inversions"
+    },
+    "template_idx": 13,
+    "case_id": "TC014",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "Pneumonia",
+    "text": "45-year-old male with 3 days of chest discomfort and productive cough. Low-grade fever. Decreased breath sounds. CXR shows consolidation leukocytosis",
+    "variables_used": {
+      "age": 45,
+      "sex": "male",
+      "duration": "3 days",
+      "chest_sx": "chest discomfort",
+      "resp_sx": "productive cough",
+      "fever": "Low-grade fever.",
+      "exam": "Decreased breath sounds.",
+      "imaging": "CXR shows consolidation",
+      "labs": "leukocytosis"
+    },
+    "template_idx": 4,
+    "case_id": "TC085",
+    "expected_diagnosis": "Pneumonia"
+  },
+  {
+    "diagnosis": "Pneumonia",
+    "text": "75-year-old female with 3 days of chest discomfort and shortness of breath. Temperature 102.1F. Bronchial breath sounds. bilateral infiltrates WBC 14.5",
+    "variables_used": {
+      "age": 75,
+      "sex": "female",
+      "duration": "3 days",
+      "chest_sx": "chest discomfort",
+      "resp_sx": "shortness of breath",
+      "fever": "Temperature 102.1F.",
+      "exam": "Bronchial breath sounds.",
+      "imaging": "bilateral infiltrates",
+      "labs": "WBC 14.5"
+    },
+    "template_idx": 7,
+    "case_id": "TC088",
+    "expected_diagnosis": "Pneumonia"
+  },
+  {
+    "diagnosis": "Anxiety/Panic",
+    "text": "28-year-old female with acute chest pressure associated with dizziness. During stressful situation. Self-limited. mild tachycardia ECG normal",
+    "variables_used": {
+      "age": 28,
+      "sex": "female",
+      "onset": "acute",
+      "character": "pressure",
+      "symptoms": "dizziness",
+      "triggers": "During stressful situation.",
+      "duration": "Self-limited.",
+      "vitals": "mild tachycardia",
+      "workup": "ECG normal"
+    },
+    "template_idx": 3,
+    "case_id": "TC064",
+    "expected_diagnosis": "Anxiety/Panic"
+  },
+  {
+    "diagnosis": "Costochondritis/MSK chest wall pain",
+    "text": "32-year-old female with intermittent of aching chest pain. Costochondral tenderness. Worse with movement. Point tenderness over ribs. ECG normal",
+    "variables_used": {
+      "age": 32,
+      "sex": "female",
+      "duration": "intermittent",
+      "character": "aching",
+      "repro": "Costochondral tenderness.",
+      "triggers": "Worse with movement.",
+      "exam": "Point tenderness over ribs.",
+      "workup": "ECG normal"
+    },
+    "template_idx": 3,
+    "case_id": "TC094",
+    "expected_diagnosis": "Costochondritis/MSK chest wall pain"
+  },
+  {
+    "diagnosis": "Anxiety/Panic",
+    "text": "38-year-old female with sudden chest pain associated with palpitations. At work presentation. Symptoms resolved in 15 minutes. normal vital signs ECG normal",
+    "variables_used": {
+      "age": 38,
+      "sex": "female",
+      "onset": "sudden",
+      "character": "pain",
+      "symptoms": "palpitations",
+      "triggers": "At work presentation.",
+      "duration": "Symptoms resolved in 15 minutes.",
+      "vitals": "normal vital signs",
+      "workup": "ECG normal"
+    },
+    "template_idx": 7,
+    "case_id": "TC068",
+    "expected_diagnosis": "Anxiety/Panic"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "55-year-old female with intermittent heartburn-like chest discomfort. Associated with large meals. Relieved by sitting up. Accompanied by acid taste. GI cocktail helped.",
+    "variables_used": {
+      "age": 55,
+      "sex": "female",
+      "timing": "intermittent",
+      "character": "heartburn-like",
+      "triggers": "Associated with large meals.",
+      "relief": "Relieved by sitting up.",
+      "associated": "Accompanied by acid taste.",
+      "response": "GI cocktail helped."
+    },
+    "template_idx": 6,
+    "case_id": "TC052",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "Aortic Dissection",
+    "text": "65-year-old male with abrupt severe chest pain between shoulder blades. History of hypertension. BP differential between arms echo shows aortic pathology",
+    "variables_used": {
+      "age": 65,
+      "sex": "male",
+      "onset": "abrupt",
+      "character": "severe",
+      "radiation": "between shoulder blades",
+      "risk": "History of hypertension.",
+      "vitals": "BP differential between arms",
+      "imaging": "echo shows aortic pathology"
+    },
+    "template_idx": 3,
+    "case_id": "TC074",
+    "expected_diagnosis": "Aortic Dissection"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "25-year-old female with gradual stabbing chest pain worse when lying flat. With fever. Distant heart sounds. widespread ST elevation normal troponin",
+    "variables_used": {
+      "age": 25,
+      "sex": "female",
+      "onset": "gradual",
+      "character": "stabbing",
+      "positional": "worse when lying flat",
+      "associated": "With fever.",
+      "exam": "Distant heart sounds.",
+      "ecg": "widespread ST elevation",
+      "labs": "normal troponin"
+    },
+    "template_idx": 7,
+    "case_id": "TC038",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "72-year-old male with sudden crushing chest pain radiating to left arm, associated with diaphoresis. History of known CAD. HR 110, BP 160/95 positive troponin normal ECG",
+    "variables_used": {
+      "age": 72,
+      "sex": "male",
+      "onset": "sudden",
+      "character": "crushing",
+      "radiation": "radiating to left arm",
+      "symptoms": "diaphoresis",
+      "risk_factors": "known CAD",
+      "vitals": "HR 110, BP 160/95",
+      "labs": "positive troponin",
+      "ecg": "normal ECG"
+    },
+    "template_idx": 14,
+    "case_id": "TC015",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "28-year-old male with nighttime heartburn-like chest discomfort. Occurs after eating. Relieved by sitting up. No other symptoms. Responds to acid suppression.",
+    "variables_used": {
+      "age": 28,
+      "sex": "male",
+      "timing": "nighttime",
+      "character": "heartburn-like",
+      "triggers": "Occurs after eating.",
+      "relief": "Relieved by sitting up.",
+      "associated": "No other symptoms.",
+      "response": "Responds to acid suppression."
+    },
+    "template_idx": 12,
+    "case_id": "TC058",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "35-year-old male with sudden stabbing chest pain and difficulty breathing. Recent recent hospitalization. HR 120, O2 sat 92% D-dimer positive CT chest shows PE",
+    "variables_used": {
+      "age": 35,
+      "sex": "male",
+      "onset": "sudden",
+      "character": "stabbing",
+      "breathing": "difficulty breathing",
+      "risk_factor": "recent hospitalization",
+      "vitals": "HR 120, O2 sat 92%",
+      "labs": "D-dimer positive",
+      "imaging": "CT chest shows PE"
+    },
+    "template_idx": 10,
+    "case_id": "TC026",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "25-year-old male with subacute pleuritic chest pain positional component. Recent viral illness. Distant heart sounds. widespread ST elevation elevated CRP",
+    "variables_used": {
+      "age": 25,
+      "sex": "male",
+      "onset": "subacute",
+      "character": "pleuritic",
+      "positional": "positional component",
+      "associated": "Recent viral illness.",
+      "exam": "Distant heart sounds.",
+      "ecg": "widespread ST elevation",
+      "labs": "elevated CRP"
+    },
+    "template_idx": 11,
+    "case_id": "TC042",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "61yo M presents with 4 hours of pressure-like chest discomfort to back. No associated symptoms. History of smoking. Labs show troponin 0.06. ECG: acute ST elevation in inferior leads",
+    "variables_used": {
+      "age": 61,
+      "sex": "M",
+      "duration": "4 hours",
+      "character": "pressure-like",
+      "radiation_detail": "to back",
+      "associated_detail": "No associated symptoms.",
+      "risk_detail": "History of smoking.",
+      "lab_detail": "troponin 0.06",
+      "ecg_detail": "acute ST elevation in inferior leads"
+    },
+    "template_idx": 9,
+    "case_id": "TC010",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "Pneumonia",
+    "text": "45-year-old male with 5 days of chest pain and cough with sputum. Febrile. Crackles on exam. infiltrate on chest X-ray elevated WBC",
+    "variables_used": {
+      "age": 45,
+      "sex": "male",
+      "duration": "5 days",
+      "chest_sx": "chest pain",
+      "resp_sx": "cough with sputum",
+      "fever": "Febrile.",
+      "exam": "Crackles on exam.",
+      "imaging": "infiltrate on chest X-ray",
+      "labs": "elevated WBC"
+    },
+    "template_idx": 9,
+    "case_id": "TC090",
+    "expected_diagnosis": "Pneumonia"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "41-year-old male with acute sharp chest pain improved leaning forward. Recent viral illness. Distant heart sounds. diffuse ST elevation with PR depression mildly elevated troponin",
+    "variables_used": {
+      "age": 41,
+      "sex": "male",
+      "onset": "acute",
+      "character": "sharp",
+      "positional": "improved leaning forward",
+      "associated": "Recent viral illness.",
+      "exam": "Distant heart sounds.",
+      "ecg": "diffuse ST elevation with PR depression",
+      "labs": "mildly elevated troponin"
+    },
+    "template_idx": 10,
+    "case_id": "TC041",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "51-year-old female with acute pleuritic chest pain and dyspnea. Recent long flight from Europe. HR 115, RR 24 D-dimer 2.5 CT chest shows PE",
+    "variables_used": {
+      "age": 51,
+      "sex": "female",
+      "onset": "acute",
+      "character": "pleuritic",
+      "breathing": "dyspnea",
+      "risk_factor": "long flight from Europe",
+      "vitals": "HR 115, RR 24",
+      "labs": "D-dimer 2.5",
+      "imaging": "CT chest shows PE"
+    },
+    "template_idx": 0,
+    "case_id": "TC016",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "Pneumonia",
+    "text": "45-year-old female with 4 days of chest pain and shortness of breath. Low-grade fever. Decreased breath sounds. right lower lobe opacity elevated inflammatory markers",
+    "variables_used": {
+      "age": 45,
+      "sex": "female",
+      "duration": "4 days",
+      "chest_sx": "chest pain",
+      "resp_sx": "shortness of breath",
+      "fever": "Low-grade fever.",
+      "exam": "Decreased breath sounds.",
+      "imaging": "right lower lobe opacity",
+      "labs": "elevated inflammatory markers"
+    },
+    "template_idx": 0,
+    "case_id": "TC081",
+    "expected_diagnosis": "Pneumonia"
+  },
+  {
+    "diagnosis": "Anxiety/Panic",
+    "text": "25-year-old male with sudden chest pain associated with trembling. During stressful situation. Episode lasted 10 minutes. mild tachycardia normal cardiac workup",
+    "variables_used": {
+      "age": 25,
+      "sex": "male",
+      "onset": "sudden",
+      "character": "pain",
+      "symptoms": "trembling",
+      "triggers": "During stressful situation.",
+      "duration": "Episode lasted 10 minutes.",
+      "vitals": "mild tachycardia",
+      "workup": "normal cardiac workup"
+    },
+    "template_idx": 4,
+    "case_id": "TC065",
+    "expected_diagnosis": "Anxiety/Panic"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "42-year-old female with intermittent substernal burning chest discomfort. Associated with large meals. Improves with antacids. With bloating. Responds to acid suppression.",
+    "variables_used": {
+      "age": 42,
+      "sex": "female",
+      "timing": "intermittent",
+      "character": "substernal burning",
+      "triggers": "Associated with large meals.",
+      "relief": "Improves with antacids.",
+      "associated": "With bloating.",
+      "response": "Responds to acid suppression."
+    },
+    "template_idx": 8,
+    "case_id": "TC054",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "56yo F sudden onset pleuritic chest pain with dyspnea and tachypnea. Active malignancy. Vitals: HR 118, RR 28, O2 sat 89% D-dimer: elevated (3.2) CTPA demonstrates bilateral PE.",
+    "variables_used": {
+      "age": 56,
+      "sex": "F",
+      "pain_type": "pleuritic",
+      "resp_symptoms": "dyspnea and tachypnea",
+      "risk_detail": "Active malignancy.",
+      "vital_detail": "HR 118, RR 28, O2 sat 89%",
+      "ddimer": "elevated (3.2)",
+      "imaging_detail": "CTPA demonstrates bilateral PE."
+    },
+    "template_idx": 7,
+    "case_id": "TC023",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "65-year-old male with acute pleuritic chest pain and shortness of breath. Recent prolonged bed rest. HR 120, O2 sat 92% elevated D-dimer imaging pending",
+    "variables_used": {
+      "age": 65,
+      "sex": "male",
+      "onset": "acute",
+      "character": "pleuritic",
+      "breathing": "shortness of breath",
+      "risk_factor": "prolonged bed rest",
+      "vitals": "HR 120, O2 sat 92%",
+      "labs": "elevated D-dimer",
+      "imaging": "imaging pending"
+    },
+    "template_idx": 2,
+    "case_id": "TC018",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "35-year-old male with sudden sharp chest pain and dyspnea on exertion. Recent surgery 2 weeks ago. tachycardic, hypoxic D-dimer elevated CT chest shows PE",
+    "variables_used": {
+      "age": 35,
+      "sex": "male",
+      "onset": "sudden",
+      "character": "sharp",
+      "breathing": "dyspnea on exertion",
+      "risk_factor": "surgery 2 weeks ago",
+      "vitals": "tachycardic, hypoxic",
+      "labs": "D-dimer elevated",
+      "imaging": "CT chest shows PE"
+    },
+    "template_idx": 8,
+    "case_id": "TC024",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "45-year-old male with postprandial aching chest discomfort. Occurs after eating. Relieved by sitting up. No other symptoms. GI cocktail helped.",
+    "variables_used": {
+      "age": 45,
+      "sex": "male",
+      "timing": "postprandial",
+      "character": "aching",
+      "triggers": "Occurs after eating.",
+      "relief": "Relieved by sitting up.",
+      "associated": "No other symptoms.",
+      "response": "GI cocktail helped."
+    },
+    "template_idx": 0,
+    "case_id": "TC046",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "32-year-old female with subacute stabbing chest pain positional component. With fever. Pericardial friction rub heard. widespread ST elevation inflammatory markers elevated",
+    "variables_used": {
+      "age": 32,
+      "sex": "female",
+      "onset": "subacute",
+      "character": "stabbing",
+      "positional": "positional component",
+      "associated": "With fever.",
+      "exam": "Pericardial friction rub heard.",
+      "ecg": "widespread ST elevation",
+      "labs": "inflammatory markers elevated"
+    },
+    "template_idx": 1,
+    "case_id": "TC032",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  },
+  {
+    "diagnosis": "Pulmonary Embolism",
+    "text": "33yo F sudden onset sharp chest pain with difficulty breathing. Active malignancy. Vitals: HR 125, normotensive D-dimer: elevated (3.2) Echo shows RV strain.",
+    "variables_used": {
+      "age": 33,
+      "sex": "F",
+      "pain_type": "sharp",
+      "resp_symptoms": "difficulty breathing",
+      "risk_detail": "Active malignancy.",
+      "vital_detail": "HR 125, normotensive",
+      "ddimer": "elevated (3.2)",
+      "imaging_detail": "Echo shows RV strain."
+    },
+    "template_idx": 13,
+    "case_id": "TC029",
+    "expected_diagnosis": "Pulmonary Embolism"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "38-year-old female with postprandial substernal burning chest discomfort. Occurs after eating. Better with proton pump inhibitors. No other symptoms. Responds to acid suppression.",
+    "variables_used": {
+      "age": 38,
+      "sex": "female",
+      "timing": "postprandial",
+      "character": "substernal burning",
+      "triggers": "Occurs after eating.",
+      "relief": "Better with proton pump inhibitors.",
+      "associated": "No other symptoms.",
+      "response": "Responds to acid suppression."
+    },
+    "template_idx": 9,
+    "case_id": "TC055",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "Anxiety/Panic",
+    "text": "42-year-old male with sudden chest pain associated with trembling. In crowded place. Self-limited. stable vitals all tests normal",
+    "variables_used": {
+      "age": 42,
+      "sex": "male",
+      "onset": "sudden",
+      "character": "pain",
+      "symptoms": "trembling",
+      "triggers": "In crowded place.",
+      "duration": "Self-limited.",
+      "vitals": "stable vitals",
+      "workup": "all tests normal"
+    },
+    "template_idx": 2,
+    "case_id": "TC063",
+    "expected_diagnosis": "Anxiety/Panic"
+  },
+  {
+    "diagnosis": "Anxiety/Panic",
+    "text": "25-year-old female with sudden chest pressure associated with feeling of doom. No clear trigger. Self-limited. normal vital signs troponin negative",
+    "variables_used": {
+      "age": 25,
+      "sex": "female",
+      "onset": "sudden",
+      "character": "pressure",
+      "symptoms": "feeling of doom",
+      "triggers": "No clear trigger.",
+      "duration": "Self-limited.",
+      "vitals": "normal vital signs",
+      "workup": "troponin negative"
+    },
+    "template_idx": 0,
+    "case_id": "TC061",
+    "expected_diagnosis": "Anxiety/Panic"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "35-year-old female with chronic heartburn-like chest discomfort. Worse after meals. Responds to antacid therapy. With bloating. Trial of PPI was effective.",
+    "variables_used": {
+      "age": 35,
+      "sex": "female",
+      "timing": "chronic",
+      "character": "heartburn-like",
+      "triggers": "Worse after meals.",
+      "relief": "Responds to antacid therapy.",
+      "associated": "With bloating.",
+      "response": "Trial of PPI was effective."
+    },
+    "template_idx": 3,
+    "case_id": "TC049",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "Aortic Dissection",
+    "text": "72-year-old male with abrupt sharp chest pain to interscapular area. Bicuspid aortic valve. BP differential between arms widened mediastinum on CXR",
+    "variables_used": {
+      "age": 72,
+      "sex": "male",
+      "onset": "abrupt",
+      "character": "sharp",
+      "radiation": "to interscapular area",
+      "risk": "Bicuspid aortic valve.",
+      "vitals": "BP differential between arms",
+      "imaging": "widened mediastinum on CXR"
+    },
+    "template_idx": 6,
+    "case_id": "TC077",
+    "expected_diagnosis": "Aortic Dissection"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "72-year-old female with sudden tight chest pain radiating to jaw, associated with shortness of breath. History of smoking history. HR 95, BP 145/90 positive troponin ST depression in V4-V6",
+    "variables_used": {
+      "age": 72,
+      "sex": "female",
+      "onset": "sudden",
+      "character": "tight",
+      "radiation": "radiating to jaw",
+      "symptoms": "shortness of breath",
+      "risk_factors": "smoking history",
+      "vitals": "HR 95, BP 145/90",
+      "labs": "positive troponin",
+      "ecg": "ST depression in V4-V6"
+    },
+    "template_idx": 8,
+    "case_id": "TC009",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "41-year-old male with acute stabbing chest pain improved leaning forward. With fever. Pericardial friction rub heard. diffuse concave ST elevation normal troponin",
+    "variables_used": {
+      "age": 41,
+      "sex": "male",
+      "onset": "acute",
+      "character": "stabbing",
+      "positional": "improved leaning forward",
+      "associated": "With fever.",
+      "exam": "Pericardial friction rub heard.",
+      "ecg": "diffuse concave ST elevation",
+      "labs": "normal troponin"
+    },
+    "template_idx": 2,
+    "case_id": "TC033",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "22-year-old male with subacute sharp chest pain positional component. Mild constitutional symptoms. Normal cardiac exam. widespread ST elevation normal troponin",
+    "variables_used": {
+      "age": 22,
+      "sex": "male",
+      "onset": "subacute",
+      "character": "sharp",
+      "positional": "positional component",
+      "associated": "Mild constitutional symptoms.",
+      "exam": "Normal cardiac exam.",
+      "ecg": "widespread ST elevation",
+      "labs": "normal troponin"
+    },
+    "template_idx": 13,
+    "case_id": "TC044",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "75-year-old female with gradual pressure chest pain radiating to jaw, associated with no associated symptoms. History of known CAD. stable vitals elevated troponin ST elevation in leads II, III, aVF",
+    "variables_used": {
+      "age": 75,
+      "sex": "female",
+      "onset": "gradual",
+      "character": "pressure",
+      "radiation": "radiating to jaw",
+      "symptoms": "no associated symptoms",
+      "risk_factors": "known CAD",
+      "vitals": "stable vitals",
+      "labs": "elevated troponin",
+      "ecg": "ST elevation in leads II, III, aVF"
+    },
+    "template_idx": 6,
+    "case_id": "TC007",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "61yo F presents with 4 hours of heavy chest discomfort without radiation. Accompanied by shortness of breath. Hyperlipidemia on statin. Labs show troponin 0.12 (elevated). ECG: subtle ST changes",
+    "variables_used": {
+      "age": 61,
+      "sex": "F",
+      "duration": "4 hours",
+      "character": "heavy",
+      "radiation_detail": "without radiation",
+      "associated_detail": "Accompanied by shortness of breath.",
+      "risk_detail": "Hyperlipidemia on statin.",
+      "lab_detail": "troponin 0.12 (elevated)",
+      "ecg_detail": "subtle ST changes"
+    },
+    "template_idx": 1,
+    "case_id": "TC002",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "52yo M presents with 30 minutes of pressure-like chest discomfort to both arms. With diaphoresis and nausea. Known diabetes and HTN. Labs show troponin 0.06. ECG: ST depression V1-V4",
+    "variables_used": {
+      "age": 52,
+      "sex": "M",
+      "duration": "30 minutes",
+      "character": "pressure-like",
+      "radiation_detail": "to both arms",
+      "associated_detail": "With diaphoresis and nausea.",
+      "risk_detail": "Known diabetes and HTN.",
+      "lab_detail": "troponin 0.06",
+      "ecg_detail": "ST depression V1-V4"
+    },
+    "template_idx": 3,
+    "case_id": "TC004",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "GERD/Esophagitis",
+    "text": "55-year-old female with postprandial burning chest discomfort. Worse after meals. Better with proton pump inhibitors. With regurgitation. Responds to acid suppression.",
+    "variables_used": {
+      "age": 55,
+      "sex": "female",
+      "timing": "postprandial",
+      "character": "burning",
+      "triggers": "Worse after meals.",
+      "relief": "Better with proton pump inhibitors.",
+      "associated": "With regurgitation.",
+      "response": "Responds to acid suppression."
+    },
+    "template_idx": 13,
+    "case_id": "TC059",
+    "expected_diagnosis": "GERD/Esophagitis"
+  },
+  {
+    "diagnosis": "Costochondritis/MSK chest wall pain",
+    "text": "41-year-old female with chronic of localized chest pain. Costochondral tenderness. Triggered by coughing. Point tenderness over ribs. no cardiac abnormalities",
+    "variables_used": {
+      "age": 41,
+      "sex": "female",
+      "duration": "chronic",
+      "character": "localized",
+      "repro": "Costochondral tenderness.",
+      "triggers": "Triggered by coughing.",
+      "exam": "Point tenderness over ribs.",
+      "workup": "no cardiac abnormalities"
+    },
+    "template_idx": 4,
+    "case_id": "TC095",
+    "expected_diagnosis": "Costochondritis/MSK chest wall pain"
+  },
+  {
+    "diagnosis": "Acute Coronary Syndrome / MI",
+    "text": "72-year-old female with sudden crushing chest pain no radiation, associated with shortness of breath. History of family history of MI. HR 95, BP 145/90 positive troponin T-wave inversions",
+    "variables_used": {
+      "age": 72,
+      "sex": "female",
+      "onset": "sudden",
+      "character": "crushing",
+      "radiation": "no radiation",
+      "symptoms": "shortness of breath",
+      "risk_factors": "family history of MI",
+      "vitals": "HR 95, BP 145/90",
+      "labs": "positive troponin",
+      "ecg": "T-wave inversions"
+    },
+    "template_idx": 0,
+    "case_id": "TC001",
+    "expected_diagnosis": "Acute Coronary Syndrome / MI"
+  },
+  {
+    "diagnosis": "Pneumonia",
+    "text": "52-year-old female with 4 days of chest discomfort and shortness of breath. Febrile. Bronchial breath sounds. right lower lobe opacity leukocytosis",
+    "variables_used": {
+      "age": 52,
+      "sex": "female",
+      "duration": "4 days",
+      "chest_sx": "chest discomfort",
+      "resp_sx": "shortness of breath",
+      "fever": "Febrile.",
+      "exam": "Bronchial breath sounds.",
+      "imaging": "right lower lobe opacity",
+      "labs": "leukocytosis"
+    },
+    "template_idx": 6,
+    "case_id": "TC087",
+    "expected_diagnosis": "Pneumonia"
+  },
+  {
+    "diagnosis": "Anxiety/Panic",
+    "text": "32-year-old female with sudden chest pain associated with feeling of doom. At work presentation. Brief episode. normal vital signs troponin negative",
+    "variables_used": {
+      "age": 32,
+      "sex": "female",
+      "onset": "sudden",
+      "character": "pain",
+      "symptoms": "feeling of doom",
+      "triggers": "At work presentation.",
+      "duration": "Brief episode.",
+      "vitals": "normal vital signs",
+      "workup": "troponin negative"
+    },
+    "template_idx": 5,
+    "case_id": "TC066",
+    "expected_diagnosis": "Anxiety/Panic"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "22-year-old female with subacute sharp chest pain improved leaning forward. Recent viral illness. Friction rub present. diffuse concave ST elevation mildly elevated troponin",
+    "variables_used": {
+      "age": 22,
+      "sex": "female",
+      "onset": "subacute",
+      "character": "sharp",
+      "positional": "improved leaning forward",
+      "associated": "Recent viral illness.",
+      "exam": "Friction rub present.",
+      "ecg": "diffuse concave ST elevation",
+      "labs": "mildly elevated troponin"
+    },
+    "template_idx": 12,
+    "case_id": "TC043",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  },
+  {
+    "diagnosis": "Pericarditis/Myopericarditis",
+    "text": "25-year-old female with subacute pleuritic chest pain improved leaning forward. Recent viral illness. Normal cardiac exam. widespread ST elevation elevated CRP",
+    "variables_used": {
+      "age": 25,
+      "sex": "female",
+      "onset": "subacute",
+      "character": "pleuritic",
+      "positional": "improved leaning forward",
+      "associated": "Recent viral illness.",
+      "exam": "Normal cardiac exam.",
+      "ecg": "widespread ST elevation",
+      "labs": "elevated CRP"
+    },
+    "template_idx": 8,
+    "case_id": "TC039",
+    "expected_diagnosis": "Pericarditis/Myopericarditis"
+  }
+]

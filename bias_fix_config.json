@@ -1,0 +1,98 @@
+{
+  "bias_mitigation_patch": {
+    "version": "bias_fix_v1",
+    "description": "ACS over-prediction bias mitigation with principled LR evidence",
+    "feature_flag": true,
+    "priors": {
+      "acs_mi": 0.15,
+      "costochondritis": 0.15,
+      "gerd": 0.12,
+      "anxiety": 0.10,
+      "pericarditis": 0.08,
+      "pe": 0.05,
+      "pneumonia": 0.04,
+      "pneumothorax": 0.02,
+      "aortic_dissection": 0.01
+    },
+    "bucket_caps": {
+      "anti_acs": 2.0,
+      "acid_relief": 1.5,
+      "esophageal_positional": 1.2,
+      "pericardial_positional": 1.5,
+      "chestwall_tenderness": 1.2,
+      "autonomic": 1.0
+    },
+    "anti_acs_features": [
+      {
+        "name": "antacid_relief",
+        "lambda": 1.2,
+        "lr_equivalent": 0.30,
+        "bucket": "acid_relief",
+        "strength": "strong",
+        "pattern": "antacid.*(?:relief|better|help)|responds.*antacid"
+      },
+      {
+        "name": "worse_supine_postprandial",
+        "lambda": 0.8,
+        "lr_equivalent": 0.45,
+        "bucket": "esophageal_positional",
+        "strength": "moderate",
+        "pattern": "worse.*(?:lying|supine|flat)|worse.*after.*(?:eating|meal)"
+      },
+      {
+        "name": "acid_taste_or_regurgitation",
+        "lambda": 0.8,
+        "lr_equivalent": 0.45,
+        "bucket": "acid_relief",
+        "strength": "moderate",
+        "pattern": "acid.*taste|regurgitation|sour.*taste"
+      },
+      {
+        "name": "better_leaning_forward",
+        "lambda": 1.2,
+        "lr_equivalent": 0.30,
+        "bucket": "pericardial_positional",
+        "strength": "strong",
+        "pattern": "better.*leaning.*forward|better.*sitting.*up"
+      },
+      {
+        "name": "pericardial_friction_rub",
+        "lambda": 1.2,
+        "lr_equivalent": 0.30,
+        "bucket": "pericardial_positional",
+        "strength": "strong",
+        "pattern": "friction\\s+rub|pericardial\\s+rub"
+      },
+      {
+        "name": "reproducible_chest_wall_tenderness",
+        "lambda": 1.2,
+        "lr_equivalent": 0.30,
+        "bucket": "chestwall_tenderness",
+        "strength": "strong",
+        "pattern": "reproducible.*palpation|tender.*palpation|chest.*wall.*tender"
+      },
+      {
+        "name": "panic_palpitations_hyperventilation",
+        "lambda": 0.8,
+        "lr_equivalent": 0.45,
+        "bucket": "autonomic",
+        "strength": "moderate",
+        "pattern": "palpitation|panic|hyperventilation|tingling.*fingers"
+      }
+    ],
+    "weights": {
+      "w_lr": 1.3,
+      "w_test": 1.1,
+      "w_prior": 0.3,
+      "w_doc": 0.6,
+      "w_feat": 0.9,
+      "w_rec": 0.2
+    },
+    "safety_guardrails": {
+      "maintain_red_flag_floors": true,
+      "tier_0_safety_unchanged": true,
+      "auto_rollback_threshold": 0.95,
+      "hard_ischemic_anchors": ["st_elevation", "troponin_elevated", "new_q_waves"]
+    }
+  }
+}

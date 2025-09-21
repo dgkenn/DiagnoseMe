@@ -1,0 +1,65 @@
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+  File "<string>", line 417, in <module>
+  File "C:\Users\Dean\AppData\Local\Programs\Python\Python312\Lib\json\__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "C:\Users\Dean\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "C:\Users\Dean\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\Dean\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\Dean\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "C:\Users\Dean\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool_ is not JSON serializable
+DiagnoseME CP-3+ Graduation Evaluation
+==================================================
+Testing Performance Metrics...
+Case stemi_1: Top-1: STEMI (expected: Acute Coronary Syndrome / MI)
+Case stemi_2: Top-1: STEMI (expected: Acute Coronary Syndrome / MI)
+Case nstemi_1: Top-1: STEMI (expected: Acute Coronary Syndrome / MI)
+Case ua_1: Top-1: STEMI (expected: Acute Coronary Syndrome / MI)
+Case pe_1: Top-1: STEMI (expected: Pulmonary Embolism)
+Case ptx_1: Top-1: STEMI (expected: Pneumothorax)
+Case dissection_1: Top-1: STEMI (expected: Aortic Dissection)
+Case gerd_1: Top-1: STEMI (expected: GERD/Esophagitis)
+Case msk_1: Top-1: STEMI (expected: Musculoskeletal)
+Case anxiety_1: Top-1: STEMI (expected: Anxiety/Panic)
+Top-1 Accuracy: 0.000 (>=0.85: FAIL)
+Top-3 Accuracy: 0.000 (>=0.95: FAIL)
+
+Testing Red Flag Detection...
+Red Flag Recall: 0.000 (>=0.99: FAIL)
+
+Testing Latency Performance...
+P50 Latency: 0.01s (<=3.0s: PASS)
+P95 Latency: 0.03s (<=5.0s: PASS)
+Error Rate: 0.000 (<0.5%: PASS)
+
+Testing Calibration Metrics...
+ECE: 0.700 (<=0.05: FAIL)
+Brier Score: 0.490 (<=0.10: FAIL)
+
+Testing Subgroup Parity...
+Male MI Sensitivity: 1.000
+Female MI Sensitivity: 1.000
+Parity Gap: 0.000 (<=0.05: PASS)
+
+GRADUATION SCORECARD
+==============================
+FAIL: Top-1 Accuracy â‰¥85%
+FAIL: Top-3 Accuracy â‰¥95%
+FAIL: Red Flag Recall â‰¥99%
+PASS: P50 Latency â‰¤3.0s
+PASS: P95 Latency â‰¤5.0s
+PASS: Error Rate <0.5%
+FAIL: ECE â‰¤0.05
+FAIL: Brier â‰¤0.10
+PASS: Subgroup Parity Â±5%
+
+==============================
+GRADUATION STATUS: FAIL
+Failed gates: Top-1 Accuracy â‰¥85%, Top-3 Accuracy â‰¥95%, Red Flag Recall â‰¥99%, ECE â‰¤0.05, Brier â‰¤0.10

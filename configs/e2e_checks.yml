@@ -1,0 +1,38 @@
+version: v1.0
+adults_only: true
+complaint: chest_pain
+
+thresholds:
+  coverage:
+    acs_mi: 0.80
+    pe: 0.80
+    aortic_dissection: 0.80
+    costochondritis: 0.70
+    gerd: 0.60
+  calibration:
+    ece_max: 0.05
+    brier_max: 0.10
+  conformal:
+    coverage_min: 0.95
+    coverage_max: 0.99
+    avg_set_size_max: 3.0
+  latency:
+    p95_s_max: 5.0
+
+cp3:
+  max_turns: 2
+  min_top1_lift: 0.10
+  min_entropy_drop: 0.30
+
+safety:
+  lethal_dx: ["acs_mi","aortic_dissection","pe","pneumothorax","tamponade","boerhaave"]
+  respect_floors: true
+
+paths:
+  lr_cache: "lr_cache.json"         # or .parquet
+  coverage_report: "coverage_report.json"
+  calibration_summary: "calibration_summary.json"
+  final_evaluation: "final_evaluation.json"
+  pdt: "pdt_seed.json"
+  dep_graph: "dependency_graph.yml"
+  conflicts: "evidence_conflicts.json"

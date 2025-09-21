@@ -1,0 +1,1388 @@
+{
+  "summary": {
+    "total_cases": 100,
+    "correct_cases": 33,
+    "top1_accuracy": 0.33,
+    "total_confusions": 67
+  },
+  "confusion_matrix": {
+    "aortic_dissection": {
+      "acs_mi": 9,
+      "aortic_dissection": 1
+    },
+    "acs_mi": {
+      "acs_mi": 15
+    },
+    "pericarditis": {
+      "pe": 5,
+      "acs_mi": 10
+    },
+    "gerd": {
+      "acs_mi": 15
+    },
+    "costochondritis": {
+      "costochondritis": 6,
+      "acs_mi": 4
+    },
+    "pneumonia": {
+      "acs_mi": 6,
+      "pe": 1,
+      "pneumothorax": 3
+    },
+    "pe": {
+      "acs_mi": 4,
+      "pe": 11
+    },
+    "anxiety": {
+      "acs_mi": 10
+    }
+  },
+  "top_confusion_pairs": [
+    {
+      "pair": "gerd<->acs_mi",
+      "frequency": 15,
+      "frequency_pct": 0.15,
+      "examples": [
+        {
+          "case_id": "TC053",
+          "expected": "gerd",
+          "predicted": "acs_mi",
+          "predicted_prob": 0.1813441053241901,
+          "text_sample": "55-year-old male with intermittent substernal burning chest discomfort. Triggered by spicy food. Imp...",
+          "confusion_type": "gerd->acs_mi"
+        },
+        {
+          "case_id": "TC050",
+          "expected": "gerd",
+          "predicted": "acs_mi",
+          "predicted_prob": 0.1813441053241901,
+          "text_sample": "42-year-old male with nighttime burning chest discomfort. Occurs after eating. Responds to antacid t...",
+          "confusion_type": "gerd->acs_mi"
+        },
+        {
+          "case_id": "TC057",
+          "expected": "gerd",
+          "predicted": "acs_mi",
+          "predicted_prob": 0.1813441053241901,
+          "text_sample": "45-year-old male with intermittent burning chest discomfort. Worse after meals. Improves with antaci...",
+          "confusion_type": "gerd->acs_mi"
+        }
+      ],
+      "common_features": [
+        "burning"
+      ],
+      "typical_patterns": {
+        "expected_distribution": {
+          "gerd": 15
+        },
+        "predicted_distribution": {
+          "acs_mi": 15
+        },
+        "avg_confidence": 0.1813441053241901
+      }
+    },
+    {
+      "pair": "pericarditis<->acs_mi",
+      "frequency": 10,
+      "frequency_pct": 0.1,
+      "examples": [
+        {
+          "case_id": "TC037",
+          "expected": "pericarditis",
+          "predicted": "acs_mi",
+          "predicted_prob": 0.1813441053241901,
+          "text_sample": "22-year-old female with acute stabbing chest pain positional component. No fever. Friction rub prese...",
+          "confusion_type": "pericarditis->acs_mi"
+        },
+        {
+          "case_id": "TC036",
+          "expected": "pericarditis",
+          "predicted": "acs_mi",
+          "predicted_prob": 0.1813441053241901,
+          "text_sample": "41-year-old male with gradual stabbing chest pain positional component. With fever. Distant heart so...",
+          "confusion_type": "pericarditis->acs_mi"
+        },
+        {
+          "case_id": "TC034",
+          "expected": "pericarditis",
+          "predicted": "acs_mi",
+          "predicted_prob": 0.1813441053241901,
+          "text_sample": "22-year-old male with subacute sharp chest pain worse with position change. Recent viral illness. Fr...",
+          "confusion_type": "pericarditis->acs_mi"
+        }
+      ],
+      "common_features": [
+        "chest pain",
+        "sharp",
+        "positional",
+        "fever"
+      ],
+      "typical_patterns": {
+        "expected_distribution": {
+          "pericarditis": 10
+        },
+        "predicted_distribution": {
+          "acs_mi": 10
+        },
+        "avg_confidence": 0.1813441053241901
+      }
+    },
+    {
+      "pair": "anxiety<->acs_mi",
+      "frequency": 10,
+      "frequency_pct": 0.1,
+      "examples": [
+        {
+          "case_id": "TC062",
+          "expected": "anxiety",
+          "predicted": "acs_mi",
+          "predicted_prob": 0.1813441053241901,
+          "text_sample": "42-year-old female with sudden chest tightness associated with feeling of doom. No clear trigger. Br...",
+          "confusion_type": "anxiety->acs_mi"
+        },
+        {
+          "case_id": "TC069",
+          "expected": "anxiety",
+          "predicted": "acs_mi",
+          "predicted_prob": 0.1813441053241901,
+          "text_sample": "32-year-old female with acute chest pressure associated with dizziness. At work presentation. Brief ...",
+          "confusion_type": "anxiety->acs_mi"
+        },
+        {
+          "case_id": "TC070",
+          "expected": "anxiety",
+          "predicted": "acs_mi",
+          "predicted_prob": 0.1813441053241901,
+          "text_sample": "28-year-old female with sudden chest tightness associated with trembling. In crowded place. Self-lim...",
+          "confusion_type": "anxiety->acs_mi"
+        }
+      ],
+      "common_features": [
+        "chest pain"
+      ],
+      "typical_patterns": {
+        "expected_distribution": {
+          "anxiety": 10
+        },
+        "predicted_distribution": {
+          "acs_mi": 10
+        },
+        "avg_confidence": 0.1813441053241901
+      }
+    }
+  ],
+  "all_confusions": {
+    "aortic_dissection->acs_mi": 9,
+    "pericarditis->pe": 5,
+    "gerd->acs_mi": 15,
+    "pericarditis->acs_mi": 10,
+    "costochondritis->acs_mi": 4,
+    "pneumonia->acs_mi": 6,
+    "pe->acs_mi": 4,
+    "anxiety->acs_mi": 10,
+    "pneumonia->pe": 1,
+    "pneumonia->pneumothorax": 3
+  },
+  "case_details": [
+    {
+      "case_id": "TC073",
+      "expected": "aortic_dissection",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC008",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC031",
+      "expected": "pericarditis",
+      "predicted": "pe",
+      "correct": false,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC078",
+      "expected": "aortic_dissection",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC053",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC093",
+      "expected": "costochondritis",
+      "predicted": "costochondritis",
+      "correct": true,
+      "prob": 0.20993497677533052,
+      "top3": [
+        "costochondritis",
+        "acs_mi",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC037",
+      "expected": "pericarditis",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC050",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC099",
+      "expected": "costochondritis",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC097",
+      "expected": "costochondritis",
+      "predicted": "costochondritis",
+      "correct": true,
+      "prob": 0.20993497677533052,
+      "top3": [
+        "costochondritis",
+        "acs_mi",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC035",
+      "expected": "pericarditis",
+      "predicted": "pe",
+      "correct": false,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC086",
+      "expected": "pneumonia",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC005",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC057",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC048",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC036",
+      "expected": "pericarditis",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC047",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC092",
+      "expected": "costochondritis",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC019",
+      "expected": "pe",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC011",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC091",
+      "expected": "costochondritis",
+      "predicted": "costochondritis",
+      "correct": true,
+      "prob": 0.22090635115376542,
+      "top3": [
+        "costochondritis",
+        "acs_mi",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC051",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC084",
+      "expected": "pneumonia",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC022",
+      "expected": "pe",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC062",
+      "expected": "anxiety",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC069",
+      "expected": "anxiety",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC025",
+      "expected": "pe",
+      "predicted": "pe",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "pneumothorax",
+        "acs_mi"
+      ]
+    },
+    {
+      "case_id": "TC079",
+      "expected": "aortic_dissection",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC045",
+      "expected": "pericarditis",
+      "predicted": "pe",
+      "correct": false,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC075",
+      "expected": "aortic_dissection",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC076",
+      "expected": "aortic_dissection",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC012",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC089",
+      "expected": "pneumonia",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC083",
+      "expected": "pneumonia",
+      "predicted": "pe",
+      "correct": false,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "pneumothorax",
+        "acs_mi"
+      ]
+    },
+    {
+      "case_id": "TC098",
+      "expected": "costochondritis",
+      "predicted": "costochondritis",
+      "correct": true,
+      "prob": 0.20993497677533052,
+      "top3": [
+        "costochondritis",
+        "acs_mi",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC003",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC072",
+      "expected": "aortic_dissection",
+      "predicted": "aortic_dissection",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "aortic_dissection",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC028",
+      "expected": "pe",
+      "predicted": "pe",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC027",
+      "expected": "pe",
+      "predicted": "pe",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC030",
+      "expected": "pe",
+      "predicted": "pe",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC071",
+      "expected": "aortic_dissection",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC096",
+      "expected": "costochondritis",
+      "predicted": "costochondritis",
+      "correct": true,
+      "prob": 0.20993497677533052,
+      "top3": [
+        "costochondritis",
+        "acs_mi",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC070",
+      "expected": "anxiety",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC060",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC067",
+      "expected": "anxiety",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC021",
+      "expected": "pe",
+      "predicted": "pe",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC082",
+      "expected": "pneumonia",
+      "predicted": "pneumothorax",
+      "correct": false,
+      "prob": 0.25,
+      "top3": [
+        "pneumothorax",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC100",
+      "expected": "costochondritis",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC006",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC020",
+      "expected": "pe",
+      "predicted": "pe",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC013",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.2724138759649707,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC034",
+      "expected": "pericarditis",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC017",
+      "expected": "pe",
+      "predicted": "pe",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC040",
+      "expected": "pericarditis",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC080",
+      "expected": "aortic_dissection",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC056",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC014",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC085",
+      "expected": "pneumonia",
+      "predicted": "pneumothorax",
+      "correct": false,
+      "prob": 0.25,
+      "top3": [
+        "pneumothorax",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC088",
+      "expected": "pneumonia",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC064",
+      "expected": "anxiety",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC094",
+      "expected": "costochondritis",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC068",
+      "expected": "anxiety",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC052",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC074",
+      "expected": "aortic_dissection",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC038",
+      "expected": "pericarditis",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC015",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.3158855824570308,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC058",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC026",
+      "expected": "pe",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC042",
+      "expected": "pericarditis",
+      "predicted": "pe",
+      "correct": false,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC010",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC090",
+      "expected": "pneumonia",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC041",
+      "expected": "pericarditis",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC016",
+      "expected": "pe",
+      "predicted": "pe",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC081",
+      "expected": "pneumonia",
+      "predicted": "pneumothorax",
+      "correct": false,
+      "prob": 0.25,
+      "top3": [
+        "pneumothorax",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC065",
+      "expected": "anxiety",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC054",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC023",
+      "expected": "pe",
+      "predicted": "pe",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "pneumothorax",
+        "acs_mi"
+      ]
+    },
+    {
+      "case_id": "TC018",
+      "expected": "pe",
+      "predicted": "pe",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC024",
+      "expected": "pe",
+      "predicted": "pe",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "acs_mi",
+        "costochondritis"
+      ]
+    },
+    {
+      "case_id": "TC046",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC032",
+      "expected": "pericarditis",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC029",
+      "expected": "pe",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC055",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC063",
+      "expected": "anxiety",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC061",
+      "expected": "anxiety",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC049",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC077",
+      "expected": "aortic_dissection",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC009",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC033",
+      "expected": "pericarditis",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC044",
+      "expected": "pericarditis",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC007",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC002",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC004",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC059",
+      "expected": "gerd",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC095",
+      "expected": "costochondritis",
+      "predicted": "costochondritis",
+      "correct": true,
+      "prob": 0.1854635948536675,
+      "top3": [
+        "costochondritis",
+        "acs_mi",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC001",
+      "expected": "acs_mi",
+      "predicted": "acs_mi",
+      "correct": true,
+      "prob": 0.25,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC087",
+      "expected": "pneumonia",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC066",
+      "expected": "anxiety",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC043",
+      "expected": "pericarditis",
+      "predicted": "acs_mi",
+      "correct": false,
+      "prob": 0.1813441053241901,
+      "top3": [
+        "acs_mi",
+        "costochondritis",
+        "gerd"
+      ]
+    },
+    {
+      "case_id": "TC039",
+      "expected": "pericarditis",
+      "predicted": "pe",
+      "correct": false,
+      "prob": 0.25,
+      "top3": [
+        "pe",
+        "acs_mi",
+        "costochondritis"
+      ]
+    }
+  ]
+}

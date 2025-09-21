@@ -1,0 +1,362 @@
+{
+  "disease_performance": {
+    "ACS/MI": {
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666,
+      "confidence_issues": [
+        "Expected high confidence, got 0.44"
+      ],
+      "feature_issues": [],
+      "case_details": [
+        {
+          "case_id": "acs_typical",
+          "correct": true,
+          "top_diagnosis": "Acute Coronary Syndrome / MI",
+          "probability": 0.686,
+          "confidence": 0.4355555555555556,
+          "feature_matches": 15,
+          "parsing_quality": 0.65,
+          "confidence_appropriate": false,
+          "confidence_issue": "Expected high confidence, got 0.44"
+        },
+        {
+          "case_id": "acs_atypical_elderly",
+          "correct": false,
+          "top_diagnosis": "Heart Failure Exacerbation",
+          "probability": 0.282,
+          "confidence": 0.3966666666666666,
+          "feature_matches": 6,
+          "parsing_quality": 0.35,
+          "confidence_appropriate": true,
+          "confidence_issue": null
+        },
+        {
+          "case_id": "acs_young_female",
+          "correct": true,
+          "top_diagnosis": "Acute Coronary Syndrome / MI",
+          "probability": 0.343,
+          "confidence": 0.14666666666666667,
+          "feature_matches": 15,
+          "parsing_quality": 0.55,
+          "confidence_appropriate": true,
+          "confidence_issue": null
+        }
+      ]
+    },
+    "GERD": {
+      "correct": 0,
+      "total": 3,
+      "accuracy": 0.0,
+      "confidence_issues": [
+        "Expected high confidence, got 0.03",
+        "Expected moderate confidence, got 0.12"
+      ],
+      "feature_issues": [],
+      "case_details": [
+        {
+          "case_id": "gerd_typical",
+          "correct": false,
+          "top_diagnosis": "Acute Coronary Syndrome / MI",
+          "probability": 0.203,
+          "confidence": 0.03,
+          "feature_matches": 15,
+          "parsing_quality": 0.4,
+          "confidence_appropriate": false,
+          "confidence_issue": "Expected high confidence, got 0.03"
+        },
+        {
+          "case_id": "gerd_atypical",
+          "correct": false,
+          "top_diagnosis": "Acute Coronary Syndrome / MI",
+          "probability": 0.344,
+          "confidence": 0.1188888888888889,
+          "feature_matches": 15,
+          "parsing_quality": 0.35,
+          "confidence_appropriate": false,
+          "confidence_issue": "Expected moderate confidence, got 0.12"
+        },
+        {
+          "case_id": "gerd_without_triggers",
+          "correct": false,
+          "top_diagnosis": "Acute Coronary Syndrome / MI",
+          "probability": 0.202,
+          "confidence": 0.03,
+          "feature_matches": 15,
+          "parsing_quality": 0.2,
+          "confidence_appropriate": true,
+          "confidence_issue": null
+        }
+      ]
+    },
+    "Anxiety": {
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666,
+      "confidence_issues": [],
+      "feature_issues": [],
+      "case_details": [
+        {
+          "case_id": "anxiety_typical",
+          "correct": true,
+          "top_diagnosis": "Anxiety/Panic",
+          "probability": 0.553,
+          "confidence": 0.63,
+          "feature_matches": 5,
+          "parsing_quality": 0.55,
+          "confidence_appropriate": true,
+          "confidence_issue": null
+        },
+        {
+          "case_id": "anxiety_without_psych_history",
+          "correct": true,
+          "top_diagnosis": "Anxiety/Panic",
+          "probability": 0.553,
+          "confidence": 0.63,
+          "feature_matches": 5,
+          "parsing_quality": 0.55,
+          "confidence_appropriate": true,
+          "confidence_issue": null
+        },
+        {
+          "case_id": "anxiety_somatic_focus",
+          "correct": false,
+          "top_diagnosis": "Acute Coronary Syndrome / MI",
+          "probability": 0.281,
+          "confidence": 0.08555555555555557,
+          "feature_matches": 15,
+          "parsing_quality": 0.2,
+          "confidence_appropriate": true,
+          "confidence_issue": null
+        }
+      ]
+    },
+    "Pericarditis": {
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0,
+      "confidence_issues": [
+        "Expected high confidence, got 0.43"
+      ],
+      "feature_issues": [],
+      "case_details": [
+        {
+          "case_id": "pericarditis_typical",
+          "correct": true,
+          "top_diagnosis": "Pericarditis/Myopericarditis",
+          "probability": 0.326,
+          "confidence": 0.43000000000000005,
+          "feature_matches": 9,
+          "parsing_quality": 0.2,
+          "confidence_appropriate": false,
+          "confidence_issue": "Expected high confidence, got 0.43"
+        },
+        {
+          "case_id": "pericarditis_without_rub",
+          "correct": true,
+          "top_diagnosis": "Pericarditis/Myopericarditis",
+          "probability": 0.326,
+          "confidence": 0.34111111111111114,
+          "feature_matches": 9,
+          "parsing_quality": 0.2,
+          "confidence_appropriate": true,
+          "confidence_issue": null
+        },
+        {
+          "case_id": "pericarditis_chronic",
+          "correct": true,
+          "top_diagnosis": "Pericarditis/Myopericarditis",
+          "probability": 0.223,
+          "confidence": 0.23000000000000004,
+          "feature_matches": 9,
+          "parsing_quality": 0.2,
+          "confidence_appropriate": true,
+          "confidence_issue": null
+        }
+      ]
+    },
+    "PE": {
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333333333333333,
+      "confidence_issues": [
+        "Expected high confidence, got 0.55",
+        "Expected moderate confidence, got 0.03"
+      ],
+      "feature_issues": [],
+      "case_details": [
+        {
+          "case_id": "pe_typical",
+          "correct": true,
+          "top_diagnosis": "Pulmonary Embolism",
+          "probability": 0.615,
+          "confidence": 0.5481818181818182,
+          "feature_matches": 11,
+          "parsing_quality": 0.7000000000000001,
+          "confidence_appropriate": false,
+          "confidence_issue": "Expected high confidence, got 0.55"
+        },
+        {
+          "case_id": "pe_postop",
+          "correct": false,
+          "top_diagnosis": "Acute Coronary Syndrome / MI",
+          "probability": 0.2,
+          "confidence": 0.03,
+          "feature_matches": 15,
+          "parsing_quality": 0.35,
+          "confidence_appropriate": false,
+          "confidence_issue": "Expected moderate confidence, got 0.03"
+        },
+        {
+          "case_id": "pe_subtle",
+          "correct": false,
+          "top_diagnosis": "Acute Coronary Syndrome / MI",
+          "probability": 0.28,
+          "confidence": 0.08555555555555557,
+          "feature_matches": 15,
+          "parsing_quality": 0.35,
+          "confidence_appropriate": true,
+          "confidence_issue": null
+        }
+      ]
+    },
+    "Costochondritis": {
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333333333333333,
+      "confidence_issues": [
+        "Expected moderate confidence, got 0.09"
+      ],
+      "feature_issues": [],
+      "case_details": [
+        {
+          "case_id": "costochondritis_typical",
+          "correct": true,
+          "top_diagnosis": "Costochondritis/MSK chest wall pain",
+          "probability": 0.619,
+          "confidence": 0.83,
+          "feature_matches": 3,
+          "parsing_quality": 0.2,
+          "confidence_appropriate": true,
+          "confidence_issue": null
+        },
+        {
+          "case_id": "costochondritis_after_activity",
+          "correct": false,
+          "top_diagnosis": "Acute Coronary Syndrome / MI",
+          "probability": 0.281,
+          "confidence": 0.08555555555555557,
+          "feature_matches": 15,
+          "parsing_quality": 0.2,
+          "confidence_appropriate": false,
+          "confidence_issue": "Expected moderate confidence, got 0.09"
+        },
+        {
+          "case_id": "costochondritis_chronic",
+          "correct": false,
+          "top_diagnosis": "Acute Coronary Syndrome / MI",
+          "probability": 0.202,
+          "confidence": 0.03,
+          "feature_matches": 15,
+          "parsing_quality": 0.0,
+          "confidence_appropriate": true,
+          "confidence_issue": null
+        }
+      ]
+    },
+    "Aortic Dissection": {
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333333333333333,
+      "confidence_issues": [
+        "Expected high confidence, got 0.60",
+        "Expected moderate confidence, got 0.03"
+      ],
+      "feature_issues": [],
+      "case_details": [
+        {
+          "case_id": "dissection_typical",
+          "correct": true,
+          "top_diagnosis": "Aortic Dissection",
+          "probability": 0.542,
+          "confidence": 0.5966666666666667,
+          "feature_matches": 7,
+          "parsing_quality": 0.6,
+          "confidence_appropriate": false,
+          "confidence_issue": "Expected high confidence, got 0.60"
+        },
+        {
+          "case_id": "dissection_atypical",
+          "correct": false,
+          "top_diagnosis": "Acute Coronary Syndrome / MI",
+          "probability": 0.202,
+          "confidence": 0.03,
+          "feature_matches": 15,
+          "parsing_quality": 0.0,
+          "confidence_appropriate": false,
+          "confidence_issue": "Expected moderate confidence, got 0.03"
+        },
+        {
+          "case_id": "dissection_subtle",
+          "correct": false,
+          "top_diagnosis": "Acute Coronary Syndrome / MI",
+          "probability": 0.252,
+          "confidence": 0.06333333333333334,
+          "feature_matches": 15,
+          "parsing_quality": 0.15,
+          "confidence_appropriate": true,
+          "confidence_issue": null
+        }
+      ]
+    }
+  },
+  "overall_stats": {
+    "accuracy": 0.47619047619047616,
+    "correct": 10,
+    "total": 21
+  },
+  "problem_patterns": [
+    {
+      "disease": "GERD",
+      "accuracy": 0.0,
+      "issues": 2
+    },
+    {
+      "disease": "PE",
+      "accuracy": 0.3333333333333333,
+      "issues": 2
+    },
+    {
+      "disease": "Costochondritis",
+      "accuracy": 0.3333333333333333,
+      "issues": 1
+    },
+    {
+      "disease": "Aortic Dissection",
+      "accuracy": 0.3333333333333333,
+      "issues": 2
+    },
+    {
+      "disease": "ACS/MI",
+      "accuracy": 0.6666666666666666,
+      "issues": 1
+    },
+    {
+      "disease": "Anxiety",
+      "accuracy": 0.6666666666666666,
+      "issues": 0
+    }
+  ],
+  "confidence_issues": [
+    "Expected high confidence, got 0.44",
+    "Expected high confidence, got 0.03",
+    "Expected moderate confidence, got 0.12",
+    "Expected high confidence, got 0.43",
+    "Expected high confidence, got 0.55",
+    "Expected moderate confidence, got 0.03",
+    "Expected moderate confidence, got 0.09",
+    "Expected high confidence, got 0.60",
+    "Expected moderate confidence, got 0.03"
+  ],
+  "feature_detection_issues": []
+}

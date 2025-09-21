@@ -1,0 +1,85 @@
+{
+  "endpoint": "http://127.0.0.1:8010",
+  "server": {
+    "reachable": true,
+    "status": 200,
+    "latency_ms": 7.99,
+    "model_version": "mvp_v1.0",
+    "version_hash": "",
+    "taxonomy_size": 0
+  },
+  "contracts": {
+    "diagnosis_codes": true,
+    "audit_blocks": {
+      "parsing_summary": true,
+      "scoring_breakdown": true,
+      "red_flag_overlay": true,
+      "evidence_cache_debug": true
+    },
+    "legacy_mirrors_present": true
+  },
+  "lr_cache": {
+    "mode": "simulated",
+    "cache_version": "v1.0_chest_pain",
+    "coverage_by_dx": {
+      "acs_mi": 0.18181818181818182,
+      "pe": 0.13636363636363635,
+      "aortic_dissection": 0.13636363636363635,
+      "costochondritis": 0.09090909090909091,
+      "gerd": 0.0
+    },
+    "bucket_caps_applied": false,
+    "gaps": []
+  },
+  "safety_overlay": {
+    "floors_present_for": [
+      "acs_mi",
+      "aortic_dissection",
+      "pe",
+      "pneumothorax"
+    ],
+    "smoke_pass": true,
+    "notes": "Red flag overlay applied for aortic dissection"
+  },
+  "clarify_cp3": {
+    "gate_logic": {
+      "top1_lt_0p60": false,
+      "margin_lt_0p15": false,
+      "set_gt_3": false
+    },
+    "questions_pair_specific": false,
+    "turns_mean_on_ambiguous": null
+  },
+  "calibration_conformal": {
+    "calibrator": "none",
+    "ece": null,
+    "brier": null,
+    "coverage_target": "0.95-0.99",
+    "coverage_actual": null
+  },
+  "evaluator": {
+    "scope_filtered": false,
+    "eligible_n": 0,
+    "ood_n": 0,
+    "api_fail_n": 0,
+    "top1": null,
+    "top3": null,
+    "redflag_recall_at3": null,
+    "citation_sufficiency": null,
+    "latency_ms_p50": null,
+    "latency_ms_p95": null
+  },
+  "schema_diffs": [],
+  "warnings": [
+    "No final_evaluation.json found in latest reports directory"
+  ],
+  "recommendations": [
+    {
+      "priority": "medium",
+      "component": "cache",
+      "action": "Improve LR cache coverage",
+      "why": "Some diagnoses have <80% feature coverage",
+      "how": "Add missing LR evidence for low-coverage diagnoses"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "version": "v1.0_seed",
+  "pairs": [
+    {
+      "pair": ["acs_mi","gerd"],
+      "discriminators": [
+        {"variable":"antacid_relief","direction":"present","cLLR":-1.2,"bucket":"acid_relief","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"worse_supine_postprandial","direction":"present","cLLR":-0.8,"bucket":"acid_relief","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"acid_taste_regurgitation","direction":"present","cLLR":-0.8,"bucket":"acid_relief","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"exertional_pain","direction":"present","cLLR":1.2,"bucket":"sx_ischemia","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"radiation_arm_jaw","direction":"present","cLLR":0.8,"bucket":"sx_ischemia","pmids":["needs_evidence"],"qa_status":"pending"}
+      ],
+      "cp3_questions": [
+        "Did antacids relieve the pain?",
+        "Is the pain worse after meals or when lying down?",
+        "Do you notice an acid taste or regurgitation?",
+        "Is the pain reliably brought on by exertion?"
+      ]
+    },
+    {
+      "pair": ["acs_mi","pericarditis"],
+      "discriminators": [
+        {"variable":"better_leaning_forward","direction":"present","cLLR":-1.2,"bucket":"pericardial_positional","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"ecg_diffuse_st_elev_pr_depression","direction":"present","cLLR":-1.2,"bucket":"ecg_cluster","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"pericardial_friction_rub","direction":"present","cLLR":-1.2,"bucket":"pericardial_positional","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"exertional_pain","direction":"present","cLLR":0.8,"bucket":"sx_ischemia","pmids":["needs_evidence"],"qa_status":"pending"}
+      ],
+      "cp3_questions": [
+        "Does the pain improve when leaning forward?",
+        "Did anyone hear a pericardial friction rub on exam?",
+        "Did an ECG show diffuse ST elevation with PR depression?"
+      ]
+    },
+    {
+      "pair": ["acs_mi","anxiety"],
+      "discriminators": [
+        {"variable":"panic_palpitations_hyperventilation","direction":"present","cLLR":-0.8,"bucket":"autonomic","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"exertional_pain","direction":"present","cLLR":1.2,"bucket":"sx_ischemia","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"diaphoresis","direction":"present","cLLR":0.5,"bucket":"sx_ischemia","pmids":["needs_evidence"],"qa_status":"pending"}
+      ],
+      "cp3_questions": [
+        "Did the episode start with a wave of panic or hyperventilation?",
+        "Do episodes occur at rest and resolve within 10–20 minutes?",
+        "Is the pain predictably triggered by exertion?"
+      ]
+    },
+    {
+      "pair": ["acs_mi","costochondritis"],
+      "discriminators": [
+        {"variable":"chest_wall_tenderness_reproducible","direction":"present","cLLR":-1.2,"bucket":"chestwall_tenderness","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"exertional_pain","direction":"present","cLLR":1.0,"bucket":"sx_ischemia","pmids":["needs_evidence"],"qa_status":"pending"}
+      ],
+      "cp3_questions": [
+        "Is the pain reproducible with pressing on the chest wall?",
+        "Is there a single tender point that reproduces the pain?"
+      ]
+    },
+    {
+      "pair": ["pe","pneumonia"],
+      "discriminators": [
+        {"variable":"tachycardia","direction":"present","cLLR":0.5,"bucket":"vitals_temporal","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"pleuritic_quality","direction":"present","cLLR":0.8,"bucket":"pleuritic","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"d_dimer_positive","direction":"present","cLLR":0.5,"bucket":"lab_cluster","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"fever_productive_cough","direction":"present","cLLR":-1.0,"bucket":"pleuritic","pmids":["needs_evidence"],"qa_status":"pending"}
+      ],
+      "cp3_questions": [
+        "Is the pain sharp and worse with deep breaths?",
+        "Any recent surgery, immobilization, or long travel?",
+        "Is there fever with productive cough?",
+        "Was a D-dimer checked and positive?"
+      ]
+    },
+    {
+      "pair": ["acs_mi","pneumonia"],
+      "discriminators": [
+        {"variable":"fever_productive_cough","direction":"present","cLLR":-0.8,"bucket":"pleuritic","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"exertional_pain","direction":"present","cLLR":1.0,"bucket":"sx_ischemia","pmids":["needs_evidence"],"qa_status":"pending"}
+      ],
+      "cp3_questions": [
+        "Are you having fever with productive cough?",
+        "Is shortness of breath or chest pain worse with exertion?"
+      ]
+    },
+    {
+      "pair": ["acs_mi","stimulant_ischemia"],
+      "discriminators": [
+        {"variable":"stimulant_use_recent","direction":"present","cLLR":-0.8,"bucket":"vascular","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"exertional_pain","direction":"present","cLLR":0.8,"bucket":"sx_ischemia","pmids":["needs_evidence"],"qa_status":"pending"}
+      ],
+      "cp3_questions": [
+        "Any recent cocaine or stimulant use?",
+        "Does pain occur only with exertion or also at rest?"
+      ]
+    },
+    {
+      "pair": ["pneumothorax","pneumonia"],
+      "discriminators": [
+        {"variable":"cxr_ultrasound_pneumothorax","direction":"present","cLLR":1.2,"bucket":"imaging_cluster","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"fever_productive_cough","direction":"present","cLLR":-0.8,"bucket":"pleuritic","pmids":["needs_evidence"],"qa_status":"pending"}
+      ],
+      "cp3_questions": [
+        "Was pneumothorax seen on ultrasound or CXR?",
+        "Any fever with productive cough?"
+      ]
+    },
+    {
+      "pair": ["aortic_dissection","acs_mi"],
+      "discriminators": [
+        {"variable":"asymmetric_pulses_bp","direction":"present","cLLR":1.0,"bucket":"vascular","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"new_neuro_deficit_or_syncope","direction":"present","cLLR":0.8,"bucket":"vascular","pmids":["needs_evidence"],"qa_status":"pending"},
+        {"variable":"radiation_arm_jaw","direction":"present","cLLR":-0.5,"bucket":"sx_ischemia","pmids":["needs_evidence"],"qa_status":"pending"}
+      ],
+      "cp3_questions": [
+        "Is there a pulse or blood pressure difference between arms?",
+        "Any sudden neurologic deficit or syncope with the pain?"
+      ]
+    }
+  ]
+}

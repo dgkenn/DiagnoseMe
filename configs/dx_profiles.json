@@ -1,0 +1,226 @@
+{
+  "version": "v1.0_seed",
+  "profiles": [
+    {
+      "dx_code": "acs_mi",
+      "positives": [
+        {"variable":"exertional_pain","strength":"strong"},
+        {"variable":"rest_pain_prolonged_20min","strength":"strong"},
+        {"variable":"diaphoresis","strength":"moderate"},
+        {"variable":"radiation_arm_jaw","strength":"moderate"},
+        {"variable":"troponin_delta_positive","strength":"anchor"},
+        {"variable":"ecg_stemi_with_reciprocal","strength":"anchor"},
+        {"variable":"heart_score_strata","strength":"moderate"}
+      ],
+      "negatives": [
+        {"variable":"antacid_relief","strength":"strong"},
+        {"variable":"worse_supine_postprandial","strength":"moderate"},
+        {"variable":"chest_wall_tenderness_reproducible","strength":"strong"},
+        {"variable":"pleuritic_quality","strength":"moderate"}
+      ],
+      "fallback_cp3": [
+        "Is the pain reliably brought on by exertion?",
+        "Do antacids relieve the pain?",
+        "Any dynamic rise/fall in troponin over 3 hours?"
+      ]
+    },
+    {
+      "dx_code": "gerd",
+      "positives": [
+        {"variable":"antacid_relief","strength":"strong"},
+        {"variable":"worse_supine_postprandial","strength":"moderate"},
+        {"variable":"acid_taste_regurgitation","strength":"moderate"}
+      ],
+      "negatives": [
+        {"variable":"exertional_pain","strength":"strong"},
+        {"variable":"troponin_delta_positive","strength":"anchor"}
+      ],
+      "fallback_cp3": [
+        "Is there acid taste or regurgitation?",
+        "Is pain worse after meals or lying down?"
+      ]
+    },
+    {
+      "dx_code": "pericarditis",
+      "positives": [
+        {"variable":"better_leaning_forward","strength":"strong"},
+        {"variable":"ecg_diffuse_st_elev_pr_depression","strength":"anchor"},
+        {"variable":"pericardial_friction_rub","strength":"strong"},
+        {"variable":"pleuritic_quality","strength":"moderate"}
+      ],
+      "negatives": [
+        {"variable":"exertional_pain","strength":"moderate"},
+        {"variable":"ecg_stemi_with_reciprocal","strength":"anchor"}
+      ],
+      "fallback_cp3": [
+        "Does the pain improve when leaning forward?",
+        "Was a pericardial rub heard?",
+        "Did ECG show diffuse ST elevation with PR depression?"
+      ]
+    },
+    {
+      "dx_code": "anxiety",
+      "positives": [
+        {"variable":"panic_palpitations_hyperventilation","strength":"moderate"},
+        {"variable":"non_exertional_episodic_10_20min","strength":"moderate"}
+      ],
+      "negatives": [
+        {"variable":"exertional_pain","strength":"strong"},
+        {"variable":"troponin_delta_positive","strength":"anchor"}
+      ],
+      "fallback_cp3": [
+        "Did the episode begin with palpitations or hyperventilation?",
+        "Are episodes non-exertional and brief (10–20 minutes)?"
+      ]
+    },
+    {
+      "dx_code": "costochondritis",
+      "positives": [
+        {"variable":"chest_wall_tenderness_reproducible","strength":"strong"}
+      ],
+      "negatives": [
+        {"variable":"exertional_pain","strength":"moderate"},
+        {"variable":"troponin_delta_positive","strength":"anchor"}
+      ],
+      "fallback_cp3": [
+        "Does pressing on the chest reproduce the pain?",
+        "Is there a single spot that is tender?"
+      ]
+    },
+    {
+      "dx_code": "pe",
+      "positives": [
+        {"variable":"pleuritic_quality","strength":"moderate"},
+        {"variable":"tachycardia","strength":"moderate"},
+        {"variable":"d_dimer_positive","strength":"moderate"},
+        {"variable":"ctpa_positive_pe","strength":"anchor"},
+        {"variable":"wells_pe_strata","strength":"moderate"},
+        {"variable":"hypoxemia","strength":"moderate"}
+      ],
+      "negatives": [
+        {"variable":"fever_productive_cough","strength":"moderate"}
+      ],
+      "fallback_cp3": [
+        "Any recent surgery, immobilization, or long travel?",
+        "Is the pain sharp and worse with deep breaths?",
+        "Was a D-dimer checked and positive?"
+      ]
+    },
+    {
+      "dx_code": "aortic_dissection",
+      "positives": [
+        {"variable":"asymmetric_pulses_bp","strength":"strong"},
+        {"variable":"new_neuro_deficit_or_syncope","strength":"moderate"},
+        {"variable":"cta_intimal_flap","strength":"anchor"}
+      ],
+      "negatives": [
+        {"variable":"antacid_relief","strength":"moderate"}
+      ],
+      "fallback_cp3": [
+        "Any difference in blood pressure or pulse between arms?",
+        "Any sudden neurologic deficit or syncope with the pain?"
+      ]
+    },
+    {
+      "dx_code": "pneumothorax",
+      "positives": [
+        {"variable":"cxr_ultrasound_pneumothorax","strength":"anchor"},
+        {"variable":"pleuritic_quality","strength":"moderate"}
+      ],
+      "negatives": [
+        {"variable":"fever_productive_cough","strength":"moderate"}
+      ],
+      "fallback_cp3": [
+        "Did ultrasound or CXR show pneumothorax?",
+        "Was there sudden onset after coughing or exertion?"
+      ]
+    },
+    {
+      "dx_code": "pneumonia",
+      "positives": [
+        {"variable":"fever_productive_cough","strength":"strong"},
+        {"variable":"hypoxemia","strength":"moderate"}
+      ],
+      "negatives": [
+        {"variable":"antacid_relief","strength":"moderate"}
+      ],
+      "fallback_cp3": [
+        "Do you have fever with productive cough?",
+        "Any focal findings on lung exam or CXR?"
+      ]
+    },
+    {
+      "dx_code": "vasospastic_angina",
+      "positives": [
+        {"variable":"rest_pain_prolonged_20min","strength":"moderate"},
+        {"variable":"stimulant_use_recent","strength":"moderate"},
+        {"variable":"ecg_stemi_with_reciprocal","strength":"anchor"}
+      ],
+      "negatives": [
+        {"variable":"antacid_relief","strength":"moderate"}
+      ],
+      "fallback_cp3": [
+        "Any nighttime rest pain episodes?",
+        "Any recent stimulant (e.g., cocaine) use?"
+      ]
+    },
+    {
+      "dx_code": "stimulant_ischemia",
+      "positives": [
+        {"variable":"stimulant_use_recent","strength":"strong"},
+        {"variable":"ecg_stemi_with_reciprocal","strength":"anchor"}
+      ],
+      "negatives": [
+        {"variable":"antacid_relief","strength":"moderate"}
+      ],
+      "fallback_cp3": [
+        "When was the most recent stimulant use?",
+        "Was the ECG consistent with ischemia?"
+      ]
+    },
+    {
+      "dx_code": "myocarditis",
+      "positives": [
+        {"variable":"pleuritic_quality","strength":"moderate"},
+        {"variable":"ecg_diffuse_st_elev_pr_depression","strength":"moderate"},
+        {"variable":"recent_viral_prodrome","strength":"moderate"}
+      ],
+      "negatives": [
+        {"variable":"antacid_relief","strength":"moderate"}
+      ],
+      "fallback_cp3": [
+        "Any recent viral illness or fever?",
+        "Was ECG abnormal in a non-ischemic pattern?"
+      ]
+    },
+    {
+      "dx_code": "takotsubo",
+      "positives": [
+        {"variable":"acute_stress_trigger","strength":"moderate"},
+        {"variable":"troponin_delta_positive","strength":"moderate"},
+        {"variable":"non_obstructive_coronaries_if_known","strength":"moderate"}
+      ],
+      "negatives": [
+        {"variable":"antacid_relief","strength":"moderate"}
+      ],
+      "fallback_cp3": [
+        "Was there a recent severe emotional or physical stressor?"
+      ]
+    },
+    {
+      "dx_code": "outflow_obstruction",
+      "positives": [
+        {"variable":"exertional_pain","strength":"moderate"},
+        {"variable":"harsh_systolic_murmur","strength":"moderate"},
+        {"variable":"syncope_on_exertion","strength":"moderate"}
+      ],
+      "negatives": [
+        {"variable":"antacid_relief","strength":"moderate"}
+      ],
+      "fallback_cp3": [
+        "Any syncope or presyncope with exertion?",
+        "Has a murmur been noted previously?"
+      ]
+    }
+  ]
+}

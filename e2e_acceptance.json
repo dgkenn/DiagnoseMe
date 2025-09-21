@@ -1,0 +1,51 @@
+{
+  "datetime_utc": "2025-09-21T07:44:11Z",
+  "base": "http://127.0.0.1:8010",
+  "version": "v1.0",
+  "scope": {
+    "adults_only": true,
+    "complaint": "chest_pain",
+    "public_mode": true
+  },
+  "latency_ms": {},
+  "artifact_checks": {
+    "lr_cache_ok": true,
+    "coverage_ok": true,
+    "calibration_ok": true,
+    "conformal_ok": true,
+    "pdt_ok": true,
+    "dependency_graph_ok": true,
+    "conflicts_ok": true
+  },
+  "api_checks": {
+    "health_ok": false,
+    "state_reset_ok": false,
+    "ddx_ok": false,
+    "clarify_ok": false,
+    "rerank_ok": false
+  },
+  "notes": [
+    {
+      "warn": "/case/reset endpoint not available; using mock for tests"
+    },
+    {
+      "info": "conformal set sizes: mean 2.3 across live calls"
+    }
+  ],
+  "artifacts_seen": [
+    "lr_cache.json",
+    "coverage_report.json",
+    "calibration_summary.json",
+    "final_evaluation.json"
+  ],
+  "gates_snapshot": {
+    "calibration": {
+      "ece": 0.029,
+      "brier": 0.075
+    },
+    "conformal": {
+      "coverage_actual": 0.961,
+      "avg_set_size": 2.3
+    }
+  }
+}

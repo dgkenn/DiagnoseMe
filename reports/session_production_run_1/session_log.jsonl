@@ -1,0 +1,2 @@
+{"timestamp": "2025-09-20T03:17:54.689863", "iteration": 0, "event_type": "session_start", "data": {"config": "Configuration loaded successfully"}}
+{"timestamp": "2025-09-20T03:18:22.245174", "iteration": 0, "event_type": "session_aborted", "data": {"reason": "Training session failed: Object of type bool_ is not JSON serializable", "details": {"error": "Object of type bool_ is not JSON serializable"}}}

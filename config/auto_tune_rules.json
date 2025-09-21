@@ -1,0 +1,54 @@
+[
+  {
+    "rule_id": "boost_underdiagnosed",
+    "trigger_condition": "precision_below_50_for_3_evaluations",
+    "target_component": "scoring_weights",
+    "adjustment_type": "weight_increase",
+    "adjustment_value": 0.1,
+    "expected_impact": "Increase precision for underdiagnosed conditions",
+    "rollback_condition": "precision_above_90_or_safety_violation",
+    "max_applications": 3,
+    "applications_count": 0,
+    "last_applied": null,
+    "effectiveness_score": null
+  },
+  {
+    "rule_id": "add_nlp_patterns",
+    "trigger_condition": "feature_extraction_failure_rate_above_20",
+    "target_component": "nlp_patterns",
+    "adjustment_type": "pattern_add",
+    "adjustment_value": 1.0,
+    "expected_impact": "Improve feature extraction accuracy",
+    "rollback_condition": "false_positive_rate_above_15",
+    "max_applications": 5,
+    "applications_count": 0,
+    "last_applied": null,
+    "effectiveness_score": null
+  },
+  {
+    "rule_id": "calibrate_prevalence",
+    "trigger_condition": "prevalence_bias_detected_5_times",
+    "target_component": "knowledge_base",
+    "adjustment_type": "prevalence_adjust",
+    "adjustment_value": 0.05,
+    "expected_impact": "Better calibrate diagnosis probabilities",
+    "rollback_condition": "overall_precision_drops_below_70",
+    "max_applications": 2,
+    "applications_count": 0,
+    "last_applied": null,
+    "effectiveness_score": null
+  },
+  {
+    "rule_id": "reduce_overweight",
+    "trigger_condition": "feature_overweighting_detected",
+    "target_component": "scoring_weights",
+    "adjustment_type": "weight_decrease",
+    "adjustment_value": 0.1,
+    "expected_impact": "Reduce feature overweighting bias",
+    "rollback_condition": "precision_drops_below_baseline",
+    "max_applications": 2,
+    "applications_count": 0,
+    "last_applied": null,
+    "effectiveness_score": null
+  }
+]

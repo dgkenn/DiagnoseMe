@@ -1,0 +1,2 @@
+{"timestamp": "2025-09-20T15:43:11.129309", "iteration": 0, "event_type": "session_start", "data": {"config": "Configuration loaded successfully"}}
+{"timestamp": "2025-09-20T15:43:11.147552", "iteration": 0, "event_type": "infra_gate_passed", "data": {"endpoint": "http://127.0.0.1:8010", "health_result": {"status": "ok"}}}

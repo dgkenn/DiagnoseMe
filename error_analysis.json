@@ -1,0 +1,25 @@
+{
+  "total_errors": 3,
+  "recent_errors_1h": 3,
+  "error_rate_1h": 0.05,
+  "category_distribution": {
+    "api": 1,
+    "parsing": 1,
+    "network": 1
+  },
+  "severity_distribution": {
+    "high": 1,
+    "medium": 1,
+    "low": 1
+  },
+  "recovery_statistics": {
+    "recovery_attempted": 3,
+    "recovery_successful": 3,
+    "recovery_rate": 1.0
+  },
+  "top_error_types": {
+    "api:ConnectionError": 1,
+    "parsing:ValueError": 1,
+    "network:TimeoutError": 1
+  }
+}

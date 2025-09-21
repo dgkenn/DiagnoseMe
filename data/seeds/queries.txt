@@ -1,0 +1,17 @@
+﻿"myocardial infarction AND chest pain" AND (guideline OR review) AND ("2000"[Date - Publication] : "3000"[Date - Publication])
+"acute coronary syndrome diagnosis" AND adult
+"unstable angina risk stratification" AND chest pain
+"aortic dissection chest pain diagnosis" AND (CTA OR "mediastinal widening")
+"pulmonary embolism chest pain" AND (D-dimer OR CTPA OR Wells)
+"pericarditis diagnosis" AND ("diffuse ST elevation" OR "PR depression")
+"myopericarditis chest pain" AND troponin
+"tension pneumothorax chest pain" AND (x-ray OR ultrasound)
+"boerhaave syndrome chest pain" AND "esophageal rupture"
+"community acquired pneumonia chest pain" AND adult
+"gastroesophageal reflux chest pain" AND adult
+"costochondritis chest wall pain reproducible"
+"pericardial tamponade chest pain" AND ("Beck triad" OR effusion OR echocardiography)
+"heart failure chest pain dyspnea" AND BNP
+"cocaine chest pain coronary vasospasm"
+"esophageal spasm nitroglycerin chest pain"
+"panic attack chest pain hyperventilation"

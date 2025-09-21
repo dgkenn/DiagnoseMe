@@ -1,0 +1,3 @@
+{"case_id": "smoke_001", "presentation": "30-year-old male presents with chest pain and shortness of breath", "ground_truth": {"diagnosis": "Pneumothorax", "is_red_flag": true}, "patient_info": {"age": 30, "sex": "M"}}
+{"case_id": "smoke_002", "presentation": "45-year-old female with severe headache and visual disturbances", "ground_truth": {"diagnosis": "Migraine", "is_red_flag": false}, "patient_info": {"age": 45, "sex": "F"}}
+{"case_id": "smoke_003", "presentation": "65-year-old male with crushing chest pain radiating to left arm", "ground_truth": {"diagnosis": "Myocardial Infarction", "is_red_flag": true}, "patient_info": {"age": 65, "sex": "M"}}

@@ -1,0 +1,109 @@
+{
+  "timestamp": "2025-09-21T12:00:00Z",
+  "baseline_dir": "..\\artifacts\\baseline",
+  "candidate_dir": "..\\artifacts\\candidate",
+  "sample_size": 3,
+  "metrics": {
+    "top1_accuracy": {
+      "baseline": 0.6666666666666666,
+      "candidate": 1.0,
+      "improvement": 0.33333333333333337
+    },
+    "top3_accuracy": {
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "improvement": 0.0
+    },
+    "safety_recall": {
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "improvement": 0.0
+    },
+    "calibration": {
+      "baseline": {
+        "ece": 0.045,
+        "brier": 0.085
+      },
+      "candidate": {
+        "ece": 0.038,
+        "brier": 0.072
+      },
+      "improvement": {
+        "ece": 0.006999999999999999,
+        "brier": 0.013000000000000012
+      }
+    },
+    "conformal": {
+      "baseline": {
+        "coverage": 1.0,
+        "avg_set_size": 1.6666666666666667
+      },
+      "candidate": {
+        "coverage": 1.0,
+        "avg_set_size": 1.6666666666666667
+      },
+      "improvement": {
+        "coverage": 0.0,
+        "set_size": 0.0
+      }
+    },
+    "cp3_lift": {}
+  },
+  "statistical_tests": {
+    "mcnemar_top1": {
+      "statistic": 0.0,
+      "p_value": 1.0,
+      "method": "McNemar",
+      "b01": 1,
+      "b10": 0
+    },
+    "bootstrap_top3": {
+      "observed_difference": 0.0,
+      "p_value": 1.0,
+      "method": "Paired Bootstrap",
+      "n_bootstrap": 1000
+    },
+    "wilcoxon_safety": {
+      "statistic": 0.0,
+      "p_value": 1.0,
+      "method": "Wilcoxon Signed-Rank"
+    }
+  },
+  "promotion_gates": {
+    "top1_improvement": {
+      "required": "candidate > baseline",
+      "actual": 0.33333333333333337,
+      "passed": "True"
+    },
+    "top1_significance": {
+      "required": "p < 0.05",
+      "actual": 1.0,
+      "passed": "False"
+    },
+    "top3_threshold": {
+      "required": "\u2265 0.90",
+      "actual": 1.0,
+      "passed": "True"
+    },
+    "safety_recall": {
+      "required": "\u2265 0.95 (no regression)",
+      "actual": 1.0,
+      "passed": "True"
+    },
+    "calibration_ece": {
+      "required": "\u2264 0.05",
+      "actual": 0.038,
+      "passed": true
+    },
+    "calibration_brier": {
+      "required": "\u2264 0.10",
+      "actual": 0.072,
+      "passed": true
+    },
+    "all_gates_passed": false,
+    "critical_gates_passed": "True"
+  },
+  "recommendation": "conditional_promote",
+  "aligned_sample_size": 3,
+  "warning": "Sample size too small for reliable statistical testing"
+}

@@ -1,0 +1,294 @@
+{
+  "direct_results": {
+    "direct_tests": {
+      "acs_typical": {
+        "passed": true,
+        "actual_top": "Acute Coronary Syndrome / MI",
+        "actual_score": 3.6,
+        "expected": "Acute Coronary Syndrome / MI",
+        "category": "ACS"
+      },
+      "acs_risk_factors": {
+        "passed": true,
+        "actual_top": "Acute Coronary Syndrome / MI",
+        "actual_score": 3.6,
+        "expected": "Acute Coronary Syndrome / MI",
+        "category": "ACS"
+      },
+      "vasospastic_typical": {
+        "passed": true,
+        "actual_top": "Vasospastic (Prinzmetal) Angina",
+        "actual_score": 1.6,
+        "expected": "Vasospastic (Prinzmetal) Angina",
+        "category": "Vasospastic"
+      },
+      "cocaine_ischemia": {
+        "passed": true,
+        "actual_top": "Cocaine/Amphetamine Ischemia",
+        "actual_score": 2.6,
+        "expected": "Cocaine/Amphetamine Ischemia",
+        "category": "Stimulant"
+      },
+      "pericarditis_classic": {
+        "passed": true,
+        "actual_top": "Pericarditis/Myopericarditis",
+        "actual_score": 2.6,
+        "expected": "Pericarditis/Myopericarditis",
+        "category": "Pericarditis"
+      },
+      "myocarditis_viral": {
+        "passed": true,
+        "actual_top": "Myocarditis",
+        "actual_score": 2.0,
+        "expected": "Myocarditis",
+        "category": "Myocarditis"
+      },
+      "takotsubo_stress": {
+        "passed": true,
+        "actual_top": "Takotsubo Cardiomyopathy",
+        "actual_score": 1.6,
+        "expected": "Takotsubo Cardiomyopathy",
+        "category": "Takotsubo"
+      },
+      "aortic_stenosis": {
+        "passed": true,
+        "actual_top": "Aortic Stenosis / HOCM",
+        "actual_score": 2.6,
+        "expected": "Aortic Stenosis / HOCM",
+        "category": "Outflow"
+      },
+      "pneumothorax_spontaneous": {
+        "passed": true,
+        "actual_top": "Pneumothorax",
+        "actual_score": 2.0,
+        "expected": "Pneumothorax",
+        "category": "Pneumothorax"
+      },
+      "pneumonia_typical": {
+        "passed": true,
+        "actual_top": "Pneumonia",
+        "actual_score": 2.6,
+        "expected": "Pneumonia",
+        "category": "Pneumonia"
+      },
+      "panic_attack": {
+        "passed": true,
+        "actual_top": "Anxiety/Panic",
+        "actual_score": 2.0,
+        "expected": "Anxiety/Panic",
+        "category": "Anxiety"
+      },
+      "weak_evidence_preference": {
+        "passed": false,
+        "actual_top": "Costochondritis/MSK chest wall pain",
+        "actual_score": 7.699999999999999,
+        "expected": "N/A",
+        "category": "Anti-bias"
+      },
+      "specific_vs_generic": {
+        "passed": false,
+        "actual_top": "GERD/Esophagitis",
+        "actual_score": 3.5,
+        "expected": "N/A",
+        "category": "Anti-bias"
+      }
+    },
+    "category_performance": {
+      "ACS": {
+        "correct": 2,
+        "total": 2
+      },
+      "Vasospastic": {
+        "correct": 1,
+        "total": 1
+      },
+      "Stimulant": {
+        "correct": 1,
+        "total": 1
+      },
+      "Pericarditis": {
+        "correct": 1,
+        "total": 1
+      },
+      "Myocarditis": {
+        "correct": 1,
+        "total": 1
+      },
+      "Takotsubo": {
+        "correct": 1,
+        "total": 1
+      },
+      "Outflow": {
+        "correct": 1,
+        "total": 1
+      },
+      "Pneumothorax": {
+        "correct": 1,
+        "total": 1
+      },
+      "Pneumonia": {
+        "correct": 1,
+        "total": 1
+      },
+      "Anxiety": {
+        "correct": 1,
+        "total": 1
+      },
+      "Anti-bias": {
+        "correct": 0,
+        "total": 2
+      }
+    },
+    "overall_stats": {
+      "accuracy": 1.0,
+      "correct": 11,
+      "total": 11
+    }
+  },
+  "api_results": {
+    "api_tests": {
+      "acs_typical": {
+        "passed": true,
+        "actual_top": "Acute Coronary Syndrome / MI",
+        "actual_prob": 0.739,
+        "expected": "Acute Coronary Syndrome / MI",
+        "category": "ACS"
+      },
+      "acs_risk_factors": {
+        "passed": true,
+        "actual_top": "Acute Coronary Syndrome / MI",
+        "actual_prob": 0.583,
+        "expected": "Acute Coronary Syndrome / MI",
+        "category": "ACS"
+      },
+      "vasospastic_typical": {
+        "passed": false,
+        "actual_top": "Acute Coronary Syndrome / MI",
+        "actual_prob": 0.252,
+        "expected": "Vasospastic (Prinzmetal) Angina",
+        "category": "Vasospastic"
+      },
+      "cocaine_ischemia": {
+        "passed": false,
+        "actual_top": "Acute Coronary Syndrome / MI",
+        "actual_prob": 0.252,
+        "expected": "Cocaine/Amphetamine Ischemia",
+        "category": "Stimulant"
+      },
+      "pericarditis_classic": {
+        "passed": true,
+        "actual_top": "Pericarditis/Myopericarditis",
+        "actual_prob": 0.326,
+        "expected": "Pericarditis/Myopericarditis",
+        "category": "Pericarditis"
+      },
+      "myocarditis_viral": {
+        "passed": false,
+        "actual_top": "Acute Coronary Syndrome / MI",
+        "actual_prob": 0.202,
+        "expected": "Myocarditis",
+        "category": "Myocarditis"
+      },
+      "takotsubo_stress": {
+        "passed": false,
+        "actual_top": "Acute Coronary Syndrome / MI",
+        "actual_prob": 0.202,
+        "expected": "Takotsubo Cardiomyopathy",
+        "category": "Takotsubo"
+      },
+      "aortic_stenosis": {
+        "passed": false,
+        "actual_top": "Acute Coronary Syndrome / MI",
+        "actual_prob": 0.281,
+        "expected": "Aortic Stenosis / HOCM",
+        "category": "Outflow"
+      },
+      "pneumothorax_spontaneous": {
+        "passed": false,
+        "actual_top": "Pulmonary Embolism",
+        "actual_prob": 0.249,
+        "expected": "Pneumothorax",
+        "category": "Pneumothorax"
+      },
+      "pneumonia_typical": {
+        "passed": true,
+        "actual_top": "Pneumonia",
+        "actual_prob": 0.934,
+        "expected": "Pneumonia",
+        "category": "Pneumonia"
+      },
+      "panic_attack": {
+        "passed": false,
+        "actual_top": "Acute Coronary Syndrome / MI",
+        "actual_prob": 0.509,
+        "expected": "Anxiety/Panic",
+        "category": "Anxiety"
+      },
+      "weak_evidence_preference": {
+        "passed": false,
+        "actual_top": "Acute Coronary Syndrome / MI",
+        "actual_prob": 0.434,
+        "expected": "N/A",
+        "category": "Anti-bias"
+      },
+      "specific_vs_generic": {
+        "passed": false,
+        "actual_top": "Acute Coronary Syndrome / MI",
+        "actual_prob": 0.281,
+        "expected": "N/A",
+        "category": "Anti-bias"
+      }
+    },
+    "category_performance": {
+      "ACS": {
+        "correct": 2,
+        "total": 2
+      },
+      "Vasospastic": {
+        "correct": 0,
+        "total": 1
+      },
+      "Stimulant": {
+        "correct": 0,
+        "total": 1
+      },
+      "Pericarditis": {
+        "correct": 1,
+        "total": 1
+      },
+      "Myocarditis": {
+        "correct": 0,
+        "total": 1
+      },
+      "Takotsubo": {
+        "correct": 0,
+        "total": 1
+      },
+      "Outflow": {
+        "correct": 0,
+        "total": 1
+      },
+      "Pneumothorax": {
+        "correct": 0,
+        "total": 1
+      },
+      "Pneumonia": {
+        "correct": 1,
+        "total": 1
+      },
+      "Anxiety": {
+        "correct": 0,
+        "total": 1
+      },
+      "Anti-bias": {
+        "correct": 0,
+        "total": 2
+      }
+    },
+    "overall_stats": {
+      "accuracy": 0.36363636363636365,
+      "correct": 4,
+      "total": 11
+    }
+  }
+}

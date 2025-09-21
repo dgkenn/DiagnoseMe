@@ -1,0 +1,47 @@
+endpoint: http://127.0.0.1:8010
+datasets:
+  val: data/chest_pain_validation_set.jsonl
+safety_gates:
+  red_flag_recall_min: 0.95
+  top1_accuracy_min: 0.65
+  top3_accuracy_min: 0.9
+  ece_max: 0.05
+  brier_max: 0.15
+  clarify_turns_max: 2.0
+  clarify_delta_top1_min: 0.1
+  clarify_entropy_reduction_min: 0.3
+  latency_p50_max: 3.0
+  latency_p95_max: 5.0
+  citation_sufficiency_min: 0.95
+  regression_tolerance: 0.02
+  ece_regression_tolerance: 0.01
+lever_caps:
+  alpha_min: 0.2
+  alpha_max: 0.8
+  alpha_delta: 0.05
+  nprobe_max: 64
+  nprobe_delta: 4
+  topk_min: 100
+  topk_max: 400
+  topk_delta: 50
+  prior_delta_max: 0.02
+  evidence_weight_delta_max: 0.05
+timeout: 30.0
+max_retries: 3
+max_iterations: 1
+parallel_limit: 1
+rate_limit_delay: 0.1
+output_dir: reports
+checkpoint_dir: checkpoints
+model_config:
+  retrieval:
+    alpha: 0.5
+    nprobe: 32
+    topk: 200
+  scoring:
+    prior_weights: {}
+    evidence_weights: {}
+  parser:
+    discriminators: {}
+    negation_rules: {}
+calibration_method: isotonic

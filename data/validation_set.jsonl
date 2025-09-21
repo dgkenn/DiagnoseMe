@@ -1,0 +1,5 @@
+{"case_id": "val_001", "presentation": "22-year-old female with sudden onset severe abdominal pain", "ground_truth": {"diagnosis": "Ovarian Torsion", "is_red_flag": true}, "patient_info": {"age": 22, "sex": "F"}}
+{"case_id": "val_002", "presentation": "55-year-old male with progressive dyspnea and leg swelling", "ground_truth": {"diagnosis": "Congestive Heart Failure", "is_red_flag": false}, "patient_info": {"age": 55, "sex": "M"}}
+{"case_id": "val_003", "presentation": "8-year-old child with high fever and neck stiffness", "ground_truth": {"diagnosis": "Meningitis", "is_red_flag": true}, "patient_info": {"age": 8, "sex": "M"}}
+{"case_id": "val_004", "presentation": "35-year-old female with recurrent episodes of palpitations", "ground_truth": {"diagnosis": "Supraventricular Tachycardia", "is_red_flag": false}, "patient_info": {"age": 35, "sex": "F"}}
+{"case_id": "val_005", "presentation": "70-year-old male with sudden loss of vision in right eye", "ground_truth": {"diagnosis": "Central Retinal Artery Occlusion", "is_red_flag": true}, "patient_info": {"age": 70, "sex": "M"}}
