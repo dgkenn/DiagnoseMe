@@ -1,0 +1,482 @@
+# Likelihood Ratio Query Configuration for Chest Pain Diagnoses
+# Maps diagnoses to canonical features with search query templates
+
+acs_mi:
+  features:
+    exertional_chest_pain:
+      - 'site:pubmed.ncbi.nlm.nih.gov sensitivity specificity "chest pain" exertional acute coronary syndrome'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio exertional pain myocardial infarction emergency'
+      - 'guideline acute coronary syndrome chest pain exertion sensitivity specificity'
+      - 'exertional chest pain ACS sensitivity specificity meta-analysis'
+      - 'chest pain exercise acute coronary syndrome emergency department'
+      - 'typical angina exertional pain sensitivity specificity'
+
+    radiation_to_arm:
+      - 'site:pubmed.ncbi.nlm.nih.gov "radiating pain" arm shoulder acute coronary syndrome sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio radiation arm myocardial infarction emergency'
+      - 'chest pain radiation arm jaw sensitivity specificity ACS'
+      - 'pain radiation shoulder acute coronary syndrome emergency department'
+      - 'radiating chest pain arm likelihood ratio meta-analysis'
+      - 'chest pain arm radiation diagnostic accuracy'
+
+    diaphoresis:
+      - 'site:pubmed.ncbi.nlm.nih.gov diaphoresis sweating acute coronary syndrome sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio diaphoresis myocardial infarction'
+      - 'sweating chest pain acute coronary syndrome emergency department'
+      - 'diaphoresis acute coronary syndrome diagnostic accuracy'
+      - 'sweating myocardial infarction sensitivity specificity'
+      - 'perspiration chest pain ACS emergency'
+
+    nausea_vomiting:
+      - 'site:pubmed.ncbi.nlm.nih.gov nausea vomiting acute coronary syndrome sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio nausea myocardial infarction'
+      - 'chest pain nausea sensitivity specificity emergency'
+      - 'nausea acute coronary syndrome emergency department'
+      - 'vomiting myocardial infarction diagnostic accuracy'
+      - 'gastrointestinal symptoms ACS sensitivity'
+
+    troponin_elevation:
+      - 'site:pubmed.ncbi.nlm.nih.gov troponin sensitivity specificity myocardial infarction timing'
+      - 'site:pmc.ncbi.nlm.nih.gov high sensitivity troponin likelihood ratio acute coronary'
+      - 'troponin 3 hours 6 hours sensitivity specificity emergency department'
+      - 'high sensitivity troponin meta-analysis diagnostic accuracy'
+      - 'troponin timing myocardial infarction sensitivity specificity'
+      - 'hs-troponin acute coronary syndrome emergency'
+
+    ischemic_ecg:
+      - 'site:pubmed.ncbi.nlm.nih.gov ECG ST elevation acute coronary syndrome sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov electrocardiogram likelihood ratio myocardial infarction'
+      - 'ECG changes acute coronary syndrome emergency department'
+      - 'ST depression T wave inversion ACS sensitivity'
+      - 'electrocardiogram myocardial infarction diagnostic accuracy'
+      - 'ECG abnormalities chest pain emergency'
+
+    non_reproducible_tenderness:
+      - 'site:pubmed.ncbi.nlm.nih.gov chest wall tenderness acute coronary syndrome'
+      - 'site:pmc.ncbi.nlm.nih.gov reproducible tenderness likelihood ratio ACS'
+      - 'chest wall palpation acute coronary syndrome emergency'
+      - 'chest tenderness myocardial infarction sensitivity specificity'
+      - 'palpable chest pain ACS diagnostic accuracy'
+      - 'chest wall examination acute coronary syndrome'
+
+pe:
+  features:
+    pleuritic_chest_pain:
+      - 'site:pubmed.ncbi.nlm.nih.gov pleuritic chest pain pulmonary embolism sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio pleuritic pain pulmonary embolism'
+      - 'chest pain pleuritic pulmonary embolism emergency department'
+      - 'pleuritic pain PE sensitivity specificity'
+      - 'sharp chest pain pulmonary embolism diagnostic'
+      - 'pleuritic chest pain PE meta-analysis'
+
+    dyspnea:
+      - 'site:pubmed.ncbi.nlm.nih.gov dyspnea shortness breath pulmonary embolism sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio dyspnea pulmonary embolism'
+      - 'shortness breath pulmonary embolism sensitivity specificity'
+      - 'dyspnea PE emergency department diagnostic'
+      - 'breathlessness pulmonary embolism likelihood ratio'
+      - 'dyspnea pulmonary embolism meta-analysis'
+
+    tachycardia:
+      - 'site:pubmed.ncbi.nlm.nih.gov tachycardia pulmonary embolism sensitivity specificity'
+      - 'site:pmc.ncbi.nlm.nih.gov heart rate pulmonary embolism likelihood ratio'
+      - 'tachycardia PE emergency department'
+      - 'elevated heart rate pulmonary embolism diagnostic'
+      - 'sinus tachycardia PE sensitivity'
+      - 'heart rate pulmonary embolism emergency'
+
+    hypoxia:
+      - 'site:pubmed.ncbi.nlm.nih.gov hypoxia oxygen saturation pulmonary embolism'
+      - 'site:pmc.ncbi.nlm.nih.gov hypoxemia PE likelihood ratio'
+      - 'oxygen saturation pulmonary embolism sensitivity specificity'
+      - 'hypoxia PE emergency department'
+      - 'low oxygen pulmonary embolism diagnostic'
+      - 'SpO2 pulmonary embolism sensitivity'
+
+    wells_score:
+      - 'site:pubmed.ncbi.nlm.nih.gov Wells score pulmonary embolism sensitivity specificity'
+      - 'site:pmc.ncbi.nlm.nih.gov Wells criteria likelihood ratio pulmonary embolism'
+      - 'Wells score pulmonary embolism emergency department validation'
+      - 'Wells rule PE diagnostic accuracy'
+      - 'Wells score PE meta-analysis'
+      - 'Wells criteria pulmonary embolism emergency'
+
+    d_dimer:
+      - 'site:pubmed.ncbi.nlm.nih.gov D-dimer pulmonary embolism sensitivity specificity'
+      - 'site:pmc.ncbi.nlm.nih.gov D-dimer likelihood ratio pulmonary embolism'
+      - 'D-dimer pulmonary embolism rule out emergency department'
+      - 'D-dimer PE meta-analysis diagnostic accuracy'
+      - 'D-dimer pulmonary embolism negative predictive value'
+      - 'fibrin D-dimer PE emergency'
+
+    ctpa_positive:
+      - 'site:pubmed.ncbi.nlm.nih.gov CTPA CT angiography pulmonary embolism sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov computed tomography PE likelihood ratio'
+      - 'CT pulmonary angiogram PE sensitivity specificity'
+      - 'CTPA pulmonary embolism diagnostic accuracy'
+      - 'CT angiography PE emergency department'
+      - 'computed tomography pulmonary embolism meta-analysis'
+
+    dvt_signs:
+      - 'site:pubmed.ncbi.nlm.nih.gov deep vein thrombosis pulmonary embolism sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov DVT signs PE likelihood ratio'
+      - 'leg swelling pulmonary embolism diagnostic'
+      - 'DVT pulmonary embolism emergency department'
+      - 'deep vein thrombosis PE sensitivity specificity'
+      - 'venous thromboembolism signs PE'
+
+aortic_dissection:
+  features:
+    tearing_pain:
+      - 'site:pubmed.ncbi.nlm.nih.gov tearing ripping pain aortic dissection sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio tearing pain aortic dissection'
+      - 'chest pain tearing aortic dissection emergency department'
+      - 'ripping pain aortic dissection diagnostic'
+      - 'tearing chest pain aortic dissection sensitivity'
+      - 'severe tearing pain aortic dissection meta-analysis'
+
+    pulse_deficit:
+      - 'site:pubmed.ncbi.nlm.nih.gov pulse deficit aortic dissection sensitivity specificity'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio pulse deficit aortic dissection'
+      - 'blood pressure differential aortic dissection emergency'
+      - 'pulse deficit aortic dissection diagnostic accuracy'
+      - 'asymmetric pulses aortic dissection sensitivity'
+      - 'pulse differential aortic dissection emergency department'
+
+    bp_differential:
+      - 'site:pubmed.ncbi.nlm.nih.gov blood pressure differential aortic dissection'
+      - 'site:pmc.ncbi.nlm.nih.gov systolic pressure difference aortic dissection'
+      - 'arm blood pressure difference aortic dissection sensitivity'
+      - 'BP differential aortic dissection emergency'
+      - 'blood pressure asymmetry aortic dissection diagnostic'
+      - 'inter-arm pressure difference aortic dissection'
+
+    neurological_signs:
+      - 'site:pubmed.ncbi.nlm.nih.gov neurological deficit aortic dissection sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov stroke aortic dissection likelihood ratio'
+      - 'neurological symptoms aortic dissection emergency'
+      - 'focal neurological deficit aortic dissection'
+      - 'stroke aortic dissection sensitivity specificity'
+      - 'neurological complications aortic dissection'
+
+    mediastinal_widening:
+      - 'site:pubmed.ncbi.nlm.nih.gov mediastinal widening aortic dissection sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov chest X-ray aortic dissection likelihood ratio'
+      - 'widened mediastinum aortic dissection emergency'
+      - 'mediastinal width aortic dissection diagnostic'
+      - 'chest radiograph aortic dissection sensitivity'
+      - 'mediastinal silhouette aortic dissection'
+
+    d_dimer_aortic:
+      - 'site:pubmed.ncbi.nlm.nih.gov D-dimer aortic dissection sensitivity specificity'
+      - 'site:pmc.ncbi.nlm.nih.gov D-dimer likelihood ratio aortic dissection'
+      - 'D-dimer aortic dissection rule out emergency department'
+      - 'D-dimer aortic dissection meta-analysis'
+      - 'fibrin D-dimer aortic dissection diagnostic'
+      - 'D-dimer aortic dissection emergency'
+
+    cta_flap:
+      - 'site:pubmed.ncbi.nlm.nih.gov CT angiography aortic dissection sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov CTA flap aortic dissection likelihood ratio'
+      - 'computed tomography aortic dissection diagnostic accuracy'
+      - 'CT aortic dissection emergency department'
+      - 'CTA aortic dissection sensitivity specificity'
+      - 'imaging aortic dissection meta-analysis'
+
+pneumothorax:
+  features:
+    sudden_pleuritic_pain:
+      - 'site:pubmed.ncbi.nlm.nih.gov sudden chest pain pneumothorax sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio sudden pain pneumothorax'
+      - 'sudden onset chest pain pneumothorax emergency'
+      - 'acute chest pain pneumothorax diagnostic'
+      - 'sudden pleuritic pain pneumothorax sensitivity'
+      - 'acute onset pneumothorax chest pain'
+
+    decreased_breath_sounds:
+      - 'site:pubmed.ncbi.nlm.nih.gov decreased breath sounds pneumothorax sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio breath sounds pneumothorax'
+      - 'physical examination pneumothorax breath sounds emergency'
+      - 'diminished breath sounds pneumothorax diagnostic'
+      - 'absent breath sounds pneumothorax sensitivity'
+      - 'auscultation pneumothorax emergency department'
+
+    hyperresonance:
+      - 'site:pubmed.ncbi.nlm.nih.gov hyperresonance pneumothorax sensitivity specificity'
+      - 'site:pmc.ncbi.nlm.nih.gov percussion pneumothorax likelihood ratio'
+      - 'percussion hyperresonance pneumothorax emergency'
+      - 'hyperresonant percussion pneumothorax diagnostic'
+      - 'percussion findings pneumothorax sensitivity'
+      - 'physical examination pneumothorax percussion'
+
+    cxr_pneumothorax:
+      - 'site:pubmed.ncbi.nlm.nih.gov chest X-ray pneumothorax sensitivity specificity'
+      - 'site:pmc.ncbi.nlm.nih.gov radiograph pneumothorax likelihood ratio'
+      - 'chest radiograph pneumothorax emergency department'
+      - 'X-ray pneumothorax diagnostic accuracy'
+      - 'plain radiograph pneumothorax sensitivity'
+      - 'chest film pneumothorax emergency'
+
+    lung_ultrasound:
+      - 'site:pubmed.ncbi.nlm.nih.gov lung ultrasound pneumothorax sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov POCUS pneumothorax likelihood ratio'
+      - 'point of care ultrasound pneumothorax emergency'
+      - 'bedside ultrasound pneumothorax diagnostic'
+      - 'lung sliding pneumothorax sensitivity specificity'
+      - 'ultrasound pneumothorax meta-analysis'
+
+gerd:
+  features:
+    antacid_relief:
+      - 'site:pubmed.ncbi.nlm.nih.gov antacid relief chest pain GERD sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio antacid GERD'
+      - 'chest pain antacid response GERD diagnosis'
+      - 'antacid test GERD sensitivity specificity'
+      - 'antacid relief GERD diagnostic accuracy'
+      - 'chest pain antacid trial GERD'
+
+    postprandial_worse:
+      - 'site:pubmed.ncbi.nlm.nih.gov postprandial chest pain GERD sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov after eating chest pain GERD'
+      - 'meal related chest pain GERD diagnostic'
+      - 'postprandial symptoms GERD sensitivity'
+      - 'eating chest pain GERD likelihood ratio'
+      - 'food related chest pain GERD'
+
+    supine_worse:
+      - 'site:pubmed.ncbi.nlm.nih.gov supine chest pain GERD sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov lying down chest pain GERD'
+      - 'positional chest pain GERD diagnostic'
+      - 'recumbent chest pain GERD sensitivity'
+      - 'lying flat chest pain GERD likelihood ratio'
+      - 'position chest pain GERD emergency'
+
+    acid_regurgitation:
+      - 'site:pubmed.ncbi.nlm.nih.gov acid regurgitation GERD sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov heartburn GERD likelihood ratio'
+      - 'acid taste GERD diagnostic accuracy'
+      - 'regurgitation GERD sensitivity specificity'
+      - 'sour taste GERD chest pain'
+      - 'acidic regurgitation GERD emergency'
+
+    ppi_response:
+      - 'site:pubmed.ncbi.nlm.nih.gov PPI test GERD sensitivity specificity'
+      - 'site:pmc.ncbi.nlm.nih.gov proton pump inhibitor test likelihood ratio'
+      - 'PPI test GERD diagnosis meta-analysis'
+      - 'omeprazole test GERD sensitivity'
+      - 'proton pump inhibitor trial GERD'
+      - 'PPI response GERD diagnostic accuracy'
+
+costochondritis:
+  features:
+    reproducible_tenderness:
+      - 'site:pubmed.ncbi.nlm.nih.gov reproducible chest wall tenderness costochondritis'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio chest wall tenderness'
+      - 'reproducible tenderness chest pain musculoskeletal emergency'
+      - 'chest wall palpation costochondritis sensitivity'
+      - 'reproducible chest pain costochondritis diagnostic'
+      - 'palpable chest tenderness costochondritis'
+
+    chest_wall_pain:
+      - 'site:pubmed.ncbi.nlm.nih.gov chest wall pain costochondritis sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov musculoskeletal chest pain likelihood ratio'
+      - 'chest wall pain emergency department diagnostic'
+      - 'costochondral pain sensitivity specificity'
+      - 'chest wall syndrome sensitivity'
+      - 'musculoskeletal chest pain emergency'
+
+    sternal_tenderness:
+      - 'site:pubmed.ncbi.nlm.nih.gov sternal tenderness costochondritis sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov sternum palpation chest pain'
+      - 'sternal pain costochondritis diagnostic'
+      - 'sternum tenderness chest pain emergency'
+      - 'costochondral junction pain sensitivity'
+      - 'sternal examination chest pain'
+
+pericarditis:
+  features:
+    positional_pain:
+      - 'site:pubmed.ncbi.nlm.nih.gov positional chest pain pericarditis sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov sitting forward pain pericarditis'
+      - 'leaning forward chest pain pericarditis diagnostic'
+      - 'positional chest pain pericarditis emergency'
+      - 'posture chest pain pericarditis sensitivity'
+      - 'position dependent chest pain pericarditis'
+
+    friction_rub:
+      - 'site:pubmed.ncbi.nlm.nih.gov pericardial friction rub sensitivity specificity'
+      - 'site:pmc.ncbi.nlm.nih.gov friction rub pericarditis likelihood ratio'
+      - 'pericardial rub pericarditis emergency department'
+      - 'three component rub pericarditis diagnostic'
+      - 'pericardial friction rub pericarditis meta-analysis'
+      - 'friction rub pericarditis sensitivity'
+
+    pr_depression:
+      - 'site:pubmed.ncbi.nlm.nih.gov PR depression pericarditis sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov ECG PR depression pericarditis'
+      - 'PR segment depression pericarditis diagnostic'
+      - 'electrocardiogram pericarditis PR depression'
+      - 'ECG changes pericarditis emergency'
+      - 'PR depression pericarditis specificity'
+
+    widespread_st_elevation:
+      - 'site:pubmed.ncbi.nlm.nih.gov widespread ST elevation pericarditis'
+      - 'site:pmc.ncbi.nlm.nih.gov diffuse ST elevation pericarditis'
+      - 'ST elevation pericarditis vs STEMI'
+      - 'ECG pericarditis ST elevation sensitivity'
+      - 'widespread ST changes pericarditis'
+      - 'diffuse ST elevation pericarditis emergency'
+
+myocarditis:
+  features:
+    viral_prodrome:
+      - 'site:pubmed.ncbi.nlm.nih.gov viral prodrome myocarditis sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov flu-like symptoms myocarditis'
+      - 'viral illness myocarditis diagnostic'
+      - 'prodromal symptoms myocarditis sensitivity'
+      - 'viral syndrome myocarditis emergency'
+      - 'upper respiratory infection myocarditis'
+
+    troponin_elevation_myocarditis:
+      - 'site:pubmed.ncbi.nlm.nih.gov troponin myocarditis sensitivity specificity'
+      - 'site:pmc.ncbi.nlm.nih.gov cardiac troponin myocarditis likelihood ratio'
+      - 'troponin elevation myocarditis emergency'
+      - 'high troponin myocarditis diagnostic'
+      - 'cardiac biomarkers myocarditis sensitivity'
+      - 'troponin I myocarditis emergency department'
+
+    ecg_changes:
+      - 'site:pubmed.ncbi.nlm.nih.gov ECG myocarditis sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov electrocardiogram myocarditis likelihood ratio'
+      - 'ECG abnormalities myocarditis emergency'
+      - 'ST changes myocarditis diagnostic'
+      - 'T wave changes myocarditis sensitivity'
+      - 'ECG myocarditis vs pericarditis'
+
+    heart_failure:
+      - 'site:pubmed.ncbi.nlm.nih.gov heart failure myocarditis sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov acute heart failure myocarditis'
+      - 'cardiogenic shock myocarditis emergency'
+      - 'heart failure myocarditis diagnostic'
+      - 'left ventricular dysfunction myocarditis'
+      - 'acute heart failure myocarditis emergency'
+
+vasospastic_angina:
+  features:
+    rest_pain:
+      - 'site:pubmed.ncbi.nlm.nih.gov rest chest pain vasospastic angina'
+      - 'site:pmc.ncbi.nlm.nih.gov Prinzmetal angina chest pain'
+      - 'rest angina vasospastic sensitivity'
+      - 'chest pain at rest coronary spasm'
+      - 'vasospastic angina emergency department'
+      - 'coronary artery spasm chest pain'
+
+    st_elevation_transient:
+      - 'site:pubmed.ncbi.nlm.nih.gov transient ST elevation vasospastic angina'
+      - 'site:pmc.ncbi.nlm.nih.gov ST elevation coronary spasm'
+      - 'transient STEMI vasospastic angina'
+      - 'ST elevation Prinzmetal angina sensitivity'
+      - 'coronary spasm ST elevation emergency'
+      - 'vasospastic angina ECG changes'
+
+    calcium_blocker_response:
+      - 'site:pubmed.ncbi.nlm.nih.gov calcium channel blocker vasospastic angina'
+      - 'site:pmc.ncbi.nlm.nih.gov CCB response coronary spasm'
+      - 'calcium blocker test vasospastic angina'
+      - 'nifedipine vasospastic angina diagnostic'
+      - 'calcium channel blocker response Prinzmetal'
+      - 'vasospastic angina treatment response'
+
+takotsubo:
+  features:
+    stress_trigger:
+      - 'site:pubmed.ncbi.nlm.nih.gov stress trigger takotsubo cardiomyopathy'
+      - 'site:pmc.ncbi.nlm.nih.gov emotional stress takotsubo'
+      - 'stress cardiomyopathy trigger sensitivity'
+      - 'takotsubo emotional trigger emergency'
+      - 'stress induced cardiomyopathy diagnostic'
+      - 'broken heart syndrome stress trigger'
+
+    apical_ballooning:
+      - 'site:pubmed.ncbi.nlm.nih.gov apical ballooning takotsubo sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov wall motion abnormality takotsubo'
+      - 'echocardiogram takotsubo cardiomyopathy'
+      - 'apical dyskinesis takotsubo diagnostic'
+      - 'left ventricular ballooning takotsubo'
+      - 'tako-tsubo echo findings'
+
+    minimal_troponin_elevation:
+      - 'site:pubmed.ncbi.nlm.nih.gov troponin takotsubo cardiomyopathy'
+      - 'site:pmc.ncbi.nlm.nih.gov cardiac biomarkers takotsubo'
+      - 'troponin vs CK-MB takotsubo'
+      - 'biomarker pattern takotsubo vs STEMI'
+      - 'minimal troponin takotsubo diagnostic'
+      - 'cardiac markers takotsubo emergency'
+
+pneumonia:
+  features:
+    fever:
+      - 'site:pubmed.ncbi.nlm.nih.gov fever pneumonia sensitivity specificity'
+      - 'site:pmc.ncbi.nlm.nih.gov temperature pneumonia likelihood ratio'
+      - 'fever pneumonia emergency department'
+      - 'pyrexia pneumonia diagnostic accuracy'
+      - 'temperature pneumonia sensitivity'
+      - 'fever pneumonia meta-analysis'
+
+    productive_cough:
+      - 'site:pubmed.ncbi.nlm.nih.gov productive cough pneumonia sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov purulent sputum pneumonia'
+      - 'cough pneumonia emergency department'
+      - 'sputum production pneumonia diagnostic'
+      - 'productive cough pneumonia specificity'
+      - 'cough pneumonia likelihood ratio'
+
+    consolidation_cxr:
+      - 'site:pubmed.ncbi.nlm.nih.gov chest X-ray pneumonia sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov radiographic pneumonia likelihood ratio'
+      - 'consolidation chest X-ray pneumonia'
+      - 'infiltrate pneumonia sensitivity specificity'
+      - 'chest radiograph pneumonia emergency'
+      - 'X-ray pneumonia diagnostic accuracy'
+
+    leukocytosis:
+      - 'site:pubmed.ncbi.nlm.nih.gov leukocytosis pneumonia sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov white blood cell count pneumonia'
+      - 'WBC pneumonia emergency department'
+      - 'leukocyte count pneumonia diagnostic'
+      - 'neutrophilia pneumonia sensitivity'
+      - 'white count pneumonia likelihood ratio'
+
+anxiety:
+  features:
+    palpitations:
+      - 'site:pubmed.ncbi.nlm.nih.gov palpitations anxiety chest pain'
+      - 'site:pmc.ncbi.nlm.nih.gov heart racing anxiety emergency'
+      - 'palpitations panic disorder chest pain'
+      - 'anxiety palpitations emergency department'
+      - 'panic attack palpitations sensitivity'
+      - 'anxiety chest pain palpitations'
+
+    panic_symptoms:
+      - 'site:pubmed.ncbi.nlm.nih.gov panic attack chest pain sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov panic disorder emergency department'
+      - 'anxiety symptoms chest pain emergency'
+      - 'panic symptoms vs cardiac chest pain'
+      - 'panic attack emergency department diagnostic'
+      - 'anxiety chest pain differential diagnosis'
+
+    normal_exam:
+      - 'site:pubmed.ncbi.nlm.nih.gov normal examination anxiety chest pain'
+      - 'site:pmc.ncbi.nlm.nih.gov physical exam anxiety emergency'
+      - 'normal cardiac exam anxiety chest pain'
+      - 'anxiety chest pain normal findings'
+      - 'panic disorder normal examination'
+      - 'anxiety emergency department normal exam'
+
+    psychiatric_history:
+      - 'site:pubmed.ncbi.nlm.nih.gov psychiatric history chest pain anxiety'
+      - 'site:pmc.ncbi.nlm.nih.gov mental health chest pain emergency'
+      - 'anxiety disorder history chest pain'
+      - 'psychiatric history emergency department'
+      - 'mental health chest pain likelihood'
+      - 'anxiety history chest pain sensitivity'

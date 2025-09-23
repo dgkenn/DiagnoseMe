@@ -1,0 +1,131 @@
+---
+# DiagnoseME Canonical Variable Buckets
+# These represent the core feature categories for chest pain diagnosis
+# Each bucket contains related clinical variables that can be grouped for analysis
+
+canonical_buckets:
+  # Ischemic symptom patterns
+  sx_ischemia:
+    description: "Symptoms suggesting myocardial ischemia"
+    variables:
+      - exertional_chest_pain
+      - radiation_to_arm
+      - typical_location
+      - diaphoresis
+      - nausea_vomiting
+      - elephant_on_chest
+
+  # Acid reflux and GERD patterns
+  acid_relief:
+    description: "GERD-related symptoms and responses"
+    variables:
+      - acid_reflux_history
+      - epigastric_pain
+      - antacid_relief
+      - worse_supine_postprandial
+      - acid_taste_regurgitation
+
+  # Esophageal positional symptoms
+  esophageal_positional:
+    description: "Position-dependent esophageal symptoms"
+    variables:
+      - dysphagia_positional
+      - regurgitation_lying_down
+      - pill_stuck_sensation
+
+  # Pericardial positional patterns
+  pericardial_positional:
+    description: "Position-dependent pericardial symptoms"
+    variables:
+      - better_leaning_forward
+      - worse_lying_flat
+      - pericardial_friction_rub
+      - diffuse_ST_elev_PR_depr
+
+  # Autonomic symptoms
+  autonomic:
+    description: "Autonomic nervous system manifestations"
+    variables:
+      - panic_palpitations_hyperventilation
+      - tachycardia
+      - diaphoresis_anxiety
+      - fear_of_dying
+
+  # Pleuritic pain patterns
+  pleuritic:
+    description: "Pleuritic pain characteristics"
+    variables:
+      - pleuritic_pain
+      - worse_with_inspiration
+      - sudden_pleuritic_pain
+      - chest_pain_pleuritic
+
+  # Chest wall tenderness
+  chestwall_tenderness:
+    description: "Musculoskeletal chest wall findings"
+    variables:
+      - chest_wall_tenderness
+      - reproducible_pain
+      - positional_pain
+      - localized_tenderness
+
+  # Vascular findings
+  vascular:
+    description: "Vascular examination findings"
+    variables:
+      - pulse_deficit
+      - blood_pressure_differential
+      - tearing_ripping_to_back
+      - DVT_signs
+      - unilateral_leg_swelling
+
+  # ECG cluster
+  ecg_cluster:
+    description: "Electrocardiographic findings"
+    variables:
+      - st_elevation
+      - st_depression
+      - t_wave_inversion
+      - new_LBBB
+      - diffuse_ST_elev_PR_depr
+
+  # Laboratory cluster
+  lab_cluster:
+    description: "Laboratory test results"
+    variables:
+      - troponin_elevation
+      - d_dimer_elevation
+      - d_dimer_aortic
+      - bnp_elevation
+      - inflammatory_markers
+
+  # Imaging cluster
+  imaging_cluster:
+    description: "Imaging study findings"
+    variables:
+      - cxr_findings
+      - echo_findings
+      - ctpa_positive
+      - cta_intimal_flap_positive
+      - mediastinal_widening
+      - us_lung_point
+
+# Risk scores and clinical decision tools
+risk_scores:
+  description: "Validated clinical decision tools"
+  variables:
+    - wells_score
+    - geneva_score
+    - heart_score
+    - timi_score
+    - grace_score
+
+# Settings and demographics
+clinical_context:
+  description: "Clinical setting and patient demographics"
+  variables:
+    - emergency_department
+    - outpatient_clinic
+    - age_group
+    - gender
+    - comorbidities

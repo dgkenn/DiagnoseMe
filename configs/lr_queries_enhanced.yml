@@ -1,0 +1,139 @@
+# Enhanced Likelihood Ratio Query Configuration for Chest Pain Diagnoses
+# Focused on closing Tier-0 coverage gaps: PE, aortic dissection, pneumothorax
+
+# Enhanced PE queries for ≥80% coverage
+pe:
+  features:
+    # Existing features
+    d_dimer_elevation:
+      - 'site:pubmed.ncbi.nlm.nih.gov D-dimer pulmonary embolism sensitivity specificity emergency'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio D-dimer PE emergency department'
+      - 'D-dimer pulmonary embolism rule out sensitivity emergency department'
+      - 'D-dimer negative predictive value pulmonary embolism meta-analysis'
+
+    wells_score:
+      - 'site:pubmed.ncbi.nlm.nih.gov Wells score pulmonary embolism sensitivity specificity'
+      - 'site:pmc.ncbi.nlm.nih.gov Wells clinical prediction rule PE emergency department'
+      - 'Wells score likelihood ratio pulmonary embolism diagnostic accuracy'
+
+    # NEW HIGH-YIELD FEATURES for coverage boost
+    pleuritic_pain:
+      - 'site:pubmed.ncbi.nlm.nih.gov pleuritic chest pain pulmonary embolism sensitivity emergency department'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio pleuritic pain PE'
+      - 'pleuritic chest pain PE sensitivity specificity meta-analysis'
+      - 'chest pain pleuritic pulmonary embolism emergency diagnostic accuracy'
+
+    tachycardia:
+      - 'site:pubmed.ncbi.nlm.nih.gov tachycardia pulmonary embolism sensitivity emergency'
+      - 'site:pmc.ncbi.nlm.nih.gov heart rate tachycardia PE diagnostic'
+      - 'tachycardia pulmonary embolism likelihood ratio emergency department'
+
+    hypoxia_low_SpO2:
+      - 'site:pubmed.ncbi.nlm.nih.gov hypoxia oxygen saturation pulmonary embolism sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov SpO2 hypoxia PE emergency department'
+      - 'oxygen saturation pulmonary embolism diagnostic accuracy emergency'
+
+    DVT_signs:
+      - 'site:pubmed.ncbi.nlm.nih.gov unilateral leg swelling pulmonary embolism sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov DVT signs PE likelihood ratio'
+      - 'leg swelling tenderness pulmonary embolism emergency department'
+
+    CTPA_positive:
+      - 'site:pubmed.ncbi.nlm.nih.gov CTPA sensitivity specificity pulmonary embolism'
+      - 'site:pmc.ncbi.nlm.nih.gov CT pulmonary angiogram PE diagnostic'
+      - 'CTPA pulmonary embolism diagnostic accuracy emergency department'
+
+    Geneva_score:
+      - 'site:pubmed.ncbi.nlm.nih.gov Geneva score pulmonary embolism sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov Geneva clinical prediction rule PE'
+
+# Enhanced Aortic Dissection queries for ≥80% coverage
+aortic_dissection:
+  features:
+    # Existing features
+    tearing_pain:
+      - 'site:pubmed.ncbi.nlm.nih.gov tearing ripping pain aortic dissection sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio tearing pain aortic dissection'
+      - 'chest pain tearing aortic dissection emergency department'
+
+    pulse_deficit:
+      - 'site:pubmed.ncbi.nlm.nih.gov pulse deficit aortic dissection sensitivity specificity'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio pulse deficit aortic dissection'
+      - 'blood pressure differential aortic dissection emergency'
+
+    # NEW HIGH-YIELD FEATURES for coverage boost
+    tearing_ripping_to_back:
+      - 'site:pubmed.ncbi.nlm.nih.gov tearing ripping back pain aortic dissection sensitivity emergency'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio tearing back pain aortic dissection'
+      - 'chest pain back tearing aortic dissection emergency department'
+      - 'ripping pain back aortic dissection diagnostic accuracy'
+
+    pulse_deficit_bp_diff:
+      - 'site:pubmed.ncbi.nlm.nih.gov pulse deficit blood pressure aortic dissection sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov blood pressure difference arms aortic dissection'
+      - 'blood pressure differential aortic dissection likelihood ratio emergency'
+
+    neurologic_deficit_with_pain:
+      - 'site:pubmed.ncbi.nlm.nih.gov neurologic deficit aortic dissection sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov neurological symptoms aortic dissection emergency'
+      - 'stroke aortic dissection sensitivity specificity emergency department'
+
+    mediastinal_widening:
+      - 'site:pubmed.ncbi.nlm.nih.gov mediastinal widening aortic dissection sensitivity CXR'
+      - 'site:pmc.ncbi.nlm.nih.gov chest xray mediastinal widening aortic dissection'
+      - 'mediastinal widening aortic dissection diagnostic accuracy emergency'
+
+    CTA_intimal_flap_positive:
+      - 'site:pubmed.ncbi.nlm.nih.gov CTA intimal flap aortic dissection sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov CT angiography aortic dissection diagnostic'
+      - 'CTA aortic dissection sensitivity specificity emergency department'
+
+# Enhanced Pneumothorax queries for ≥80% coverage
+pneumothorax:
+  features:
+    # Existing features
+    sudden_pleuritic_pain:
+      - 'site:pubmed.ncbi.nlm.nih.gov sudden chest pain pneumothorax sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio sudden pain pneumothorax'
+      - 'sudden onset chest pain pneumothorax emergency'
+
+    decreased_breath_sounds:
+      - 'site:pubmed.ncbi.nlm.nih.gov decreased breath sounds pneumothorax sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov likelihood ratio breath sounds pneumothorax'
+      - 'physical examination pneumothorax breath sounds emergency'
+
+    # NEW HIGH-YIELD FEATURES for coverage boost
+    hyperresonance:
+      - 'site:pubmed.ncbi.nlm.nih.gov hyperresonance pneumothorax sensitivity emergency'
+      - 'site:pmc.ncbi.nlm.nih.gov percussion hyperresonance pneumothorax diagnostic'
+      - 'hyperresonance pneumothorax likelihood ratio emergency department'
+
+    US_lung_point:
+      - 'site:pubmed.ncbi.nlm.nih.gov ultrasound lung point pneumothorax sensitivity emergency'
+      - 'site:pmc.ncbi.nlm.nih.gov POCUS lung point pneumothorax diagnostic'
+      - 'ultrasound lung point sensitivity specificity pneumothorax emergency department'
+      - 'point of care ultrasound pneumothorax lung point accuracy'
+
+    absent_lung_sliding:
+      - 'site:pubmed.ncbi.nlm.nih.gov absent lung sliding pneumothorax sensitivity ultrasound'
+      - 'site:pmc.ncbi.nlm.nih.gov lung sliding pneumothorax POCUS emergency'
+      - 'absent lung sliding ultrasound pneumothorax diagnostic accuracy'
+
+    CXR_visible_ptx:
+      - 'site:pubmed.ncbi.nlm.nih.gov chest xray pneumothorax sensitivity emergency'
+      - 'site:pmc.ncbi.nlm.nih.gov CXR pneumothorax diagnostic accuracy'
+      - 'chest radiograph pneumothorax sensitivity specificity emergency department'
+      - 'CXR pneumothorax sensitivity emergency department likelihood ratio'
+
+    tension_pneumothorax_signs:
+      - 'site:pubmed.ncbi.nlm.nih.gov tension pneumothorax hemodynamic instability sensitivity'
+      - 'site:pmc.ncbi.nlm.nih.gov tension pneumothorax emergency department'
+      - 'hemodynamic instability pneumothorax emergency diagnostic'
+
+# Additional query templates for all diagnoses
+search_templates:
+  pubmed_primary: 'site:pubmed.ncbi.nlm.nih.gov sensitivity specificity {feature} {diagnosis} emergency department'
+  pmc_primary: 'site:pmc.ncbi.nlm.nih.gov likelihood ratio {feature} {diagnosis}'
+  meta_analysis: '{feature} {diagnosis} sensitivity specificity meta-analysis systematic review'
+  emergency_focus: '{feature} {diagnosis} emergency department diagnostic accuracy'
+  guideline_focus: 'guideline {diagnosis} {feature} sensitivity specificity'

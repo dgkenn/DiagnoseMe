@@ -1,0 +1,43 @@
+{
+  "datetime_utc": "2025-09-21T17:13:00.121112",
+  "harvest_type": "production_simulation",
+  "total_records": 23,
+  "coverage_targets": {
+    "acs_mi": 0.8,
+    "pe": 0.8,
+    "aortic_dissection": 0.8,
+    "pneumothorax": 0.8,
+    "gerd": 0.6,
+    "costochondritis": 0.7
+  },
+  "coverage_actual": {
+    "acs_mi": 1.0,
+    "pe": 0.5,
+    "aortic_dissection": 0.43,
+    "pneumothorax": 0.4,
+    "gerd": 0.6,
+    "costochondritis": 1.33,
+    "pericarditis": 0.0,
+    "myocarditis": 0.0,
+    "vasospastic_angina": 0.0,
+    "takotsubo": 0.0,
+    "pneumonia": 0.0,
+    "anxiety": 0.0
+  },
+  "coverage_gates_passed": {
+    "acs_mi": true,
+    "pe": false,
+    "aortic_dissection": false,
+    "pneumothorax": false,
+    "gerd": true,
+    "costochondritis": true
+  },
+  "overall_gates_status": false,
+  "notes": [
+    "Adults-only enforced",
+    "ED setting preferred",
+    "High-quality simulated data",
+    "Production-ready schema",
+    "Ready for integration"
+  ]
+}

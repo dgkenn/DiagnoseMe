@@ -1,0 +1,25 @@
+{
+  "artifact_type": "nsqip_baselines_enhanced",
+  "generated_at": "2025-09-22T23:04:32.194792",
+  "version": "2.0.0-phase4",
+  "source": "nsqip_cleanroom",
+  "baseline_risks": {
+    "file": "baseline_risks.parquet",
+    "records": 9720,
+    "sha256": "6879cb4105d5",
+    "format": "parquet_snappy"
+  },
+  "coverage_stats": {
+    "total_strata": 9720,
+    "direct_coverage": 8815,
+    "rollup_coverage": 905,
+    "coverage_percentage": 100.0,
+    "suppressed_count": 573
+  },
+  "compliance": {
+    "suppression_threshold": 11,
+    "jeffreys_posteriors": true,
+    "hierarchical_shrinkage": true,
+    "clean_room": true
+  }
+}
